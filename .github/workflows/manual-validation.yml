@@ -1,7 +1,23 @@
-name: Manual Tracker Validation
+name: Manual Tracker Validation and PVR Collection
 
 on:
   workflow_dispatch:
+    inputs:
+      movie:
+        description: Movie title to track
+        required: true
+        default: Avengers Doomsday
+        type: string
+      show_date:
+        description: Show date (YYYY-MM-DD)
+        required: true
+        default: '2026-12-18'
+        type: string
+      run_pvr:
+        description: Run Tamil Nadu PVR/INOX live collection
+        required: true
+        default: true
+        type: boolean
 
 permissions:
   contents: read
@@ -20,3 +36,20 @@ jobs:
         env:
           PYTHONPATH: src
         run: python -m unittest discover -s tests -v
+      - name: Collect Tamil Nadu PVR/INOX advance sales
+        if: inputs.run_pvr
+        continue-on-error: true
+        env:
+          PYTHONPATH: src
+          PVR_MIN_INTERVAL: "1.0"
+          PVR_PROXY_BASE: ${{ secrets.PVR_PROXY_BASE }}
+          PVR_PROXY_TOKEN: ${{ secrets.PVR_PROXY_TOKEN }}
+        run: python -m dugout_india.collectors.pvr_tamil_nadu --movie "${{ inputs.movie }}" --date "${{ inputs.show_date }}"
+      - name: Upload tracker database
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dugout-india-tamil-nadu-pvr-data
+          path: data/tracker.db
+          if-no-files-found: ignore
+          retention-days: 14

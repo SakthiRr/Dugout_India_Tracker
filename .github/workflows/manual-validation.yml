@@ -46,6 +46,7 @@ jobs:
           MOVIE: ${{ inputs.movie }}
           SHOW_DATES: ${{ inputs.show_dates }}
         run: |
+          set -o pipefail
           mkdir -p data/reports
           IFS=',' read -ra DATES <<< "$SHOW_DATES"
           failures=0

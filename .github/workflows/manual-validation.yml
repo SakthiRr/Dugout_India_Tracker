@@ -71,6 +71,7 @@ jobs:
           echo "Dates attempted: ${#DATES[@]}; failed dates: $failures"
           if [[ "$failures" -gt 0 ]]; then
             echo "One or more collection dates failed. This is a collection failure, not a successful data capture."
+            exit 1
           fi
       - name: Upload tracker database and per-date reports
         if: always()

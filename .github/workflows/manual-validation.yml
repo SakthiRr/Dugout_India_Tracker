@@ -8,10 +8,10 @@ on:
         required: true
         default: Avengers Doomsday
         type: string
-      show_date:
-        description: Show date (YYYY-MM-DD)
+      show_dates:
+        description: Comma-separated show dates (YYYY-MM-DD)
         required: true
-        default: '2026-12-18'
+        default: '2026-12-17,2026-12-18'
         type: string
       run_pvr:
         description: Run Tamil Nadu PVR/INOX live collection
@@ -36,7 +36,7 @@ jobs:
         env:
           PYTHONPATH: src
         run: python -m unittest discover -s tests -v
-      - name: Collect Tamil Nadu PVR/INOX advance sales
+      - name: Collect Tamil Nadu PVR/INOX advance sales for each date
         if: inputs.run_pvr
         continue-on-error: true
         env:
@@ -44,7 +44,19 @@ jobs:
           PVR_MIN_INTERVAL: "1.0"
           PVR_PROXY_BASE: ${{ secrets.PVR_PROXY_BASE }}
           PVR_PROXY_TOKEN: ${{ secrets.PVR_PROXY_TOKEN }}
-        run: python -m dugout_india.collectors.pvr_tamil_nadu --movie "${{ inputs.movie }}" --date "${{ inputs.show_date }}"
+          MOVIE: ${{ inputs.movie }}
+          SHOW_DATES: ${{ inputs.show_dates }}
+        run: |
+          IFS=',' read -ra DATES <<< "$SHOW_DATES"
+          for raw_date in "${DATES[@]}"; do
+            show_date="$(echo "$raw_date" | xargs)"
+            if [[ ! "$show_date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+              echo "::error::Invalid show date: $show_date (expected YYYY-MM-DD)"
+              exit 1
+            fi
+            echo "===== Collecting $MOVIE for $show_date ====="
+            python -m dugout_india.collectors.pvr_tamil_nadu --movie "$MOVIE" --date "$show_date"
+          done
       - name: Upload tracker database
         if: always()
         uses: actions/upload-artifact@v4

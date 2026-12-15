@@ -1,6 +1,6 @@
-"""Read-only GitHub Actions probe for Chennai PVR/INOX listings on BMS and District.
+"""Read-only GitHub Actions probe for PVR/INOX listings on BMS and District.
 
-Uses the MIT-licensed seatfinder reference package. No booking, account login,
+Uses the pinned MIT-licensed seatfinder reference package. No booking, login,
 seat holds, or checkout actions are performed.
 """
 from __future__ import annotations
@@ -19,8 +19,22 @@ REPORT_DIR = ROOT / "data" / "reports"
 
 
 def is_pvr_inox(show) -> bool:
-    text = f"{show.venue_name} {show.refs.get('chain', '')}"
+    refs = getattr(show, "refs", None) or {}
+    chain = refs.get("chain", "") if isinstance(refs, dict) else ""
+    text = f"{getattr(show, 'venue_name', '')} {chain}"
     return bool(re.search(r"\b(PVR|INOX)\b", text, re.I))
+
+
+def classify_error(exc: Exception) -> str:
+    """Separate upstream access blocks from genuine collector failures."""
+    message = f"{type(exc).__name__}: {exc}".lower()
+    if any(token in message for token in (
+        "blockederror", "http 403", "http 429", "status code 403",
+        "status code 429", "forbidden", "too many requests",
+        "cloudflare",
+    )):
+        return "blocked"
+    return "probe_failed"
 
 
 def run(city_name: str, movie_title: str, show_date: str, seat_limit: int) -> dict:
@@ -35,8 +49,6 @@ def run(city_name: str, movie_title: str, show_date: str, seat_limit: int) -> di
     all_shows = bundle.shows
     matched = [show for show in all_shows if is_pvr_inox(show)]
 
-    # Seat maps are deliberately capped to avoid excessive requests from a
-    # shared GitHub runner. We still report every matching PVR/INOX showtime.
     selected = []
     for platform in ("bms", "district"):
         selected.extend([s for s in matched if s.platform == platform][:seat_limit])
@@ -97,11 +109,18 @@ def main() -> None:
     try:
         report = run(args.city, args.movie, args.date, args.seat_limit)
     except Exception as exc:
+        status = classify_error(exc)
         report = {
             "observed_at": datetime.now(timezone.utc).isoformat(),
             "query": {"city": args.city, "movie": args.movie, "date": args.date},
-            "status": "probe_failed",
+            "status": status,
             "error": f"{type(exc).__name__}: {exc}",
+            "interpretation": (
+                "The booking platform blocked this runner. This is not evidence "
+                "of no showtimes, no seats sold, or zero sales."
+                if status == "blocked" else
+                "The probe failed before confirming coverage. Missing data is not zero."
+            ),
         }
     output = REPORT_DIR / f"bms-district-{args.date}.json"
     output.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")

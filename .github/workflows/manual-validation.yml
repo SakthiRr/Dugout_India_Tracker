@@ -38,7 +38,6 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Collect Tamil Nadu PVR/INOX advance sales for each date
         if: inputs.run_pvr
-        continue-on-error: true
         env:
           PYTHONPATH: src
           PVR_MIN_INTERVAL: "1.0"
@@ -47,21 +46,38 @@ jobs:
           MOVIE: ${{ inputs.movie }}
           SHOW_DATES: ${{ inputs.show_dates }}
         run: |
+          mkdir -p data/reports
           IFS=',' read -ra DATES <<< "$SHOW_DATES"
+          failures=0
           for raw_date in "${DATES[@]}"; do
             show_date="$(echo "$raw_date" | xargs)"
             if [[ ! "$show_date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
               echo "::error::Invalid show date: $show_date (expected YYYY-MM-DD)"
-              exit 1
+              echo "- **$show_date:** INVALID DATE" >> "$GITHUB_STEP_SUMMARY"
+              failures=$((failures + 1))
+              continue
             fi
             echo "===== Collecting $MOVIE for $show_date ====="
-            python -m dugout_india.collectors.pvr_tamil_nadu --movie "$MOVIE" --date "$show_date"
+            if python -m dugout_india.collectors.pvr_tamil_nadu --movie "$MOVIE" --date "$show_date" 2>&1 | tee "data/reports/pvr-$show_date.log"; then
+              echo "- **$show_date:** Collector process completed. Check JSON output and coverage details." >> "$GITHUB_STEP_SUMMARY"
+            else
+              rc=${PIPESTATUS[0]}
+              echo "::warning::Collection failed for $show_date (exit $rc); continuing to next date."
+              echo "- **$show_date:** FAILED (exit $rc). See attached per-date log." >> "$GITHUB_STEP_SUMMARY"
+              failures=$((failures + 1))
+            fi
           done
-      - name: Upload tracker database
+          echo "Dates attempted: ${#DATES[@]}; failed dates: $failures"
+          if [[ "$failures" -gt 0 ]]; then
+            echo "One or more collection dates failed. This is a collection failure, not a successful data capture."
+          fi
+      - name: Upload tracker database and per-date reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: dugout-india-tamil-nadu-pvr-data
-          path: data/tracker.db
+          path: |
+            data/tracker.db
+            data/reports/
           if-no-files-found: ignore
           retention-days: 14

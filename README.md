@@ -45,6 +45,8 @@ The initial GitHub Actions workflow is manual only. No scheduled collection is e
 
 No live cinema/platform coverage is considered verified yet. The PVR/INOX API integration must pass a live, permitted test before it is treated as operational.
 
+See [Phase 1 source verification](docs/phase1-source-verification.md) for the provider decision matrix, test evidence and next approval gate.
+
 ## Project structure
 
 - `config/`: selected movies and collector configuration.
@@ -53,7 +55,6 @@ No live cinema/platform coverage is considered verified yet. The PVR/INOX API in
 - `src/`: collector and database code.
 - `tests/`: offline validation tests.
 - `.github/workflows/`: manual workflows.
-
 
 ## District source status
 

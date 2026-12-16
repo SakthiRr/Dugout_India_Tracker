@@ -29,22 +29,19 @@ A green offline test means the code and schema tests passed. It does not prove t
 
 ## Run one live PVR validation from Android
 
-Open the repository's Actions tab and select **Manual Tracker Validation and Booking Platform Probe**.
+A dedicated manual workflow has been added: **PVR INOX Seat Map Validation**.
 
-Use these inputs:
+1. Open the repository's Actions tab.
+2. Select **PVR INOX Seat Map Validation**.
+3. Tap **Run workflow**.
+4. Enter the movie title and one show date in YYYY-MM-DD format.
+5. Run the workflow.
 
-- Movie: a title currently listed by PVR/INOX (for example, Avengers: Doomsday)
-- City: Chennai (used only by the separate BMS/District probe)
-- Show dates: one date in YYYY-MM-DD format
-- Run BookMyShow and District probe: **false**
-- Run PVR/INOX direct API: **true**
-- Seat limit: leave at 2 (not used by the PVR collector)
+This dedicated workflow does not call BookMyShow or District. The PVR collector scans the Tamil Nadu city directory; it is not limited to Chennai.
 
-The PVR collector currently scans the Tamil Nadu city directory; the city input does not restrict that collector to Chennai.
+If authorized PVR proxy secrets are configured in the repository, the collector can use that configured route. Otherwise it makes the normal direct request from the GitHub runner, which may be blocked. Do not add proxy/fingerprint-evasion services or rotate IPs to defeat a block.
 
-If the repository has authorized PVR proxy secrets configured, the collector can use that configured route. Otherwise it makes the normal direct request from the GitHub runner, which may be blocked. Do not add proxy/fingerprint-evasion services or rotate IPs to defeat a block.
-
-After the run, open the artifact named `dugout-india-booking-platform-probe` and inspect the PVR log and SQLite database. Check the JSON summary for:
+After the run, open the artifact named `dugout-pvr-seatmap-validation` and inspect the PVR log and SQLite database. Check the JSON summary for:
 
 - `cinemas_discovered`
 - `matching_showtimes`

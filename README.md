@@ -27,7 +27,7 @@ The project is designed to build verified coverage across multiplexes, regional 
 1. Database schema and manual validation workflow.
 2. PVR/INOX proof of concept: cinema discovery, sessions and individual seat maps.
 3. Price and offer investigation for PVR/INOX.
-4. BookMyShow and District adapters.
+4. BookMyShow and District adapters, subject to each platform's permission and source-access rules.
 5. Regional platforms, direct cinema systems and independent theatres.
 6. Historical sales validation and broader national coverage.
 
@@ -53,3 +53,10 @@ No live cinema/platform coverage is considered verified yet. The PVR/INOX API in
 - `src/`: collector and database code.
 - `tests/`: offline validation tests.
 - `.github/workflows/`: manual workflows.
+
+
+## District source status
+
+District's published MCP manifest currently says third-party apps built on its MCP server are not permitted without an integration discussion. Dugout therefore does not call the District MCP endpoint. The repository includes a raw JSON import utility for payloads obtained through an authorised workflow; imports remain unreviewed and are not converted into sales or seat records automatically.
+
+See [the source strategy](docs/next-source-strategy.md) before attempting any District integration.

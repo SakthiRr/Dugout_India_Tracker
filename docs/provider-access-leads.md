@@ -113,3 +113,38 @@ No customer names, phone numbers, email addresses, payment details, booking refe
 ## Decision
 
 Contact CiniCloud first for a small Indian cinema pilot because its public product description explicitly covers theatre scheduling, screen/seat-layout management and finance/reporting. In parallel, approach Vista through its documented integration route and listed India business partner. Neither lead is an active integration until written approval and scoped credentials are received.
+
+
+## Priority 0: District official MCP (external app enablement required)
+
+Official integration page: https://studio.district.in/mcp/
+
+Published MCP endpoint: `https://mcp-server.district.in/v2/mcp`
+
+What District currently documents:
+- Movie and cinema discovery.
+- Showtimes, seat prices and seats-left information.
+- Live seat-map selection.
+- Guest access or mobile-number/OTP sign-in.
+- A documented custom-connector path for ChatGPT and selected developer tools.
+
+Critical integration limit:
+- District's page states that other web apps cannot sign in until District enables them and asks developers to contact `developers@district.in` for enablement.
+- ChatGPT custom-connector support does not automatically authorize a separate Dugout GitHub Actions client.
+- The public page describes both read and booking/payment operations. Dugout must request a read-only scope and must never invoke hold, book, pay or cancel operations.
+- No Dugout credential, external-app enablement, written permission or live capture has been verified.
+
+Request to District:
+1. Enable Dugout India Tracker as an external MCP client or provide the approved integration route.
+2. Confirm whether guest access is permitted for automated read-only discovery and seat-map retrieval.
+3. Provide the exact read-only tools/resources for city/movie/show discovery, seat maps, category prices and seat statuses.
+4. Confirm authentication/token handling, polling limits, retention and redistribution terms.
+5. Confirm whether the integration can be used from GitHub Actions and whether a sandbox exists.
+
+Do not copy Seatfinder's private/undocumented endpoint assumptions into the District MCP integration. Use the official MCP contract once enablement is granted.
+
+## BookMyShow: technical feasibility is not authorization
+
+Seatfinder's public README describes decrypting the AES seat-layout blob used by the BMS web client. That is useful evidence that a parser can technically extract seat data, but it is not an official BMS API or permission to collect it. BMS's published terms restrict commercial exploitation, reverse engineering and wholesale copying/reproduction of information from the service, and restrict obtaining information through means not intentionally made available.
+
+Decision: do not copy or deploy the Seatfinder BMS collector in Dugout Actions. Seek written permission or a partner feed first. Do not copy TLS fingerprint rotation, proxy support, or any access-control workaround.

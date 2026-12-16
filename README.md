@@ -71,3 +71,7 @@ The [show identity helper](src/dugout_india/collectors/session_identity.py) sepa
 ## Reference project review
 
 We reviewed public implementations of [Madanapalle Theatre Collection Tracker](https://github.com/sathvikm9/Madanapalle) and [seatfinder](https://github.com/AyushRajSinghParihar/seatfinder). The [reference-project review](docs/reference-project-review.md) records their demonstrated design patterns, Android-only limitations, licence/access cautions, and the next real-capture milestone.
+
+## Direct cinema-system access leads
+
+The [provider access leads and pilot plan](docs/provider-access-leads.md) documents official CiniCloud and Vista integration routes, India contact paths, the exact read-only data request, security requirements and acceptance criteria. These are research leads only; no vendor or cinema has granted Dugout access yet.

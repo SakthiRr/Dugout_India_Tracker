@@ -45,7 +45,7 @@ The initial GitHub Actions workflow is manual only. No scheduled collection is e
 
 No live cinema/platform coverage is considered verified yet. The PVR/INOX API integration must pass a live, permitted test before it is treated as operational.
 
-See [Phase 1 source verification](docs/phase1-source-verification.md) for the provider decision matrix and [Phase 2 PVR validation guide](docs/phase2-pvr-validation.md) for the collector changes and live-test instructions.
+See [Phase 1 source verification](docs/phase1-source-verification.md) for the provider decision matrix and [Phase 2 PVR validation guide](docs/phase2-pvr-validation.md) for the collector changes and live-test instructions. Run the dedicated [PVR INOX Seat Map Validation](../../actions/workflows/pvr-seatmap-validation.yml) workflow manually to test one movie/date.
 
 ## Project structure
 

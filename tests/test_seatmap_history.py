@@ -1,9 +1,12 @@
 from copy import deepcopy
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from dugout_india.collectors.seatmap_history import (
     build_seat_snapshot,
     diff_seat_snapshots,
+    persist_seat_snapshot,
 )
 
 
@@ -70,6 +73,26 @@ class SeatMapHistoryTests(unittest.TestCase):
         empty["rows"] = []
         with self.assertRaisesRegex(ValueError, "no named seats"):
             build_seat_snapshot({}, empty)
+
+    def test_persist_creates_immutable_snapshots_and_diff(self):
+        with TemporaryDirectory() as temp:
+            first_map = sample_map()
+            first_map["fetched_at"] = "2026-12-16T12:00:00+05:30"
+            first = build_seat_snapshot({}, first_map)
+            saved_first = persist_seat_snapshot(first, temp)
+            self.assertTrue(Path(saved_first["snapshot_path"]).exists())
+            self.assertIsNone(saved_first["diff_path"])
+
+            second_map = sample_map()
+            second_map["fetched_at"] = "2026-12-16T13:00:00+05:30"
+            second_map["rows"][0]["seats"][0]["status"] = "booked"
+            second = build_seat_snapshot({}, second_map)
+            saved_second = persist_seat_snapshot(second, temp)
+            self.assertTrue(Path(saved_second["snapshot_path"]).exists())
+            self.assertTrue(Path(saved_second["diff_path"]).exists())
+
+            with self.assertRaises(FileExistsError):
+                persist_seat_snapshot(second, temp)
 
     def test_unrecognized_provider_status_becomes_unknown(self):
         raw = sample_map()

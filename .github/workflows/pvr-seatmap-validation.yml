@@ -1,0 +1,76 @@
+name: PVR INOX Seat Map Validation
+
+on:
+  workflow_dispatch:
+    inputs:
+      movie:
+        description: Movie title to search across Tamil Nadu PVR/INOX cinemas
+        required: true
+        default: "Avengers: Doomsday"
+        type: string
+      show_date:
+        description: Show date (YYYY-MM-DD)
+        required: true
+        default: "2026-12-18"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pvr-seatmap-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate date input
+        env:
+          SHOW_DATE: ${{ inputs.show_date }}
+        run: |
+          if [[ ! "$SHOW_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "::error::Date must use YYYY-MM-DD format."
+            exit 1
+          fi
+          python - <<'PY'
+          import os
+          from datetime import date
+          date.fromisoformat(os.environ["SHOW_DATE"])
+          PY
+
+      - name: Collect PVR/INOX Tamil Nadu showtimes and seat maps
+        env:
+          PYTHONPATH: src
+          PVR_MIN_INTERVAL: "1.0"
+          PVR_PROXY_BASE: ${{ secrets.PVR_PROXY_BASE }}
+          PVR_PROXY_TOKEN: ${{ secrets.PVR_PROXY_TOKEN }}
+          MOVIE: ${{ inputs.movie }}
+          SHOW_DATE: ${{ inputs.show_date }}
+        run: |
+          mkdir -p data/reports
+          set -o pipefail
+          python -m dugout_india.collectors.pvr_tamil_nadu \
+            --movie "$MOVIE" --date "$SHOW_DATE" \
+            2>&1 | tee "data/reports/pvr-seatmap-$SHOW_DATE.json"
+          cat "data/reports/pvr-seatmap-$SHOW_DATE.json" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload database and validation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dugout-pvr-seatmap-validation
+          path: |
+            data/tracker.db
+            data/reports/
+          if-no-files-found: ignore
+          retention-days: 14

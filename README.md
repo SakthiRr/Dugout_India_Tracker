@@ -83,3 +83,8 @@ The [BMS capture-route review](docs/bms-capture-route-review.md) records inspect
 ## Direct cinema-system access leads
 
 The [provider access leads and pilot plan](docs/provider-access-leads.md) documents official CiniCloud and Vista integration routes, India contact paths, the exact read-only data request, security requirements and acceptance criteria. These are research leads only; no vendor or cinema has granted Dugout access yet.
+
+
+## Offline seat-map JSON import
+
+The history layer now includes an offline importer for a completed, permitted seat-map JSON export. It validates the show/seat-map envelope, rejects common credential fields, stores an immutable snapshot and writes a diff when a previous capture exists. It does not contact booking platforms or prove paid sales. See the [import guide](docs/seatmap-json-import.md).

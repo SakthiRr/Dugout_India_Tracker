@@ -22,8 +22,8 @@
         "offers": "unknown",
         "paid_sale_proof": false
       },
-      "evidence_note": "Seatfinder documents a technical client that decrypts the web client's AES seat-layout payload, but this is not an official public API or evidence of permission. BookMyShow terms restrict commercial exploitation, reverse engineering and wholesale reproduction/copying of site data, and prohibit obtaining information through means not intentionally made available. Existing GitHub-hosted probe returned HTTP 403. Automated collection permission is not established.",
-      "next_action": "Do not deploy the Seatfinder-style automated collector. Seek written Bigtree approval or an authorized partner feed; otherwise exclude BMS from automated collection.",
+      "evidence_note": "Seatfinder documents a technical client that decrypts the web client's AES seat-layout payload, but this is not an official public API or evidence of permission. BookMyShow terms restrict commercial exploitation, reverse engineering and wholesale reproduction/copying of site data, and prohibit obtaining information through means not intentionally made available. Existing GitHub-hosted probe returned HTTP 403. Automated collection permission is not established. Additional code review of viswanathanTJ/BookMyShow-Monitor (app/bms.py and app/parse.py) found an undocumented showtimes endpoint and a Playwright fallback for challenged requests; its parser exposes category-level availability, not individual seat IDs/statuses. This is not an authorised route and does not meet Dugout's seat-level requirement.",
+      "next_action": "Keep automated BMS collection disabled. Do not reproduce the undocumented endpoint, Playwright challenge fallback, or Seatfinder-style payload decryption. Only proceed after a documented permitted route (written approval or authorised partner feed) is available; then validate one show, individual seat map, category prices and two snapshots.",
       "last_tested": "2026-12-16"
     },
     {

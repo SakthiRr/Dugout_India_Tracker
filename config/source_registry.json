@@ -22,8 +22,8 @@
         "offers": "unknown",
         "paid_sale_proof": false
       },
-      "evidence_note": "Existing GitHub-hosted probe returned HTTP 403. Public projects demonstrate technical parsers, not permission or complete coverage. Automated collection permission is not established.",
-      "next_action": "Seek official/partner access or confirm a permitted user-controlled workflow before implementing a collector.",
+      "evidence_note": "Seatfinder documents a technical client that decrypts the web client's AES seat-layout payload, but this is not an official public API or evidence of permission. BookMyShow terms restrict commercial exploitation, reverse engineering and wholesale reproduction/copying of site data, and prohibit obtaining information through means not intentionally made available. Existing GitHub-hosted probe returned HTTP 403. Automated collection permission is not established.",
+      "next_action": "Do not deploy the Seatfinder-style automated collector. Seek written Bigtree approval or an authorized partner feed; otherwise exclude BMS from automated collection.",
       "last_tested": "2026-12-16"
     },
     {
@@ -40,8 +40,8 @@
         "offers": true,
         "paid_sale_proof": false
       },
-      "evidence_note": "District documentation advertises these read features. Third-party integration permission is not established; permission request is recorded as sent. No live Dugout integration or capture is verified.",
-      "next_action": "Wait for written permission and implement only approved read-only operations.",
+      "evidence_note": "District's official MCP page now publicly documents https://mcp-server.district.in/v2/mcp, guest or mobile-OTP sign-in, movie/show discovery, seat prices, seats-left and live seat-map capabilities. It explicitly says other web apps cannot sign in until District enables them; ChatGPT custom-connector support is documented, but that does not authorize a GitHub Actions client or Dugout's external data collection. Prior integration enquiry is recorded as sent; no approval, scoped credential or live Dugout capture is verified.",
+      "next_action": "Ask developers@district.in to enable/approve Dugout as an external integration for read-only movie discovery, showtimes, seat maps, category prices and seat statuses; request the approved MCP client/auth flow, guest-vs-registered limits, rate limits and data-retention terms. Do not build a GitHub Actions client until approval.",
       "last_tested": "2026-12-16"
     },
     {

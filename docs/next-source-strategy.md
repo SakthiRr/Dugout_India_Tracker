@@ -62,9 +62,9 @@ Source: https://static.justickets.in/purchase_policy.html
 
 ### Cinema-management / POS integration lead
 
-CiniCloud is a Chennai-based theatre-management and ticketing software provider. Its public company profile says its platform manages screens, seat layouts, scheduling and ticketing, and integrates with BookMyShow, Paytm and TicketNew. This is a potential route to ask about an authorized theatre-side data feed, not proof that a third-party API is currently available or that it covers all India.
+CiniCloud's official website describes a cloud cinema-management and ticketing platform with screen management, seat-layout management, scheduling, finance/reporting and ticket inventory distributed through multiple channels. It advertises API integrations with other platforms and a partner/contact route. Its public operator plans are priced for cinemas and include per-ticket fees; those are not a suitable purchase for Dugout. The only sensible route to explore is a no-cost or non-commercial read-only data partnership, if CiniCloud is willing. No public developer API documentation or third-party research access has been verified.
 
-Source: https://yourstory.com/companies/cinicloud
+Source: https://www.cinicloud.com/
 
 **Preferred long-term route:** obtain read-only data partnerships with cinema operators or their ticketing/POS vendors. An authorized operator-side feed could potentially provide the same inventory across multiple booking channels and may be more useful for accurate prices and seat states than any single consumer aggregator. Coverage, fields, commercial terms and retention rights must be confirmed in writing.
 

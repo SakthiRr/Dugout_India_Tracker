@@ -32,6 +32,30 @@ def matches_movie(candidate: str, requested: str) -> bool:
     return bool(q and (q in c or c in q))
 
 
+def normalize_seat_status(raw_code):
+    """Map only source codes verified by the licensed reference parser."""
+    if raw_code == 1:
+        return "available"
+    if raw_code == 2:
+        return "sold_or_taken"
+    return "unknown"
+
+
+def ensure_movie(db, title: str, language: str | None = None) -> int:
+    """Create/find a movie record without inventing a release date."""
+    row = db.execute(
+        "SELECT movie_id FROM movies WHERE canonical_title=? AND COALESCE(language,'')=COALESCE(?,'')",
+        (title, language),
+    ).fetchone()
+    if row:
+        return row[0]
+    cur = db.execute(
+        "INSERT INTO movies(canonical_title, language) VALUES(?, ?)",
+        (title, language),
+    )
+    return cur.lastrowid
+
+
 def connect():
     DB_PATH.parent.mkdir(parents=True, exist_ok=True)
     db = sqlite3.connect(DB_PATH)
@@ -117,12 +141,7 @@ def capture_seats(db, run_id, platform_id, showtime_id, theatre_id, city, token,
                     continue
                 source_seat_id = f"{row_label}:{label}"
                 raw_code = seat.get("s")
-                if raw_code == 1:
-                    status = "available"
-                elif raw_code == 2:
-                    status = "sold_or_taken"
-                else:
-                    status = "unknown"
+                status = normalize_seat_status(raw_code)
                 db.execute(
                     """INSERT OR IGNORE INTO seat_definitions
                     (showtime_id,source_seat_id,row_label,seat_label,seat_category)
@@ -220,16 +239,7 @@ def run(movie: str, show_date: str):
                             (theatre_id, screen_name, show.get("format") or show.get("experience")),
                         ).lastrowid
                     source_show_id = str(token or f"{cinema_id}|{show.get('date')}|{show.get('time')}|{screen_name}")
-                    db.execute(
-                        """INSERT INTO movies(canonical_title,release_date) 
-                        SELECT ?, '2026-12-18' WHERE NOT EXISTS
-                        (SELECT 1 FROM movies WHERE canonical_title=? AND release_date='2026-12-18')""",
-                        (movie, movie),
-                    )
-                    movie_id = db.execute(
-                        "SELECT movie_id FROM movies WHERE canonical_title=? AND release_date='2026-12-18'",
-                        (movie,),
-                    ).fetchone()[0]
+                    movie_id = ensure_movie(db, movie, show.get("language"))
                     db.execute(
                         """INSERT INTO showtimes(movie_id,theatre_id,screen_id,platform_id,source_showtime_id,
                         show_date,show_time,language,format,booking_url,first_seen_at,last_seen_at)
@@ -249,7 +259,6 @@ def run(movie: str, show_date: str):
                              "PVR reference flow inspected so far does not expose verified category/paid-price/fee/offer data.",
                              theatre_id, showtime_id)
                     if token:
-                        before = db.execute("SELECT COUNT(*) FROM seat_snapshots WHERE run_id=?", (run_id,)).fetchone()[0]
                         captured = capture_seats(db, run_id, platform_id, showtime_id, theatre_id, city, token, observed)
                         seats_seen += captured
                         if captured:

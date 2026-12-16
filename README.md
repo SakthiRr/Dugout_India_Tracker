@@ -39,13 +39,11 @@ Requires Python 3.11+.
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
 
-The initial GitHub Actions workflow is manual only. No scheduled collection is enabled.
-
 ## Current verification status
 
-No live cinema/platform coverage is considered verified yet. The PVR/INOX API integration must pass a live, permitted test before it is treated as operational.
+**No live cinema/platform coverage is verified.** Previous GitHub-hosted probes returned access blocks or had no permission evidence. The validation workflow has therefore been changed to offline-only: it runs tests and produces a source-readiness report but does not contact booking platforms. A green workflow run is not a live capture.
 
-See [Phase 1 source verification](docs/phase1-source-verification.md) for the provider decision matrix and [Phase 2 PVR validation guide](docs/phase2-pvr-validation.md) for the collector changes and live-test instructions. Run the dedicated [PVR INOX Seat Map Validation](../../actions/workflows/pvr-seatmap-validation.yml) workflow manually to test one movie/date.
+No scheduled collection is enabled. Do not re-enable a provider probe until written permission or another clearly permitted access route is recorded in `config/source_registry.json`.
 
 ## Project structure
 
@@ -54,18 +52,22 @@ See [Phase 1 source verification](docs/phase1-source-verification.md) for the pr
 - `sql/`: database schema.
 - `src/`: collector and database code.
 - `tests/`: offline validation tests.
-- `.github/workflows/`: manual workflows.
+- `.github/workflows/`: offline validation and reporting.
 
 ## District source status
 
-District's published MCP manifest currently says third-party apps built on its MCP server are not permitted without an integration discussion. Dugout therefore does not call the District MCP endpoint. The repository includes a raw JSON import utility for payloads obtained through an authorised workflow; imports remain unreviewed and are not converted into sales or seat records automatically.
+District's published MCP manifest says third-party apps built on its MCP server are not permitted without an integration discussion. Dugout therefore does not call the District MCP endpoint. The repository includes a raw JSON import utility for payloads obtained through an authorised workflow; imports remain unreviewed and are not converted into sales or seat records automatically.
 
-See [the source strategy](docs/next-source-strategy.md) before attempting any District integration. The shared adapter layer now includes an [authorized manual JSON intake adapter](docs/manual-json-adapter.md); it archives permitted exports as unreviewed raw evidence only and does not infer sales.
+See [the source strategy](docs/next-source-strategy.md) before attempting any District integration. The shared adapter layer includes an [authorized manual JSON intake adapter](docs/manual-json-adapter.md); it archives permitted exports as unreviewed raw evidence only and does not infer sales.
 
 ## Provider-independent source registry
 
-The provider/source status and capability ledger is maintained in [`config/source_registry.json`](config/source_registry.json). It separates access permission from advertised data features and records blocked, permission-required and untested sources without treating missing data as zero. See the [source registry guide](docs/source-registry.md). Generate a downloadable readiness report with the [Source Readiness Report workflow](../../actions/workflows/source-readiness-report.yml), or run `PYTHONPATH=src python -m dugout_india.source_report` locally. The report is an access/capability inventory only; it does not collect booking data.
+The provider/source status and capability ledger is maintained in [`config/source_registry.json`](config/source_registry.json). It separates access permission from advertised data features and records blocked, permission-required and untested sources without treating missing data as zero. See the [source registry guide](docs/source-registry.md). Generate a source-readiness report with the [Source Readiness Report workflow](../../actions/workflows/source-readiness-report.yml), or run `PYTHONPATH=src python -m dugout_india.source_report` locally. The report is an access/capability inventory only; it does not collect booking data.
+
+## Show identity and replacement handling
+
+The [show identity helper](src/dugout_india/collectors/session_identity.py) separates a scheduled slot (venue + date + timezone-aware start time) from the exact provider session revision. If a cinema replaces a session but keeps the same start time, the change is classified as a replacement rather than a second show. A show is classified as removed only when the source has completed discovery for that venue/date; failed or partial discovery must never be treated as removal.
 
 ## Reference project review
 
-We reviewed public implementations of [Madanapalle Theatre Collection Tracker](https://github.com/sathvikm9/Madanapalle) and [seatfinder](https://github.com/AyushRajSinghParihar/seatfinder). The [reference-project review](docs/reference-project-review.md) records what their published designs demonstrate, what does not fit Dugout's Android-only constraint, licence/access cautions, and the next real-capture milestone.
+We reviewed public implementations of [Madanapalle Theatre Collection Tracker](https://github.com/sathvikm9/Madanapalle) and [seatfinder](https://github.com/AyushRajSinghParihar/seatfinder). The [reference-project review](docs/reference-project-review.md) records their demonstrated design patterns, Android-only limitations, licence/access cautions, and the next real-capture milestone.

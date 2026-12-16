@@ -2,6 +2,7 @@ import sqlite3
 import unittest
 
 from dugout_india.collectors.pvr_tamil_nadu import (
+    classify_session_error,
     ensure_movie,
     matches_movie,
     norm,
@@ -31,6 +32,17 @@ class SeatStatusTests(unittest.TestCase):
         for code in (None, 0, 3, "1", "2", "blocked"):
             with self.subTest(code=code):
                 self.assertEqual(normalize_seat_status(code), "unknown")
+
+
+class CoverageClassificationTests(unittest.TestCase):
+    def test_closed_booking_window_is_unavailable_not_failure(self):
+        self.assertEqual(classify_session_error("closed"), "unavailable")
+
+    def test_upstream_block_is_blocked(self):
+        self.assertEqual(classify_session_error("blocked: upstream returned 403"), "blocked")
+
+    def test_other_errors_are_failures(self):
+        self.assertEqual(classify_session_error("timeout"), "failed")
 
 
 class MovieDatabaseTests(unittest.TestCase):

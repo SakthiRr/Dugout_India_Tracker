@@ -65,3 +65,7 @@ See [the source strategy](docs/next-source-strategy.md) before attempting any Di
 ## Provider-independent source registry
 
 The provider/source status and capability ledger is maintained in [`config/source_registry.json`](config/source_registry.json). It separates access permission from advertised data features and records blocked, permission-required and untested sources without treating missing data as zero. See the [source registry guide](docs/source-registry.md). Generate a downloadable readiness report with the [Source Readiness Report workflow](../../actions/workflows/source-readiness-report.yml), or run `PYTHONPATH=src python -m dugout_india.source_report` locally. The report is an access/capability inventory only; it does not collect booking data.
+
+## Reference project review
+
+We reviewed public implementations of [Madanapalle Theatre Collection Tracker](https://github.com/sathvikm9/Madanapalle) and [seatfinder](https://github.com/AyushRajSinghParihar/seatfinder). The [reference-project review](docs/reference-project-review.md) records what their published designs demonstrate, what does not fit Dugout's Android-only constraint, licence/access cautions, and the next real-capture milestone.

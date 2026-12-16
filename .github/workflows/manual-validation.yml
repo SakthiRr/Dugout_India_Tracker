@@ -1,38 +1,13 @@
-name: Manual Tracker Validation and Booking Platform Probe
+name: Offline Tracker Validation
 
 on:
   workflow_dispatch:
-    inputs:
-      movie:
-        description: Movie title to track
-        required: true
-        default: "Avengers: Doomsday"
-        type: string
-      city:
-        description: City to test (start with Chennai)
-        required: true
-        default: Chennai
-        type: string
-      show_dates:
-        description: Comma-separated show dates (YYYY-MM-DD)
-        required: true
-        default: '2026-12-17,2026-12-18'
-        type: string
-      run_platform_probe:
-        description: Test BookMyShow and District showtimes and PVR/INOX seat maps
-        required: true
-        default: true
-        type: boolean
-      seat_limit:
-        description: Maximum seat maps per platform per date (0 to 5)
-        required: true
-        default: '2'
-        type: string
-      run_pvr:
-        description: Also test the PVR/INOX direct API (currently blocked on GitHub runners)
-        required: true
-        default: false
-        type: boolean
+  push:
+    paths:
+      - "src/**"
+      - "tests/**"
+      - "sql/**"
+      - ".github/workflows/manual-validation.yml"
 
 permissions:
   contents: read
@@ -49,99 +24,23 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run offline tests
+      - name: Run offline test suite
         env:
           PYTHONPATH: src
         run: python -m unittest discover -s tests -v
 
-      - name: Install pinned read-only BMS and District reference
-        if: inputs.run_platform_probe
-        run: |
-          git clone https://github.com/AyushRajSinghParihar/seatfinder.git seatfinder-reference
-          cd seatfinder-reference
-          git checkout 4f265c5346269b9572ec182842b29b7be68ffe8f
-          python -m pip install .
-
-      - name: Probe BookMyShow and District for PVR/INOX
-        if: inputs.run_platform_probe
+      - name: Generate source readiness report
         env:
           PYTHONPATH: src
-          MOVIE: ${{ inputs.movie }}
-          CITY: ${{ inputs.city }}
-          SHOW_DATES: ${{ inputs.show_dates }}
-          SEAT_LIMIT: ${{ inputs.seat_limit }}
-        run: |
-          set -o pipefail
-          mkdir -p data/reports
-          IFS=',' read -ra DATES <<< "$SHOW_DATES"
-          failures=0
-          blocked=0
-          for raw_date in "${DATES[@]}"; do
-            show_date="$(echo "$raw_date" | xargs)"
-            if [[ ! "$show_date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
-              echo "::error::Invalid show date: $show_date (expected YYYY-MM-DD)"
-              echo "- **$show_date:** INVALID DATE" >> "$GITHUB_STEP_SUMMARY"
-              failures=$((failures + 1))
-              continue
-            fi
-            echo "===== BMS + District: $MOVIE / $CITY / $show_date ====="
-            if python -m dugout_india.collectors.bms_district_probe --city "$CITY" --movie "$MOVIE" --date "$show_date" --seat-limit "$SEAT_LIMIT" 2>&1 | tee "data/reports/bms-district-$show_date.log"; then
-              if grep -q '"status": "data_found"' "data/reports/bms-district-$show_date.log"; then
-                echo "- **$show_date:** Data found; inspect JSON for matching listings and seat maps." >> "$GITHUB_STEP_SUMMARY"
-              elif grep -q '"status": "blocked"' "data/reports/bms-district-$show_date.log"; then
-                echo "- **$show_date:** UPSTREAM BLOCKED (403/429 or anti-bot response). No sales conclusion can be drawn." >> "$GITHUB_STEP_SUMMARY"
-                blocked=$((blocked + 1))
-              else
-                echo "- **$show_date:** No matching PVR/INOX showtimes confirmed. This is not zero sales." >> "$GITHUB_STEP_SUMMARY"
-              fi
-            else
-              rc=${PIPESTATUS[0]}
-              echo "::error::Unexpected probe failure for $show_date (exit $rc)."
-              echo "- **$show_date:** PROBE FAILED (exit $rc)." >> "$GITHUB_STEP_SUMMARY"
-              failures=$((failures + 1))
-            fi
-          done
-          echo "Dates attempted: ${#DATES[@]}; upstream-blocked: $blocked; unexpected failures: $failures"
-          if [[ "$failures" -gt 0 ]]; then exit 1; fi
+        run: python -m dugout_india.source_report
 
-      - name: Collect Tamil Nadu PVR/INOX direct API
-        if: inputs.run_pvr
-        env:
-          PYTHONPATH: src
-          PVR_MIN_INTERVAL: "1.0"
-          PVR_PROXY_BASE: ${{ secrets.PVR_PROXY_BASE }}
-          PVR_PROXY_TOKEN: ${{ secrets.PVR_PROXY_TOKEN }}
-          MOVIE: ${{ inputs.movie }}
-          SHOW_DATES: ${{ inputs.show_dates }}
+      - name: State live-data limitation
         run: |
-          set -o pipefail
-          mkdir -p data/reports
-          IFS=',' read -ra DATES <<< "$SHOW_DATES"
-          failures=0
-          for raw_date in "${DATES[@]}"; do
-            show_date="$(echo "$raw_date" | xargs)"
-            if [[ ! "$show_date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
-              echo "::error::Invalid show date: $show_date"
-              failures=$((failures + 1))
-              continue
-            fi
-            if python -m dugout_india.collectors.pvr_tamil_nadu --movie "$MOVIE" --date "$show_date" 2>&1 | tee "data/reports/pvr-$show_date.log"; then
-              echo "- **PVR direct $show_date:** Collector process completed; inspect coverage details." >> "$GITHUB_STEP_SUMMARY"
-            else
-              rc=${PIPESTATUS[0]}
-              echo "- **PVR direct $show_date:** FAILED (exit $rc)." >> "$GITHUB_STEP_SUMMARY"
-              failures=$((failures + 1))
-            fi
-          done
-          if [[ "$failures" -gt 0 ]]; then exit 1; fi
-
-      - name: Upload tracker database and platform reports
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: dugout-india-booking-platform-probe
-          path: |
-            data/tracker.db
-            data/reports/
-          if-no-files-found: ignore
-          retention-days: 14
+          {
+            echo "## Collection status"
+            echo
+            echo "- This workflow performs offline validation only."
+            echo "- It does not contact BookMyShow, District, PVR INOX, TicketNew or Justickets."
+            echo "- A green test result is not a live cinema capture."
+            echo "- No live source is enabled until its access status is verified."
+          } >> "$GITHUB_STEP_SUMMARY"

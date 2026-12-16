@@ -1,6 +1,5 @@
 from copy import deepcopy
-
-import pytest
+import unittest
 
 from dugout_india.collectors.seatmap_history import (
     build_seat_snapshot,
@@ -32,52 +31,53 @@ def sample_map():
     }
 
 
-def test_snapshot_keeps_booked_held_unknown_separate():
-    snapshot = build_seat_snapshot(
-        {"movie": "Avengers: Doomsday", "city": "Chennai",
-         "venue": "INOX Marina Mall", "starts_at": "2026-12-17T23:50+05:30"},
-        sample_map(),
-    )
-    assert snapshot["summary"]["total_seats"] == 4
-    assert snapshot["summary"]["available"] == 1
-    assert snapshot["summary"]["booked_status"] == 1
-    assert snapshot["summary"]["held"] == 1
-    assert snapshot["summary"]["unknown"] == 1
-    assert snapshot["summary"]["booked_status_price_estimate"] == 210.98
-    assert snapshot["summary"]["paid_sales_verified"] is False
+class SeatMapHistoryTests(unittest.TestCase):
+    def test_snapshot_keeps_booked_held_unknown_separate(self):
+        snapshot = build_seat_snapshot(
+            {"movie": "Avengers: Doomsday", "city": "Chennai",
+             "venue": "INOX Marina Mall", "starts_at": "2026-12-17T23:50+05:30"},
+            sample_map(),
+        )
+        self.assertEqual(snapshot["summary"]["total_seats"], 4)
+        self.assertEqual(snapshot["summary"]["available"], 1)
+        self.assertEqual(snapshot["summary"]["booked_status"], 1)
+        self.assertEqual(snapshot["summary"]["held"], 1)
+        self.assertEqual(snapshot["summary"]["unknown"], 1)
+        self.assertEqual(snapshot["summary"]["booked_status_price_estimate"], 210.98)
+        self.assertFalse(snapshot["summary"]["paid_sales_verified"])
+
+    def test_diff_reports_seat_transitions_without_claiming_sales(self):
+        first = build_seat_snapshot({}, sample_map())
+        changed = sample_map()
+        changed["fetched_at"] = "2026-12-16T13:00:00+05:30"
+        changed["rows"][0]["seats"][0]["status"] = "booked"
+        second = build_seat_snapshot({}, changed)
+        diff = diff_seat_snapshots(first, second)
+        self.assertEqual(diff["compared_seats"], 4)
+        self.assertEqual(diff["transition_counts"], {"available->booked": 1})
+        self.assertFalse(diff["paid_sales_verified"])
+
+    def test_different_shows_cannot_be_compared(self):
+        first = build_seat_snapshot({}, sample_map())
+        other = deepcopy(sample_map())
+        other["show_id"] = "district|cinema-2|session-10|2026-12-17"
+        second = build_seat_snapshot({}, other)
+        with self.assertRaisesRegex(ValueError, "different shows"):
+            diff_seat_snapshots(first, second)
+
+    def test_empty_seatmap_is_rejected(self):
+        empty = sample_map()
+        empty["rows"] = []
+        with self.assertRaisesRegex(ValueError, "no named seats"):
+            build_seat_snapshot({}, empty)
+
+    def test_unrecognized_provider_status_becomes_unknown(self):
+        raw = sample_map()
+        raw["rows"][0]["seats"][0]["status"] = "blocked_by_provider"
+        snapshot = build_seat_snapshot({}, raw)
+        self.assertEqual(snapshot["summary"]["unknown"], 2)
+        self.assertEqual(snapshot["summary"]["booked_status"], 1)
 
 
-def test_diff_reports_seat_transitions_without_claiming_sales():
-    first = build_seat_snapshot({}, sample_map())
-    changed = sample_map()
-    changed["fetched_at"] = "2026-12-16T13:00:00+05:30"
-    changed["rows"][0]["seats"][0]["status"] = "booked"
-    second = build_seat_snapshot({}, changed)
-    diff = diff_seat_snapshots(first, second)
-    assert diff["compared_seats"] == 4
-    assert diff["transition_counts"] == {"available->booked": 1}
-    assert diff["paid_sales_verified"] is False
-
-
-def test_different_shows_cannot_be_compared():
-    first = build_seat_snapshot({}, sample_map())
-    other = deepcopy(sample_map())
-    other["show_id"] = "district|cinema-2|session-10|2026-12-17"
-    second = build_seat_snapshot({}, other)
-    with pytest.raises(ValueError, match="different shows"):
-        diff_seat_snapshots(first, second)
-
-
-def test_empty_or_unidentified_seatmap_is_rejected():
-    empty = sample_map()
-    empty["rows"] = []
-    with pytest.raises(ValueError, match="no named seats"):
-        build_seat_snapshot({}, empty)
-
-
-def test_unknown_provider_status_is_not_assumed_booked():
-    raw = sample_map()
-    raw["rows"][0]["seats"][0]["status"] = "blocked_by_provider"
-    snapshot = build_seat_snapshot({}, raw)
-    assert snapshot["summary"]["unknown"] == 2
-    assert snapshot["summary"]["booked_status"] == 1
+if __name__ == "__main__":
+    unittest.main()

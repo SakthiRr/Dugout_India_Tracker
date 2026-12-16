@@ -7,6 +7,9 @@ from __future__ import annotations
 
 from collections import Counter
 from datetime import datetime, timezone
+import json
+from pathlib import Path
+import re
 from typing import Any
 
 
@@ -164,4 +167,55 @@ def diff_seat_snapshots(
             "completed or paid transactions. Held and unknown seats are not "
             "counted as paid sales."
         ),
+    }
+
+
+
+def persist_seat_snapshot(
+    snapshot: dict[str, Any],
+    data_dir: str | Path = "data",
+) -> dict[str, str | None]:
+    """Persist an immutable snapshot and, when possible, its diff from the last one."""
+    platform = str(snapshot.get("platform") or "")
+    show_id = str(snapshot.get("show_id") or "")
+    captured_at = str(snapshot.get("captured_at") or "")
+    if not platform or not show_id or not captured_at:
+        raise ValueError("snapshot platform, show_id and captured_at are required")
+
+    safe_show = re.sub(r"[^A-Za-z0-9_.-]+", "_", show_id).strip("._")
+    safe_time = re.sub(r"[^0-9TZ-]+", "-", captured_at).strip("-")
+    if not safe_show or not safe_time:
+        raise ValueError("snapshot identity cannot be converted to a safe filename")
+
+    root = Path(data_dir)
+    show_dir = root / "snapshots" / platform / safe_show
+    show_dir.mkdir(parents=True, exist_ok=True)
+    target = show_dir / f"{safe_time}.json"
+    if target.exists():
+        raise FileExistsError(f"refusing to overwrite snapshot: {target}")
+
+    prior_files = sorted(show_dir.glob("*.json"))
+    previous = None
+    if prior_files:
+        previous = json.loads(prior_files[-1].read_text(encoding="utf-8"))
+
+    target.write_text(
+        json.dumps(snapshot, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
+
+    diff_path: Path | None = None
+    if previous is not None:
+        diff = diff_seat_snapshots(previous, snapshot)
+        diff_dir = root / "diffs" / platform / safe_show
+        diff_dir.mkdir(parents=True, exist_ok=True)
+        diff_path = diff_dir / f"{safe_time}.json"
+        diff_path.write_text(
+            json.dumps(diff, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+            encoding="utf-8",
+        )
+
+    return {
+        "snapshot_path": str(target),
+        "diff_path": str(diff_path) if diff_path else None,
     }

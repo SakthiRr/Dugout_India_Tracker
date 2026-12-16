@@ -1,70 +1,78 @@
-# Dugout India Tracker — Parallel Pilot Plan
+# Dugout India Tracker — Revised Parallel Access Plan
 
 Updated: 2026-12-16
 
-## Objective
+## Strategic change
 
-Secure one explicitly authorized cinema data pilot and prove a real, repeatable seat-map capture. A green test suite, public show listing, or unavailable-seat count is not a live booking-data milestone.
+Direct independent-cinema outreach is no longer the primary plan. It is unlikely that cinema owners will share internal seat-level booking data with an unknown project. Do not spend time calling local theatres unless the user later chooses that route.
 
-## Track A — Platform / ticketing integration
+The project will pursue existing platform/vendor integration channels and learn from maintainers of working trackers. A maintainer's scraper or personal access is not transferable authorization, and a public repository is not a data feed.
 
-### A1. District
+## Track 1 — Official platform access
 
-- Status: permission requested; no external GitHub Actions authorization or credentials confirmed.
-- Follow-up email to `developers@district.in` has been sent.
-- Official MCP documentation describes movie discovery, showtimes, seat prices, seats-left and live seat maps, but says external web apps need District enablement.
-- Next: wait for a written response; if approved, obtain the permitted client/auth flow, scope, rate limits and retention terms before implementation.
-- Do not treat the ChatGPT connector as authorization for a separate GitHub Actions client.
+### District
+- Follow-up to developers@district.in has been sent.
+- Official MCP documentation describes movie discovery, showtimes, seat prices, seats-left and live seat maps, but external web apps require District enablement.
+- Wait for written approval and an approved client/auth flow before building a GitHub Actions client.
+- The ChatGPT District connector does not authorize Dugout's independent GitHub Actions collector.
 
-### A2. CiniCloud
+### CiniCloud
+- Initial email has already been sent; do not duplicate it.
+- Next route: official discovery-call/contact channel, asking whether CiniCloud offers a documented read-only API, partner export, or data-sharing programme for a tracker.
+- No API access or approval is confirmed.
 
-- Status: integration lead only; no API access or pilot approval confirmed.
-- User has already emailed the CiniCloud contact previously identified. Do not send a duplicate.
-- Next: if no response, use CiniCloud's official discovery-call/contact route and ask for a single-cinema read-only pilot or an authorized export.
-- CiniCloud publicly describes cinema management/ticketing software and identifies ARRS Multiplex as a customer; this does not establish API availability for Dugout.
+### Vista / India integration partner
+- Vista documents integration APIs for films, sessions and seating; tenant access and licensing are controlled by Vista and the cinema.
+- Ask for an integration partner conversation and a sandbox/read-only API route that can be sponsored by an existing tenant.
+- No credentials or permission are confirmed.
 
-### A3. Vista
+## Track 2 — Existing tracker maintainers (technical collaboration, not data access)
 
-- Status: documented APIs exist; tenant access and authorization are controlled by Vista representatives and cinema licensing.
-- Next: approach Vista through its official contact route / local representative and request a cinema-sponsored sandbox plus a read-only API user.
-- Ask specifically for film, session, seating/seat status, ticket category and price data. No booking, payment, cancellation or customer PII.
-- No Vista credentials or permission are currently available.
+Contact maintainers to ask how they validate their source access, whether they know of an authorized public/partner feed, and whether they are open to a technical discussion. Do not ask for cookies, tokens, private credentials, anti-bot workarounds or raw customer data.
 
-## Track B — Direct cinema pilot (Kovilpatti shortlist)
+1. **BookMyShow Monitor** — https://github.com/viswanathanTJ/BookMyShow-Monitor
+   - README documents showtimes, seat-class prices and availability, plus a REST API for its own running instance.
+   - It explicitly says plain HTTP GitHub Actions runs can be blocked by Cloudflare and that its browser fallback is local Chromium; it says a home connection is needed.
+   - Useful for understanding monitoring/state-diff architecture, but its local REST API is not a shared public data service and its GitHub Actions mode is not a dependable Dugout source.
 
-All three are independently operated local venues according to public cinema listings. Public listing details are leads only; confirm the correct operator/manager and current contact before relying on them.
+2. **District Ticket Tracker** — https://github.com/itsmessk/district-ticket-tracker
+   - README says District is the supported source, but GitHub Actions is blocked (403); cloud-host IP ranges may also fail.
+   - It is a personal notification tool, not a reusable live data API.
+   - Useful for failure-state handling and change alerts; not a reliable GitHub-hosted source for Dugout.
 
-1. **Shanmuga Theatre, Kovilpatti** — listed on District; public directory phone: 093849 07689. A second public directory number is 090800 53545. Best first outreach because a phone contact is listed and it is visible on District. Phone numbers are third-party directory listings, not independently verified.
-2. **Sathyabama (SBT) Multiplex, Kovilpatti** — listed on BookMyShow; public business listing phone: +91 99943 83751. Ask the operator directly for permission; do not scrape BMS.
-3. **Lakshmi Multiplex, Kovilpatti** — listed on District; independent twin-screen venue. No verified direct operator phone identified in this research.
+3. **Madanapalle Theatre Collection Tracker** — https://github.com/sathvikm9/Madanapalle
+   - README describes real seat/category capture and an audit trail, but relies on an always-on local Chrome extension/agent for final captures; GitHub Actions is not used for the final-minute job.
+   - Its successful architecture depends on an always-on local computer, which does not fit Dugout's Android-only operating constraint.
+   - Repo has no declared licence; do not copy code without permission. Ask maintainer only about architecture and authorized source route.
 
-### First-pilot request
+4. **Seatfinder** — https://github.com/AyushRajSinghParihar/seatfinder
+   - MIT-licensed read-only CLI with BMS and District seat-map parsing.
+   - README documents TLS fingerprint rotation and proxy support for BMS. Dugout will not copy or use those bypass techniques.
+   - Useful only as a reference for output schema and parser/test structure; technical feasibility does not grant source authorization.
 
-Ask the cinema owner/manager for written permission for one selected movie and a limited period. Preferred data path, in order:
+## Track 3 — Data acquisition model compatible with Android + GitHub
 
-1. Operator-provided read-only API or approved export from its ticketing/POS vendor.
-2. Operator-generated CSV/JSON seat-map and price snapshots at agreed intervals.
-3. A supervised manual export for a one-show proof of concept.
+Prioritize options that do not require the user to keep a PC or phone running:
 
-Required fields: cinema/screen, movie, show date/time and session ID, seat identifier, seat category, displayed price, current availability/status, capture timestamp, and source/export identifier.
+1. Written partner API / authorized data export from District, CiniCloud, Vista or another ticketing/POS provider.
+2. An existing tracker operator offers a documented, permitted feed/API and explicitly authorizes Dugout to consume it.
+3. A public, provider-authorized downloadable dataset or scheduled export with clear reuse rights.
 
-Do not request customer names, phone numbers, payment details, booking references or other personal data. Do not hold/book/cancel seats. Never infer paid sales from unavailable seats; report only seat-status movement unless the operator provides reconciled transaction evidence.
+If none exists, mark the source blocked/permission-required. Do not disguise a blocked source as live, use an unapproved scraper, or build more empty infrastructure.
 
 ## Proof-of-live acceptance criteria
 
-A pilot is considered live only after all are true:
-
-- Written authorization and an identified source/export route are recorded.
-- One real movie/show is discovered from that authorized source.
-- At least two timestamped snapshots are captured for the same show.
-- Seat identifiers, categories and displayed prices are preserved with provenance.
-- A diff reports changes between snapshots.
-- Blocked, missing, partial and unavailable data are kept distinct from zero.
-- Tests validate the saved real-source sample; synthetic fixtures are labelled as fixtures.
+- Written permission or clear published authorization for the exact data route.
+- One real movie/show response from that route.
+- Two timestamped captures of the same show.
+- Seat IDs, categories, prices and statuses retained with source provenance.
+- A repeatable diff between snapshots.
+- Missing, blocked, partial and unavailable states kept distinct from zero.
+- Paid sales claimed only when supported by transaction-level or provider-reconciled evidence.
 
 ## Immediate execution order
 
-1. Await District's already-sent follow-up; do not build an unauthorized District client.
-2. Contact Shanmuga Theatre as the first local pilot lead; if no response, approach SBT, then Lakshmi.
-3. Continue CiniCloud and Vista vendor routes in parallel, without duplicating the CiniCloud email already sent.
-4. Implement only the adapter/export format after a cinema or vendor authorizes a concrete data route.
+1. Wait for District's already-sent follow-up.
+2. Pursue CiniCloud and Vista official integration routes in parallel.
+3. Open technical discussions with the four tracker maintainers above, focusing on authorized source access and Android/GitHub-compatible deployment.
+4. Build no new provider collector until one concrete authorized feed or export is available.

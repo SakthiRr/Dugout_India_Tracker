@@ -147,3 +147,20 @@ CREATE TABLE IF NOT EXISTS coverage_observations (
     status TEXT NOT NULL CHECK (status IN ('verified', 'partial', 'unavailable', 'blocked', 'failed', 'unknown')),
     details TEXT
 );
+
+
+-- Raw source imports are retained for later, permission-aware mapping.
+-- They are not treated as normalized showtime, seat, price, or sales records.
+CREATE TABLE IF NOT EXISTS raw_source_payloads (
+    payload_id INTEGER PRIMARY KEY,
+    run_id INTEGER NOT NULL REFERENCES collection_runs(run_id),
+    platform_id INTEGER NOT NULL REFERENCES platforms(platform_id),
+    captured_at TEXT NOT NULL,
+    payload_sha256 TEXT NOT NULL UNIQUE,
+    source_note TEXT,
+    review_status TEXT NOT NULL DEFAULT 'unreviewed'
+        CHECK (review_status IN ('unreviewed', 'reviewed', 'rejected')),
+    payload_json TEXT NOT NULL CHECK (json_valid(payload_json))
+);
+CREATE INDEX IF NOT EXISTS idx_raw_source_payloads_platform_time
+    ON raw_source_payloads(platform_id, captured_at);

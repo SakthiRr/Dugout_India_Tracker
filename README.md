@@ -60,7 +60,7 @@ See [Phase 1 source verification](docs/phase1-source-verification.md) for the pr
 
 District's published MCP manifest currently says third-party apps built on its MCP server are not permitted without an integration discussion. Dugout therefore does not call the District MCP endpoint. The repository includes a raw JSON import utility for payloads obtained through an authorised workflow; imports remain unreviewed and are not converted into sales or seat records automatically.
 
-See [the source strategy](docs/next-source-strategy.md) before attempting any District integration.
+See [the source strategy](docs/next-source-strategy.md) before attempting any District integration. The shared adapter layer now includes an [authorized manual JSON intake adapter](docs/manual-json-adapter.md); it archives permitted exports as unreviewed raw evidence only and does not infer sales.
 
 ## Provider-independent source registry
 

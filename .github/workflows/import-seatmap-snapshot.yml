@@ -36,8 +36,9 @@ jobs:
           python - <<'PY'
           import os
           from pathlib import Path
-          path = Path(os.environ["CAPTURE_PATH"])
-          if path.suffix.lower() != ".json" or not path.as_posix().startswith("data/incoming/"):
+          path = Path(os.environ["CAPTURE_PATH"]).resolve()
+          incoming = Path("data/incoming").resolve()
+          if path.suffix.lower() != ".json" or not path.is_relative_to(incoming):
               raise SystemExit("Input must be a .json file under data/incoming/")
           if not path.is_file():
               raise SystemExit(f"Capture file not found: {path}")

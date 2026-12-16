@@ -61,3 +61,7 @@ See [Phase 1 source verification](docs/phase1-source-verification.md) for the pr
 District's published MCP manifest currently says third-party apps built on its MCP server are not permitted without an integration discussion. Dugout therefore does not call the District MCP endpoint. The repository includes a raw JSON import utility for payloads obtained through an authorised workflow; imports remain unreviewed and are not converted into sales or seat records automatically.
 
 See [the source strategy](docs/next-source-strategy.md) before attempting any District integration.
+
+## Provider-independent source registry
+
+The provider/source status and capability ledger is maintained in [`config/source_registry.json`](config/source_registry.json). It separates access permission from advertised data features and records blocked, permission-required and untested sources without treating missing data as zero. See the [source registry guide](docs/source-registry.md). Validate it with the existing Offline Tracker Tests workflow or run `PYTHONPATH=src python -m dugout_india.source_registry`.

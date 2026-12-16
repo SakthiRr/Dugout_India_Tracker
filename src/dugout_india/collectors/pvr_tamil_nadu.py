@@ -41,6 +41,15 @@ def normalize_seat_status(raw_code):
     return "unknown"
 
 
+def classify_session_error(error: str) -> str:
+    """Keep a closed booking window distinct from a technical failure."""
+    if "blocked" in (error or "").lower():
+        return "blocked"
+    if (error or "").strip().lower() == "closed":
+        return "unavailable"
+    return "failed"
+
+
 def ensure_movie(db, title: str, language: str | None = None) -> int:
     """Create/find a movie record without inventing a release date."""
     row = db.execute(
@@ -213,7 +222,7 @@ def run(movie: str, show_date: str):
             try:
                 shows, error = pvr.day_sessions(city, cinema_id, show_date)
                 if error:
-                    status = "blocked" if "blocked" in error.lower() else "failed"
+                    status = classify_session_error(error)
                     coverage(db, run_id, platform_id, observed, "showtimes", status, error, theatre_id)
                     errors.append(f"{city}/{cinema.get('name')}: {error}")
                     if status == "blocked":
@@ -281,6 +290,19 @@ def run(movie: str, show_date: str):
             "matching_showtimes": shows_seen, "seatmaps_captured": seatmaps,
             "named_seats_captured": seats_seen, "prices_and_offers": "NOT VERIFIED / unavailable",
             "errors": errors,
+        }, indent=2))
+    except pvr.Blocked as exc:
+        db.rollback()
+        db.execute(
+            "UPDATE collection_runs SET finished_at=?,status='blocked',error_summary=? WHERE run_id=?",
+            (datetime.now(timezone.utc).isoformat(), repr(exc), run_id),
+        )
+        db.commit()
+        print(json.dumps({
+            "run_id": run_id, "state": "Tamil Nadu", "movie": movie, "date": show_date,
+            "status": "blocked", "cinemas_discovered": cinemas_seen,
+            "matching_showtimes": shows_seen, "seatmaps_captured": seatmaps,
+            "named_seats_captured": seats_seen, "error": str(exc),
         }, indent=2))
     except Exception as exc:
         db.rollback()

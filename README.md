@@ -68,6 +68,10 @@ The provider/source status and capability ledger is maintained in [`config/sourc
 
 The [show identity helper](src/dugout_india/collectors/session_identity.py) separates a scheduled slot (venue + date + timezone-aware start time) from the exact provider session revision. If a cinema replaces a session but keeps the same start time, the change is classified as a replacement rather than a second show. A show is classified as removed only when the source has completed discovery for that venue/date; failed or partial discovery must never be treated as removal.
 
+## Seat-map snapshot and history layer
+
+The first reusable seat-level history component is implemented in [`seatmap_history.py`](src/dugout_india/collectors/seatmap_history.py). It normalizes full seat-map captures, keeps available/booked/held/unknown states separate, and compares two snapshots by stable seat identity. It is covered by offline tests. This component does not make live requests and does not claim paid-sale proof. See [seat-map snapshot history](docs/seatmap-snapshot-history.md).
+
 ## Reference project review
 
 We reviewed public implementations of [Madanapalle Theatre Collection Tracker](https://github.com/sathvikm9/Madanapalle) and [seatfinder](https://github.com/AyushRajSinghParihar/seatfinder). The [reference-project review](docs/reference-project-review.md) records their demonstrated design patterns, Android-only limitations, licence/access cautions, and the next real-capture milestone.

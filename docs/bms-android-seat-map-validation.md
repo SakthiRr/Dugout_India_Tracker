@@ -50,6 +50,17 @@ Do not normalize sold_label into paid_sold. Keep paid_sale_proof=false unless th
 - The reviewed BMS Monitor implementation uses an undocumented showtimes endpoint and a browser fallback for challenged requests; it does not provide Dugout's verified individual-seat history or establish authorization. Do not reproduce it.
 - BookMyShow's public terms page was reviewed: https://in.bookmyshow.com/terms-and-conditions. No permission for Dugout's automated collection has been obtained. Normal app visibility is not permission for automated extraction or commercial reuse.
 
+
+## Newly identified official partner route
+
+The official Google Play listing for BookMyShow Partner states that access is restricted to registered BookMyShow partners. It says the app provides real-time ticket sales and revenue, show-wise and movie-wise reporting, seat details and each show's sales status. Listing: https://play.google.com/store/apps/details?id=com.bookmyshow.partner
+
+This is the strongest official lead found so far because its advertised fields align much more closely with Dugout's requirements than public consumer-page scraping. However, it is a partner-only product, not a public developer API. We have not established eligibility, obtained an account, inspected its export options, or verified that it exposes historical seat-level snapshots or all cinema/movie coverage.
+
+Next access test: ask BookMyShow whether an independent research/data publisher can receive a read-only partner/analytics integration or approved export, and whether it can cover selected movies across multiple cinemas. Ask for seat-level status definitions (sold vs hold/blocked), category prices, gross definitions, refresh cadence, API/export format, rate limits, retention and redistribution rights. Do not attempt to access the partner app without authorized credentials.
+
+The Google Play listing shows support contact techdesk@bookmyshow.com and phone +91 22 3989 5050. These are published app-support contacts, not confirmation that they handle partner/API onboarding.
+
 ## Decision
 
 1. Keep automated BMS collection disabled.

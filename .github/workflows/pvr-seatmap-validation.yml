@@ -61,8 +61,8 @@ jobs:
           set -o pipefail
           python -m dugout_india.collectors.pvr_tamil_nadu \
             --movie "$MOVIE" --date "$SHOW_DATE" \
-            2>&1 | tee "data/reports/pvr-seatmap-$SHOW_DATE.json"
-          cat "data/reports/pvr-seatmap-$SHOW_DATE.json" >> "$GITHUB_STEP_SUMMARY"
+            2>&1 | tee "data/reports/pvr-seatmap-$SHOW_DATE.log"
+          cat "data/reports/pvr-seatmap-$SHOW_DATE.log" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload database and validation report
         if: always()

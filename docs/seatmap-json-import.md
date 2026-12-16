@@ -78,3 +78,13 @@ The importer rejects common credential fields (tokens, passwords, OTPs and cooki
 - `held` and `unknown` remain separate and are never counted as verified sales.
 - Price multiplied by booked-status seats is a labelled estimate, not confirmed gross or customer payable.
 - A second capture is required before any movement/diff can be produced.
+
+
+## Run from GitHub on Android
+
+1. Add the permitted export JSON to the repository at `data/incoming/capture.json` (or another `.json` file inside `data/incoming/`).
+2. Open **Actions → Import Seat Map Snapshot → Run workflow**.
+3. Enter that exact repository path and a short non-sensitive source note, then run it.
+4. The workflow validates and imports the file, then commits the immutable snapshot and any diff under `data/snapshots/` and `data/diffs/`.
+
+The workflow does not fetch booking data. It only processes the JSON file you placed in the repository. The incoming file remains in the repository, so do not upload credentials, customer details, or data you are not permitted to retain. Re-importing an identical timestamp is intentionally rejected to protect snapshot history.

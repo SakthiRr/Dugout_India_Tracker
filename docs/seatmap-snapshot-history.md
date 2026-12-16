@@ -10,6 +10,7 @@ This is the first code port/adaptation step from the public reference projects.
 - A per-seat price field where the source supplies one.
 - A clearly labelled booked-status price estimate; this is not verified paid gross.
 - Snapshot-to-snapshot seat transition reporting.
+- Immutable JSON persistence under `data/snapshots/<platform>/<show-id>/` and automatic diff files under `data/diffs/<platform>/<show-id>/`.
 - Offline tests for state separation, transitions, unknown states, and mismatched show IDs.
 
 Implementation: `src/dugout_india/collectors/seatmap_history.py`
@@ -30,8 +31,7 @@ movement = diff_seat_snapshots(first, second)
 ```
 
 The full seat map passed to the builder must include `platform`, `show_id`,
-and rows containing named seats with a source status. The function does not
-make network requests.
+and rows containing named seats with a source status. The functions do not make network requests. `persist_seat_snapshot(snapshot, data_dir='data')` writes a new timestamped snapshot without overwriting an earlier capture and creates a diff against the latest previous snapshot for that show.
 
 ## Accounting rules
 

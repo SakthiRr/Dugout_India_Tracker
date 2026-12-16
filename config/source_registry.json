@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "updated_on": "2026-12-16",
+  "scope": "India-wide movie-selected advance-booking research; status reflects evidence currently recorded in this repository.",
+  "capability_values": [
+    true,
+    false,
+    "unknown"
+  ],
+  "sources": [
+    {
+      "source_code": "bookmyshow",
+      "display_name": "BookMyShow",
+      "access_mode": "public_web",
+      "access_status": "blocked",
+      "geographic_coverage": "India",
+      "capabilities": {
+        "showtimes": "unknown",
+        "individual_seat_map": "unknown",
+        "seat_status": "unknown",
+        "category_prices": "unknown",
+        "offers": "unknown",
+        "paid_sale_proof": false
+      },
+      "evidence_note": "Existing GitHub-hosted probe returned HTTP 403. Public projects demonstrate technical parsers, not permission or complete coverage. Automated collection permission is not established.",
+      "next_action": "Seek official/partner access or confirm a permitted user-controlled workflow before implementing a collector.",
+      "last_tested": "2026-12-16"
+    },
+    {
+      "source_code": "district",
+      "display_name": "District",
+      "access_mode": "official_mcp",
+      "access_status": "permission_required",
+      "geographic_coverage": "India",
+      "capabilities": {
+        "showtimes": true,
+        "individual_seat_map": true,
+        "seat_status": true,
+        "category_prices": true,
+        "offers": true,
+        "paid_sale_proof": false
+      },
+      "evidence_note": "District documentation advertises these read features. Third-party integration permission is not established; permission request is recorded as sent. No live Dugout integration or capture is verified.",
+      "next_action": "Wait for written permission and implement only approved read-only operations.",
+      "last_tested": "2026-12-16"
+    },
+    {
+      "source_code": "pvr_inox",
+      "display_name": "PVR INOX",
+      "access_mode": "official_api",
+      "access_status": "blocked",
+      "geographic_coverage": "India (current collector scope: Tamil Nadu)",
+      "capabilities": {
+        "showtimes": "unknown",
+        "individual_seat_map": "unknown",
+        "seat_status": "unknown",
+        "category_prices": "unknown",
+        "offers": "unknown",
+        "paid_sale_proof": false
+      },
+      "evidence_note": "Current GitHub Actions validation received HTTP 403 and captured zero cinemas/showtimes/seat maps. The collector is not live-verified.",
+      "next_action": "Request an authorized feed or use a permitted partner route; do not retry or evade the block.",
+      "last_tested": "2026-12-16"
+    },
+    {
+      "source_code": "ticketnew",
+      "display_name": "TicketNew",
+      "access_mode": "public_web",
+      "access_status": "permission_required",
+      "geographic_coverage": "India",
+      "capabilities": {
+        "showtimes": "unknown",
+        "individual_seat_map": "unknown",
+        "seat_status": "unknown",
+        "category_prices": "unknown",
+        "offers": "unknown",
+        "paid_sale_proof": false
+      },
+      "evidence_note": "Published terms restrict automated access without prior express written permission. No authorized data feed is verified.",
+      "next_action": "Seek written permission or a direct cinema/vendor feed.",
+      "last_tested": "2026-12-16"
+    },
+    {
+      "source_code": "justickets",
+      "display_name": "Justickets",
+      "access_mode": "public_web",
+      "access_status": "not_tested",
+      "geographic_coverage": "India (unverified)",
+      "capabilities": {
+        "showtimes": "unknown",
+        "individual_seat_map": "unknown",
+        "seat_status": "unknown",
+        "category_prices": "unknown",
+        "offers": "unknown",
+        "paid_sale_proof": false
+      },
+      "evidence_note": "No public developer API or permission for automated collection has been verified. Purchase policy indicates cinema/event providers control prices and seating.",
+      "next_action": "Investigate cinema-operator or ticketing-system partnerships; verify permissions and actual fields.",
+      "last_tested": "2026-12-16"
+    },
+    {
+      "source_code": "cinema_operator_feed",
+      "display_name": "Direct cinema/operator feeds",
+      "access_mode": "venue_feed",
+      "access_status": "candidate",
+      "geographic_coverage": "India (to be mapped)",
+      "capabilities": {
+        "showtimes": "unknown",
+        "individual_seat_map": "unknown",
+        "seat_status": "unknown",
+        "category_prices": "unknown",
+        "offers": "unknown",
+        "paid_sale_proof": "unknown"
+      },
+      "evidence_note": "Operator-side read-only feeds may expose inventory across multiple sales channels, but no operator feed is currently connected or verified.",
+      "next_action": "Identify willing operators and request a no-cost read-only sample with field definitions and retention rights.",
+      "last_tested": "2026-12-16"
+    },
+    {
+      "source_code": "cinema_pos_partner",
+      "display_name": "Cinema POS / ticketing vendors",
+      "access_mode": "partner_feed",
+      "access_status": "candidate",
+      "geographic_coverage": "India (to be mapped)",
+      "capabilities": {
+        "showtimes": "unknown",
+        "individual_seat_map": "unknown",
+        "seat_status": "unknown",
+        "category_prices": "unknown",
+        "offers": "unknown",
+        "paid_sale_proof": "unknown"
+      },
+      "evidence_note": "Cinema-management vendors are a potential integration route. Public information alone does not establish third-party API access, coverage or commercial terms.",
+      "next_action": "Request read-only partner documentation and a sample feed; do not assume public API availability.",
+      "last_tested": "2026-12-16"
+    },
+    {
+      "source_code": "manual_import",
+      "display_name": "Authorized manual JSON imports",
+      "access_mode": "manual_import",
+      "access_status": "verified",
+      "geographic_coverage": "Any source-provided export",
+      "capabilities": {
+        "showtimes": "unknown",
+        "individual_seat_map": "unknown",
+        "seat_status": "unknown",
+        "category_prices": "unknown",
+        "offers": "unknown",
+        "paid_sale_proof": false
+      },
+      "evidence_note": "The repository has an offline-tested raw JSON intake that rejects common credential fields, deduplicates payloads and creates no normalized sales records.",
+      "next_action": "Use only exports obtained through a permitted workflow; review and map fields before normalization.",
+      "last_tested": "2026-12-16"
+    }
+  ]
+}

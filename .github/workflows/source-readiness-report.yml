@@ -1,0 +1,36 @@
+name: Source Readiness Report
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "config/source_registry.json"
+      - "src/dugout_india/source_registry.py"
+      - "src/dugout_india/source_report.py"
+      - ".github/workflows/source-readiness-report.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate source readiness report
+        env:
+          PYTHONPATH: src
+        run: python -m dugout_india.source_report --output-dir reports/source-readiness
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: dugout-source-readiness
+          path: reports/source-readiness/
+          if-no-files-found: error
+          retention-days: 30

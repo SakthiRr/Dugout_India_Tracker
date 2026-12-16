@@ -15,15 +15,15 @@
       "access_status": "blocked",
       "geographic_coverage": "India",
       "capabilities": {
-        "showtimes": "unknown",
-        "individual_seat_map": "unknown",
-        "seat_status": "unknown",
-        "category_prices": "unknown",
+        "showtimes": true,
+        "individual_seat_map": true,
+        "seat_status": true,
+        "category_prices": true,
         "offers": "unknown",
         "paid_sale_proof": false
       },
-      "evidence_note": "Seatfinder documents a technical client that decrypts the web client's AES seat-layout payload, but this is not an official public API or evidence of permission. BookMyShow terms restrict commercial exploitation, reverse engineering and wholesale reproduction/copying of site data, and prohibit obtaining information through means not intentionally made available. Existing GitHub-hosted probe returned HTTP 403. Automated collection permission is not established. Additional code review of viswanathanTJ/BookMyShow-Monitor (app/bms.py and app/parse.py) found an undocumented showtimes endpoint and a Playwright fallback for challenged requests; its parser exposes category-level availability, not individual seat IDs/statuses. This is not an authorised route and does not meet Dugout's seat-level requirement.",
-      "next_action": "Keep automated BMS collection disabled. Do not reproduce the undocumented endpoint, Playwright challenge fallback, or Seatfinder-style payload decryption. Only proceed after a documented permitted route (written approval or authorised partner feed) is available; then validate one show, individual seat map, category prices and two snapshots.",
+      "evidence_note": "Manual Android UI validation supplied by the user on 2026-12-16: Avengers: Doomsday, INOX: The Marina Mall, OMR, Chennai, 2026-12-17 11:50 PM. The app visibly shows an individual seat layout with row/seat labels, Available/Selected/Sold legend and category prices (Executive ₹61.74; Club ₹210.98). This confirms visible UI fields only, not a structured export/API, automated access permission, paid-sale proof, or whether grey Sold seats are paid rather than held/blocked. Existing GitHub-hosted probe returned HTTP 403. Review of viswanathanTJ/BookMyShow-Monitor found an undocumented showtimes endpoint and Playwright challenge fallback; it exposes category-level availability rather than individual seat statuses and is not an approved Dugout route. Automated collection permission remains unestablished.",
+      "next_action": "Keep automated BMS collection disabled. Treat the supplied screenshot as manual evidence only and do not generate sales rows from it. Do not reproduce undocumented endpoints, challenge fallbacks or payload decryption. Proceed with automation only after a documented permitted route (written approval, authorized partner feed or provider-supplied export with reuse/retention terms); then validate one show using two time-separated seat-level snapshots.",
       "last_tested": "2026-12-16"
     },
     {

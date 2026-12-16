@@ -55,3 +55,17 @@ These are technical references, not official BookMyShow APIs. Respect site terms
 - BookMyShow browser collector: promising community implementations, hosted GitHub runner access remains unsuitable/unverified.
 - TicketNew and Justickets: remain unverified for the current PVR/INOX pilot.
 - No new live sales or seat data was captured by this research.
+
+
+## Integration permission boundary (updated 2026-12-16)
+
+District's published MCP manifest states that third-party apps built on District MCP are not currently permitted and asks developers to contact District for integration discussions. Therefore Dugout must not create an automated client that calls the District MCP endpoint unless District grants permission.
+
+The tracker now has a safe raw JSON intake module at `src/dugout_india/collectors/district_import.py`. It:
+- accepts a JSON export obtained through an authorised, permitted workflow;
+- rejects common credential fields such as access tokens, passwords, OTPs and cookies;
+- stores the original payload with a SHA-256 digest and capture timestamp;
+- marks it `unreviewed` and creates no normalized showtime, seat, price or sales records;
+- ignores duplicate payloads.
+
+This is an import/validation layer, not a live District connector. The next external step is to request written integration permission from `developers@district.in`. Only after permission and a validated response format should a read-only live adapter and field mapper be implemented. Never use seat holds, booking, payment or cancellation operations for tracking.

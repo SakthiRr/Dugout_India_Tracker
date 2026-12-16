@@ -25,6 +25,8 @@ GitHub Actions runs the offline test suite on pushes to the code, tests and sche
 
 https://github.com/SakthiRr/Dugout_India_Tracker/actions
 
+The latest code test run completed successfully: **17 tests passed** (run [49683029762](https://github.com/SakthiRr/Dugout_India_Tracker/actions/runs/49683029762)). The dedicated PVR workflow is registered and active in GitHub Actions.
+
 A green offline test means the code and schema tests passed. It does not prove that PVR's live endpoint accepted a request.
 
 ## Run one live PVR validation from Android

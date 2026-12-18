@@ -15,8 +15,8 @@ The project is designed to build verified coverage across multiplexes, regional 
 
 ## Data integrity rules
 
-- Seat states are source observations: `available`, `sold_or_taken`, `blocked_or_held`, or `unknown`.
-- A seat becoming unavailable is not automatically proof of a sale.
+- Fine-grained seat states are source observations: `available`, `booked`, `held`, `blocked`, `not_for_sale`, `unavailable_unknown`, or `unknown`. The new `seat_state_snapshots` table is canonical; the older `seat_snapshots` table is retained for compatibility.
+- A seat becoming unavailable is not automatically proof of a sale or a theatre block. Only explicit source labels/documented codes can classify booked, held, blocked or not-for-sale states.\n- Ambiguous values such as `taken` or `sold_or_taken` are stored as `unavailable_unknown`; they do not contribute to booked counts or gross estimates.\n- Each detailed seat snapshot stores its evidence grade and original source status.
 - Keep platform, cinema, screen, showtime and source identifiers separately.
 - Preserve raw source payloads where permitted, alongside normalized records.
 - Gross is an estimate unless transaction-level paid amounts and discounts are available.

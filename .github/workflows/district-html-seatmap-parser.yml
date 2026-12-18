@@ -1,0 +1,85 @@
+name: District HTML Seat-map Parser
+
+on:
+  workflow_dispatch:
+    inputs:
+      html_path:
+        description: "Path to a saved District HTML file committed to this repository"
+        required: true
+        default: "test-fixtures/district/seatmap.html"
+        type: string
+      show_id:
+        description: "Show/session identifier for this capture"
+        required: true
+        type: string
+      captured_at:
+        description: "Capture timestamp in ISO 8601 (leave blank to use current UTC time)"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  parse-saved-html:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Parse saved District HTML offline
+        env:
+          PYTHONPATH: src
+          HTML_PATH: ${{ inputs.html_path }}
+          SHOW_ID: ${{ inputs.show_id }}
+          CAPTURED_AT: ${{ inputs.captured_at }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from dugout_india.collectors.district_html_capture import parse_district_html
+
+          root = Path.cwd().resolve()
+          html_path = (root / os.environ["HTML_PATH"]).resolve()
+          if root not in html_path.parents:
+              raise SystemExit("HTML path must be inside the repository.")
+          if not html_path.is_file() or html_path.suffix.lower() not in {".html", ".htm"}:
+              raise SystemExit("Provide an existing .html or .htm file committed to the repository.")
+
+          captured_at = os.environ.get("CAPTURED_AT", "").strip()
+          if not captured_at:
+              captured_at = datetime.now(timezone.utc).isoformat()
+
+          result = parse_district_html(
+              html_path.read_text(encoding="utf-8", errors="replace"),
+              show_id=os.environ["SHOW_ID"].strip(),
+              captured_at=captured_at,
+          )
+          output = Path("district-seatmap-output")
+          output.mkdir(exist_ok=True)
+          (output / "district-seatmap.json").write_text(
+              json.dumps(result, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8",
+          )
+          summary = result["summary"]
+          print("District HTML parse completed.")
+          print(f"Seats parsed: {summary['total_seats']}")
+          print(f"State counts: {json.dumps(summary['states'], sort_keys=True)}")
+          print(f"Selected seats: {summary['selected_seats']}")
+          print("Paid sales verified: false")
+          PY
+
+      - name: Upload parsed JSON report
+        uses: actions/upload-artifact@v4
+        with:
+          name: district-seatmap-parse
+          path: district-seatmap-output/district-seatmap.json
+          if-no-files-found: error
+          retention-days: 14

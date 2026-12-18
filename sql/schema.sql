@@ -164,3 +164,28 @@ CREATE TABLE IF NOT EXISTS raw_source_payloads (
 );
 CREATE INDEX IF NOT EXISTS idx_raw_source_payloads_platform_time
     ON raw_source_payloads(platform_id, captured_at);
+
+-- Fine-grained seat states. This table supersedes the coarse legacy seat_snapshots
+-- table for new collectors; legacy rows remain readable for backwards compatibility.
+CREATE TABLE IF NOT EXISTS seat_state_snapshots (
+    state_snapshot_id INTEGER PRIMARY KEY,
+    run_id INTEGER NOT NULL REFERENCES collection_runs(run_id),
+    showtime_id INTEGER NOT NULL REFERENCES showtimes(showtime_id),
+    seat_id INTEGER NOT NULL REFERENCES seat_definitions(seat_id),
+    observed_at TEXT NOT NULL,
+    seat_status TEXT NOT NULL CHECK (seat_status IN (
+        'available', 'booked', 'held', 'blocked',
+        'not_for_sale', 'unavailable_unknown', 'unknown'
+    )),
+    status_evidence TEXT NOT NULL DEFAULT 'unknown'
+        CHECK (status_evidence IN ('explicit_source_label', 'verified_source_code', 'inferred', 'unknown')),
+    source_status_code TEXT,
+    displayed_price REAL,
+    currency TEXT NOT NULL DEFAULT 'INR',
+    raw_status_json TEXT,
+    UNIQUE(run_id, seat_id)
+);
+CREATE INDEX IF NOT EXISTS idx_seat_state_snapshots_time
+    ON seat_state_snapshots(showtime_id, observed_at);
+CREATE INDEX IF NOT EXISTS idx_seat_state_snapshots_status
+    ON seat_state_snapshots(showtime_id, seat_status, observed_at);

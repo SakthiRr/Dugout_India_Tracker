@@ -6,14 +6,14 @@ This is the first code port/adaptation step from the public reference projects.
 
 - A normalized snapshot builder for full seatfinder-style seat-map JSON.
 - Stable seat identity: area code + row + seat number.
-- Separate counts for available/accessibly available, booked status, held, and unknown.
+- Separate counts for available, booked status, held, blocked, not-for-sale, unavailable-unknown and unknown seats.\n- Per-seat evidence grade and original provider status label.\n- Raw source seat-map payload retained in the snapshot for later re-mapping.
 - A per-seat price field where the source supplies one.
 - A clearly labelled booked-status price estimate; this is not verified paid gross.
 - Snapshot-to-snapshot seat transition reporting.
 - Immutable JSON persistence under `data/snapshots/<platform>/<show-id>/` and automatic diff files under `data/diffs/<platform>/<show-id>/`.
 - Offline tests for state separation, transitions, unknown states, and mismatched show IDs.
 
-Implementation: `src/dugout_india/collectors/seatmap_history.py`
+Implementation: `src/dugout_india/collectors/seatmap_history.py` and shared normalizer `src/dugout_india/collectors/seat_state.py`.\n\nThe canonical SQLite table for detailed states is `seat_state_snapshots`; the legacy `seat_snapshots` table remains for backwards compatibility.
 
 Tests: `tests/test_seatmap_history.py`
 
@@ -36,7 +36,7 @@ and rows containing named seats with a source status. The functions do not make 
 ## Accounting rules
 
 - `booked` is an observed provider state, not proof of a paid transaction.
-- `held` is separate and is not included in the booked-status price estimate.
+- `held`, `blocked`, `not_for_sale` and `unavailable_unknown` are separate and are not included in the booked-status price estimate.\n- Ambiguous provider states such as `taken` and `sold_or_taken` are normalized to `unavailable_unknown`, never to booked.\n- `blocked` is assigned only when the provider explicitly identifies the seat as blocked (or a documented source code has been verified). Persistence across snapshots alone is not proof of a block.
 - `unknown` is never counted as booked.
 - `paid_sales_verified` is always false.
 - The estimate sums listed base seat prices for seats whose observed state is

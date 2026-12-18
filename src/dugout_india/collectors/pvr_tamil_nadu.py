@@ -13,7 +13,7 @@ import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
-from dugout_india import vendor  # noqa: F401
+from dugout_india.collectors.seat_state import normalize_pvr_status\nfrom dugout_india import vendor  # noqa: F401
 from dugout_india.vendor import pvr_reference_core as pvr
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -33,12 +33,8 @@ def matches_movie(candidate: str, requested: str) -> bool:
 
 
 def normalize_seat_status(raw_code):
-    """Map only source codes verified by the licensed reference parser."""
-    if raw_code == 1:
-        return "available"
-    if raw_code == 2:
-        return "sold_or_taken"
-    return "unknown"
+    """Map verified PVR codes conservatively; code 2 is ambiguous, not a sale."""
+    return normalize_pvr_status(raw_code)["seat_status"]
 
 
 def classify_session_error(error: str) -> str:
@@ -150,7 +146,8 @@ def capture_seats(db, run_id, platform_id, showtime_id, theatre_id, city, token,
                     continue
                 source_seat_id = f"{row_label}:{label}"
                 raw_code = seat.get("s")
-                status = normalize_seat_status(raw_code)
+                normalized = normalize_pvr_status(raw_code)
+                status = normalized["seat_status"]
                 db.execute(
                     """INSERT OR IGNORE INTO seat_definitions
                     (showtime_id,source_seat_id,row_label,seat_label,seat_category)
@@ -162,12 +159,27 @@ def capture_seats(db, run_id, platform_id, showtime_id, theatre_id, city, token,
                     "SELECT seat_id FROM seat_definitions WHERE showtime_id=? AND source_seat_id=?",
                     (showtime_id, source_seat_id),
                 ).fetchone()[0]
+                # Preserve the legacy coarse table for older reports.
+                legacy_status = (
+                    "available" if status == "available" else
+                    "sold_or_taken" if status == "booked" else
+                    "unknown"
+                )
                 db.execute(
                     """INSERT OR IGNORE INTO seat_snapshots
                     (run_id,showtime_id,seat_id,observed_at,seat_status,source_status_code,raw_status_json)
                     VALUES(?,?,?,?,?,?,?)""",
-                    (run_id, showtime_id, seat_id, observed, status,
+                    (run_id, showtime_id, seat_id, observed, legacy_status,
                      str(raw_code) if raw_code is not None else None,
+                     json.dumps(seat, ensure_ascii=False, separators=(",", ":"))),
+                )
+                db.execute(
+                    """INSERT OR IGNORE INTO seat_state_snapshots
+                    (run_id,showtime_id,seat_id,observed_at,seat_status,status_evidence,
+                     source_status_code,raw_status_json)
+                    VALUES(?,?,?,?,?,?,?,?)""",
+                    (run_id, showtime_id, seat_id, observed, status,
+                     normalized["status_evidence"], normalized["source_status_code"],
                      json.dumps(seat, ensure_ascii=False, separators=(",", ":"))),
                 )
                 captured += 1

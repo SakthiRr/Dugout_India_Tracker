@@ -53,7 +53,7 @@ def normalize_seat_state(raw_status: Any) -> dict[str, str]:
     if state == "unknown" and key not in {"", "unknown"}:
         # Preserve ambiguity explicitly instead of silently treating it as free.
         state = "unavailable_unknown"
-    evidence = "explicit_source_label" if state != "unknown" else "unknown"
+    evidence = (\n        "explicit_source_label"\n        if key in aliases and state != "unknown"\n        else "unknown"\n    )
     return {
         "seat_status": state,
         "status_evidence": evidence,

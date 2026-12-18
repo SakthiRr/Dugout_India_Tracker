@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       html_path:
-        description: "Path to a saved District HTML file committed to this repository"
+        description: "SANITIZED HTML ONLY. This repository is public; never commit live session IDs, cookies, tokens, or personal data."
         required: true
-        default: "test-fixtures/district/seatmap.html"
+        default: "test-fixtures/district/sanitized-seatmap.html"
         type: string
       show_id:
         description: "Show/session identifier for this capture"

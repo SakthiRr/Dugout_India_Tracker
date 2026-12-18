@@ -13,7 +13,8 @@ import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
-from dugout_india.collectors.seat_state import normalize_pvr_status\nfrom dugout_india import vendor  # noqa: F401
+from dugout_india.collectors.seat_state import normalize_pvr_status
+from dugout_india import vendor  # noqa: F401
 from dugout_india.vendor import pvr_reference_core as pvr
 
 ROOT = Path(__file__).resolve().parents[3]

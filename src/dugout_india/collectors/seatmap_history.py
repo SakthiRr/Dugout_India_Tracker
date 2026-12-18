@@ -1,7 +1,7 @@
-"""Normalize seatfinder captures into immutable Dugout snapshots and diffs.
+"""Normalize completed seat-map captures into immutable snapshots and diffs.
 
-This module is deliberately network-free. It consumes a completed seatfinder JSON
-capture and never interprets unavailable seats as verified paid transactions.
+This module is network-free. It never equates unavailable, held or blocked seats
+with confirmed bookings or completed paid transactions.
 """
 from __future__ import annotations
 
@@ -12,8 +12,7 @@ from pathlib import Path
 import re
 from typing import Any
 
-
-VALID_STATES = {"available", "accessible", "booked", "held", "unknown"}
+from dugout_india.collectors.seat_state import normalize_seat_state
 
 
 def _seat_rows(seat_map: dict[str, Any]) -> list[dict[str, Any]]:
@@ -57,9 +56,8 @@ def build_seat_snapshot(
         for seat in row.get("seats") or []:
             if not isinstance(seat, dict):
                 continue
-            status = str(seat.get("status") or "unknown").lower()
-            if status not in VALID_STATES:
-                status = "unknown"
+            raw_status = seat.get("status")
+            normalized = normalize_seat_state(raw_status)
             key = _seat_key(row, seat)
             if key in seats:
                 raise ValueError(f"duplicate seat identity: {key}")
@@ -69,11 +67,13 @@ def build_seat_snapshot(
                 "number": str(seat.get("number") or seat.get("label") or ""),
                 "area_code": str(seat.get("area_code") or ""),
                 "area_name": str(seat.get("area_name") or ""),
-                "status": status,
+                "status": normalized["seat_status"],
+                "status_evidence": normalized["status_evidence"],
+                "source_status": normalized["source_status_code"],
                 "price": float(price) if price is not None else None,
                 "seat_type": str(seat.get("seat_type") or ""),
             }
-            states[status] += 1
+            states[normalized["seat_status"]] += 1
 
     if not seats:
         raise ValueError("seat map contains no named seats")
@@ -90,7 +90,7 @@ def build_seat_snapshot(
     total = len(seats)
     occupied_status = states["booked"] + states["held"]
     return {
-        "schema_version": 1,
+        "schema_version": 2,
         "source": "seatfinder-adapted",
         "platform": "bms" if platform in {"bms", "bookmyshow"} else "district",
         "show_id": show_id,
@@ -105,19 +105,24 @@ def build_seat_snapshot(
         },
         "summary": {
             "total_seats": total,
-            "available": states["available"] + states["accessible"],
+            "available": states["available"],
             "booked_status": states["booked"],
             "held": states["held"],
+            "blocked": states["blocked"],
+            "not_for_sale": states["not_for_sale"],
+            "unavailable_unknown": states["unavailable_unknown"],
             "unknown": states["unknown"],
             "occupied_or_held_pct": round(occupied_status / total * 100, 2),
             "booked_status_price_estimate": round(booked_estimate, 2),
             "booked_status_priced_seats": priced_booked,
             "currency": "INR",
             "paid_sales_verified": False,
+            "counts_reconcile_to_total": sum(states.values()) == total,
         },
         "seats": dict(sorted(seats.items())),
         "areas": seat_map.get("areas") or [],
         "warnings": seat_map.get("warnings") or [],
+        "raw_source_payload": seat_map,
     }
 
 
@@ -153,7 +158,7 @@ def diff_seat_snapshots(
         for item in changes
     )
     return {
-        "schema_version": 1,
+        "schema_version": 2,
         "platform": current["platform"],
         "show_id": current["show_id"],
         "previous_captured_at": previous.get("captured_at"),
@@ -163,12 +168,11 @@ def diff_seat_snapshots(
         "transition_counts": dict(sorted(transitions.items())),
         "paid_sales_verified": False,
         "interpretation": (
-            "Seat-state changes are availability observations, not proof of "
-            "completed or paid transactions. Held and unknown seats are not "
-            "counted as paid sales."
+            "Only explicit booked labels contribute to the booked-status estimate. "
+            "Blocked, held, not-for-sale and unavailable-unknown seats remain separate. "
+            "A booked label is still not proof of a completed paid transaction."
         ),
     }
-
 
 
 def persist_seat_snapshot(

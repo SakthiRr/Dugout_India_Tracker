@@ -37,9 +37,10 @@ class SchemaTests(unittest.TestCase):
                 connection.execute("INSERT INTO collection_runs(collector_name, started_at, status) VALUES ('test', '2026-01-01T00:00:00Z', 'success')")
                 connection.execute("INSERT INTO showtimes(movie_id, theatre_id, platform_id, source_showtime_id, show_date) VALUES (1, 1, 1, 's1', '2026-01-02')")
                 connection.execute("INSERT INTO seat_definitions(showtime_id, source_seat_id) VALUES (1, 'A1')")
+                connection.execute("INSERT INTO seat_definitions(showtime_id, source_seat_id) VALUES (1, 'A2')")
                 connection.execute("INSERT INTO seat_state_snapshots(run_id, showtime_id, seat_id, observed_at, seat_status, status_evidence) VALUES (1, 1, 1, '2026-01-01T00:00:00Z', 'blocked', 'explicit_source_label')")
                 with self.assertRaises(sqlite3.IntegrityError):
-                    connection.execute("INSERT INTO seat_state_snapshots(run_id, showtime_id, seat_id, observed_at, seat_status) VALUES (1, 1, 1, '2026-01-01T00:01:00Z', 'sold_or_taken')")
+                    connection.execute("INSERT INTO seat_state_snapshots(run_id, showtime_id, seat_id, observed_at, seat_status) VALUES (1, 1, 2, '2026-01-01T00:01:00Z', 'sold_or_taken')")
 
     def test_unknown_seat_status_is_rejected(self):
         with tempfile.TemporaryDirectory() as temp_dir:

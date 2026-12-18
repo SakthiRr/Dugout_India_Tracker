@@ -44,6 +44,7 @@ class SeatMapHistoryTests(unittest.TestCase):
         self.assertEqual(snapshot["summary"]["total_seats"], 4)
         self.assertEqual(snapshot["summary"]["available"], 1)
         self.assertEqual(snapshot["summary"]["booked_status"], 1)
+        self.assertEqual(snapshot["summary"]["blocked"], 0)
         self.assertEqual(snapshot["summary"]["held"], 1)
         self.assertEqual(snapshot["summary"]["unknown"], 1)
         self.assertEqual(snapshot["summary"]["booked_status_price_estimate"], 210.98)
@@ -67,6 +68,14 @@ class SeatMapHistoryTests(unittest.TestCase):
         second = build_seat_snapshot({}, other)
         with self.assertRaisesRegex(ValueError, "different shows"):
             diff_seat_snapshots(first, second)
+
+    def test_explicit_blocked_seats_are_not_booked(self):
+        raw = sample_map()
+        raw["rows"][0]["seats"][0]["status"] = "blocked"
+        snapshot = build_seat_snapshot({}, raw)
+        self.assertEqual(snapshot["summary"]["blocked"], 1)
+        self.assertEqual(snapshot["summary"]["booked_status"], 1)
+        self.assertEqual(snapshot["summary"]["booked_status_price_estimate"], 210.98)
 
     def test_empty_seatmap_is_rejected(self):
         empty = sample_map()
@@ -98,7 +107,8 @@ class SeatMapHistoryTests(unittest.TestCase):
         raw = sample_map()
         raw["rows"][0]["seats"][0]["status"] = "blocked_by_provider"
         snapshot = build_seat_snapshot({}, raw)
-        self.assertEqual(snapshot["summary"]["unknown"], 2)
+        self.assertEqual(snapshot["summary"]["unknown"], 1)
+        self.assertEqual(snapshot["summary"]["unavailable_unknown"], 1)
         self.assertEqual(snapshot["summary"]["booked_status"], 1)
 
 

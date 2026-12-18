@@ -26,7 +26,7 @@ class SeatStatusTests(unittest.TestCase):
         self.assertEqual(normalize_seat_status(1), "available")
 
     def test_source_code_two_is_taken_not_confirmed_paid_sale(self):
-        self.assertEqual(normalize_seat_status(2), "sold_or_taken")
+        self.assertEqual(normalize_seat_status(2), "unavailable_unknown")
 
     def test_unrecognized_codes_remain_unknown(self):
         for code in (None, 0, 3, "1", "2", "blocked"):

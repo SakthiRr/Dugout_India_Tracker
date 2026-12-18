@@ -55,7 +55,7 @@ Save a UTF-8 JSON file with a top-level `show` object and `seat_map` object:
 }
 ```
 
-Supported normalized seat states are `available`, `accessible`, `booked`, `held` and `unknown`. Any unrecognized state is downgraded to `unknown`. Every seat needs a stable row and seat number; the area code is included in its identity when available.
+Supported normalized seat states are `available`, `booked`, `held`, `blocked`, `not_for_sale`, `unavailable_unknown` and `unknown`. The aliases `accessible` and `open` normalize to `available`. Ambiguous labels such as `taken`, `unavailable` and `sold_or_taken` become `unavailable_unknown`, never booked. Truly missing/unknown status remains `unknown`. Every seat needs a stable row and seat number; the area code is included in its identity when available.
 
 ## Run
 
@@ -75,7 +75,7 @@ The importer rejects common credential fields (tokens, passwords, OTPs and cooki
 - This is an offline file importer, not a District or BookMyShow live connector.
 - It does not authenticate to, scrape, or call any booking platform.
 - A `booked` state is an observed provider label, not proof of a completed paid transaction.
-- `held` and `unknown` remain separate and are never counted as verified sales.
+- `held`, `blocked`, `not_for_sale`, `unavailable_unknown` and `unknown` remain separate and are never counted as booked.\n- A provider `booked` label is still not proof of a completed paid transaction.
 - Price multiplied by booked-status seats is a labelled estimate, not confirmed gross or customer payable.
 - A second capture is required before any movement/diff can be produced.
 

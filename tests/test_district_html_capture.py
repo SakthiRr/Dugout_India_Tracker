@@ -39,6 +39,7 @@ class DistrictHtmlCaptureTests(unittest.TestCase):
         self.assertEqual(seat["row"], "A")
         self.assertEqual(seat["column"], "14")
         self.assertEqual(seat["number"], "1")
+        self.assertIsNone(seat["seat_id"])
 
     def test_missing_rendered_seat_dom_fails_closed(self):
         with self.assertRaises(ValueError):

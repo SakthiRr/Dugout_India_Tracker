@@ -43,15 +43,13 @@ class _SeatElementParser(HTMLParser):
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = {key.lower(): value or "" for key, value in attrs}
         aria = values.get("aria-label", "").strip()
-        data_id = (
-            values.get("data-seat-id")
-            or values.get("data-seatid")
-            or values.get("data-seat")
-        )
+        data_id = values.get("data-seat-id") or values.get("data-seatid")
+        has_seat_marker = "data-seat" in values
         classes = set(values.get("class", "").lower().split())
         element_id = values.get("id", "").lower()
         is_seat = bool(
             data_id
+            or has_seat_marker
             or "seat" in classes
             or "seat" in element_id
             or re.search(r"\bseat\b", aria, re.I)

@@ -10,7 +10,7 @@ jobs:
   test-movie-catalog:
     runs-on: ubuntu-latest
     steps:
-      - name: Call CinemaIP Movie Catalog
+      - name: Test Movie Catalog pagination
         env:
           CINEMAIP_API_KEY: ${{ secrets.CINEMAIP_API_KEY }}
         run: |
@@ -19,59 +19,89 @@ jobs:
           import os
           import sys
           import urllib.error
+          import urllib.parse
           import urllib.request
 
-          url = "https://cinemaip-api-48276813435.asia-south1.run.app/v1/movies"
+          base = "https://cinemaip-api-48276813435.asia-south1.run.app/v1/movies"
           key = os.environ.get("CINEMAIP_API_KEY")
           if not key:
               print("ERROR: CINEMAIP_API_KEY secret is missing.")
               sys.exit(1)
 
-          request = urllib.request.Request(
-              url,
-              headers={"X-API-Key": key, "Accept": "application/json"},
-              method="GET",
-          )
+          all_movies = []
+          page_reports = []
+          for offset in (0, 50, 100):
+              url = base + "?" + urllib.parse.urlencode({"limit": 50, "offset": offset})
+              request = urllib.request.Request(
+                  url,
+                  headers={"X-API-Key": key, "Accept": "application/json"},
+                  method="GET",
+              )
+              try:
+                  with urllib.request.urlopen(request, timeout=45) as response:
+                      status = response.status
+                      body = response.read().decode("utf-8", errors="replace")
+              except urllib.error.HTTPError as error:
+                  status = error.code
+                  body = error.read().decode("utf-8", errors="replace")
+              except Exception as error:
+                  print(f"Request failed at offset {offset}: {type(error).__name__}: {error}")
+                  sys.exit(1)
 
-          status = None
-          try:
-              with urllib.request.urlopen(request, timeout=45) as response:
-                  status = response.status
-                  body = response.read().decode("utf-8", errors="replace")
-          except urllib.error.HTTPError as error:
-              status = error.code
-              body = error.read().decode("utf-8", errors="replace")
-          except Exception as error:
-              print(f"Request failed: {type(error).__name__}: {error}")
-              sys.exit(1)
-
-          with open("cinemaip-movie-catalog-response.json", "w", encoding="utf-8") as output:
+              print(f"Offset {offset} HTTP status: {status}")
               try:
                   parsed = json.loads(body)
-                  json.dump(parsed, output, ensure_ascii=False, indent=2)
-                  print("Response is valid JSON.")
-                  if isinstance(parsed, dict):
-                      print("Top-level keys:", ", ".join(parsed.keys()))
-                      for key_name in ("count", "total", "page", "limit"):
-                          if key_name in parsed:
-                              print(f"{key_name}: {parsed[key_name]}")
-                  elif isinstance(parsed, list):
-                      print("Records returned:", len(parsed))
               except json.JSONDecodeError:
-                  output.write(body)
-                  print("Response is not JSON; raw response saved.")
+                  print("Response was not valid JSON:", body[:500])
+                  sys.exit(1)
+              if status < 200 or status >= 300:
+                  print("API error response:", json.dumps(parsed, ensure_ascii=False)[:1000])
+                  sys.exit(1)
 
-          print("HTTP status:", status)
-          if status < 200 or status >= 300:
-              print("API request did not succeed. Inspect the response artifact.")
-              sys.exit(1)
+              movies = parsed.get("movies", []) if isinstance(parsed, dict) else parsed
+              if not isinstance(movies, list):
+                  print("Unexpected response shape:", list(parsed.keys()) if isinstance(parsed, dict) else type(parsed).__name__)
+                  sys.exit(1)
+              all_movies.extend(movies)
+              page_reports.append({
+                  "offset": offset,
+                  "limit": parsed.get("limit") if isinstance(parsed, dict) else None,
+                  "has_more": parsed.get("has_more") if isinstance(parsed, dict) else None,
+                  "returned": len(movies),
+              })
+              print(f"Offset {offset}: returned {len(movies)} movies; has_more={page_reports[-1]['has_more']}")
+
+              if isinstance(parsed, dict) and parsed.get("has_more") is False:
+                  break
+
+          unique = {}
+          for movie in all_movies:
+              identity = movie.get("cpid") or movie.get("id") or movie.get("title")
+              if identity is not None:
+                  unique[str(identity)] = movie
+
+          result = {
+              "pages": page_reports,
+              "fetched_count": len(all_movies),
+              "unique_count": len(unique),
+              "movies": list(unique.values()),
+          }
+          with open("cinemaip-movie-catalog-pages.json", "w", encoding="utf-8") as output:
+              json.dump(result, output, ensure_ascii=False, indent=2)
+
+          print("Total fetched:", len(all_movies))
+          print("Unique movies:", len(unique))
+          print("Sample titles:")
+          for movie in list(unique.values())[:20]:
+              print("-", movie.get("title") or movie.get("name") or "(untitled)")
+          print("Pagination response saved.")
           PY
 
-      - name: Upload API response
+      - name: Upload paginated API response
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: cinemaip-movie-catalog-response
-          path: cinemaip-movie-catalog-response.json
+          name: cinemaip-movie-catalog-pages
+          path: cinemaip-movie-catalog-pages.json
           if-no-files-found: ignore
           retention-days: 7

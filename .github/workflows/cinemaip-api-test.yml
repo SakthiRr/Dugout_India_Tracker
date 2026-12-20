@@ -70,7 +70,6 @@ jobs:
                   "returned": len(movies),
               })
               print(f"Offset {offset}: returned {len(movies)} movies; has_more={page_reports[-1]['has_more']}")
-
               if isinstance(parsed, dict) and parsed.get("has_more") is False:
                   break
 
@@ -88,7 +87,6 @@ jobs:
           }
           with open("cinemaip-movie-catalog-pages.json", "w", encoding="utf-8") as output:
               json.dump(result, output, ensure_ascii=False, indent=2)
-
           print("Total fetched:", len(all_movies))
           print("Unique movies:", len(unique))
           print("Sample titles:")
@@ -97,11 +95,75 @@ jobs:
           print("Pagination response saved.")
           PY
 
-      - name: Upload paginated API response
+      - name: Test Box Office Charts (Free plan endpoint)
+        env:
+          CINEMAIP_API_KEY: ${{ secrets.CINEMAIP_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import sys
+          import urllib.error
+          import urllib.request
+
+          url = "https://cinemaip-api-48276813435.asia-south1.run.app/v1/boxoffice/charts?days=7&limit=5"
+          key = os.environ.get("CINEMAIP_API_KEY")
+          if not key:
+              print("ERROR: CINEMAIP_API_KEY secret is missing.")
+              sys.exit(1)
+
+          request = urllib.request.Request(
+              url,
+              headers={"X-API-Key": key, "Accept": "application/json"},
+              method="GET",
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=45) as response:
+                  status = response.status
+                  body = response.read().decode("utf-8", errors="replace")
+          except urllib.error.HTTPError as error:
+              status = error.code
+              body = error.read().decode("utf-8", errors="replace")
+          except Exception as error:
+              print(f"Request failed: {type(error).__name__}: {error}")
+              sys.exit(1)
+
+          print("Box Office Charts HTTP status:", status)
+          try:
+              parsed = json.loads(body)
+          except json.JSONDecodeError:
+              print("Response was not valid JSON:", body[:1000])
+              sys.exit(1)
+
+          with open("cinemaip-boxoffice-charts.json", "w", encoding="utf-8") as output:
+              json.dump(parsed, output, ensure_ascii=False, indent=2)
+
+          if status < 200 or status >= 300:
+              print("API error response:", json.dumps(parsed, ensure_ascii=False)[:2000])
+              sys.exit(1)
+
+          print("Top-level response type:", type(parsed).__name__)
+          if isinstance(parsed, dict):
+              print("Top-level keys:", list(parsed.keys()))
+              for name, value in parsed.items():
+                  if isinstance(value, list):
+                      print(f"{name}: {len(value)} records")
+                      for item in value[:5]:
+                          print(json.dumps(item, ensure_ascii=False)[:1200])
+          elif isinstance(parsed, list):
+              print("Records returned:", len(parsed))
+              for item in parsed[:5]:
+                  print(json.dumps(item, ensure_ascii=False)[:1200])
+          print("Box Office Charts response saved.")
+          PY
+
+      - name: Upload API responses
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: cinemaip-movie-catalog-pages
-          path: cinemaip-movie-catalog-pages.json
+          name: cinemaip-api-test-responses
+          path: |
+            cinemaip-movie-catalog-pages.json
+            cinemaip-boxoffice-charts.json
           if-no-files-found: ignore
           retention-days: 7

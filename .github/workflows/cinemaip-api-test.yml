@@ -106,7 +106,7 @@ jobs:
           import urllib.error
           import urllib.request
 
-          url = "https://cinemaip-api-48276813435.asia-south1.run.app/v1/boxoffice/charts?days=30&limit=5"
+          url = "https://cinemaip-api-48276813435.asia-south1.run.app/v1/boxoffice/charts?days=7&limit=5"
           key = os.environ.get("CINEMAIP_API_KEY")
           if not key:
               print("ERROR: CINEMAIP_API_KEY secret is missing.")

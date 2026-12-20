@@ -1,0 +1,77 @@
+name: CinemaIP API Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-movie-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call CinemaIP Movie Catalog
+        env:
+          CINEMAIP_API_KEY: ${{ secrets.CINEMAIP_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import sys
+          import urllib.error
+          import urllib.request
+
+          url = "https://cinemaip-api-48276813435.asia-south1.run.app/v1/movies"
+          key = os.environ.get("CINEMAIP_API_KEY")
+          if not key:
+              print("ERROR: CINEMAIP_API_KEY secret is missing.")
+              sys.exit(1)
+
+          request = urllib.request.Request(
+              url,
+              headers={"X-API-Key": key, "Accept": "application/json"},
+              method="GET",
+          )
+
+          status = None
+          try:
+              with urllib.request.urlopen(request, timeout=45) as response:
+                  status = response.status
+                  body = response.read().decode("utf-8", errors="replace")
+          except urllib.error.HTTPError as error:
+              status = error.code
+              body = error.read().decode("utf-8", errors="replace")
+          except Exception as error:
+              print(f"Request failed: {type(error).__name__}: {error}")
+              sys.exit(1)
+
+          with open("cinemaip-movie-catalog-response.json", "w", encoding="utf-8") as output:
+              try:
+                  parsed = json.loads(body)
+                  json.dump(parsed, output, ensure_ascii=False, indent=2)
+                  print("Response is valid JSON.")
+                  if isinstance(parsed, dict):
+                      print("Top-level keys:", ", ".join(parsed.keys()))
+                      for key_name in ("count", "total", "page", "limit"):
+                          if key_name in parsed:
+                              print(f"{key_name}: {parsed[key_name]}")
+                  elif isinstance(parsed, list):
+                      print("Records returned:", len(parsed))
+              except json.JSONDecodeError:
+                  output.write(body)
+                  print("Response is not JSON; raw response saved.")
+
+          print("HTTP status:", status)
+          if status < 200 or status >= 300:
+              print("API request did not succeed. Inspect the response artifact.")
+              sys.exit(1)
+          PY
+
+      - name: Upload API response
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cinemaip-movie-catalog-response
+          path: cinemaip-movie-catalog-response.json
+          if-no-files-found: ignore
+          retention-days: 7

@@ -35,7 +35,7 @@ jobs:
 
       - name: Validate uploaded JSON path
         env:
-          INPUT_PATH: \${{ inputs.seatfinder_json_path }}
+          INPUT_PATH: ${{ inputs.seatfinder_json_path }}
         run: |
           python - <<'PY'
           import os
@@ -51,8 +51,8 @@ jobs:
       - name: Convert seatfinder output into Dugout format
         env:
           PYTHONPATH: src
-          INPUT_PATH: \${{ inputs.seatfinder_json_path }}
-          SHOW_ID: \${{ inputs.show_id }}
+          INPUT_PATH: ${{ inputs.seatfinder_json_path }}
+          SHOW_ID: ${{ inputs.show_id }}
         run: |
           python -m dugout_india.collectors.seatfinder_adapter \
             --input "$INPUT_PATH" \
@@ -62,7 +62,7 @@ jobs:
       - name: Import snapshot and create history diff
         env:
           PYTHONPATH: src
-          SOURCE_NOTE: \${{ inputs.source_note }}
+          SOURCE_NOTE: ${{ inputs.source_note }}
         run: |
           python -m dugout_india.collectors.seatmap_import \
             --input data/incoming/seatfinder-converted.json \

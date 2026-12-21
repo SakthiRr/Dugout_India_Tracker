@@ -1,0 +1,57 @@
+name: Seatfinder Pipeline Validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "src/dugout_india/collectors/seatfinder_adapter.py"
+      - "src/dugout_india/collectors/seatmap_import.py"
+      - "src/dugout_india/collectors/seatmap_history.py"
+      - "tests/test_seatfinder_adapter.py"
+      - ".github/workflows/seatfinder-pipeline-validation.yml"
+  pull_request:
+    paths:
+      - "src/dugout_india/collectors/seatfinder_adapter.py"
+      - "src/dugout_india/collectors/seatmap_import.py"
+      - "src/dugout_india/collectors/seatmap_history.py"
+      - "tests/test_seatfinder_adapter.py"
+      - ".github/workflows/seatfinder-pipeline-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Seatfinder adapter through persisted snapshot
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m unittest discover -s tests -p 'test_seatfinder_adapter.py' -v
+
+      - name: Run complete offline test suite
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m unittest discover -s tests -v
+
+      - name: Record validation boundary
+        run: |
+          {
+            echo "## Seatfinder pipeline validation"
+            echo "- District fixture converted by the local adapter."
+            echo "- Dugout importer persisted a snapshot in a temporary directory."
+            echo "- available, accessible, booked, held and unknown states were checked."
+            echo "- No District or BookMyShow network request was made."
+            echo "- Provider booked status is not proof of a paid transaction."
+          } >> "$GITHUB_STEP_SUMMARY"

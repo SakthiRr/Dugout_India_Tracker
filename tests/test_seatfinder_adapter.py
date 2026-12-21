@@ -1,7 +1,11 @@
+import json
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from dugout_india.collectors.seatfinder_adapter import convert_seatfinder_result
 from dugout_india.collectors.seatmap_history import build_seat_snapshot
+from dugout_india.collectors.seatmap_import import import_seatmap
 
 
 def fixture():
@@ -70,6 +74,36 @@ class SeatfinderAdapterTests(unittest.TestCase):
         accessible = snapshot["seats"]["CLUB|A|2"]
         self.assertEqual(accessible["status"], "available")
         self.assertEqual(accessible["source_status"], "accessible")
+
+    def test_full_adapter_to_persisted_snapshot_pipeline(self):
+        converted = convert_seatfinder_result(fixture(), show_id=self.show_id)
+        with TemporaryDirectory() as temp:
+            input_path = Path(temp) / "converted.json"
+            input_path.write_text(json.dumps(converted), encoding="utf-8")
+            result = import_seatmap(
+                input_path,
+                data_dir=Path(temp) / "data",
+                source_note="Automated offline fixture validation",
+            )
+
+            self.assertEqual(result["status"], "snapshot_saved")
+            self.assertEqual(result["platform"], "district")
+            self.assertEqual(result["show_id"], self.show_id)
+            self.assertEqual(result["summary"]["total_seats"], 5)
+            self.assertEqual(result["summary"]["available"], 2)
+            self.assertEqual(result["summary"]["booked_status"], 1)
+            self.assertEqual(result["summary"]["held"], 1)
+            self.assertEqual(result["summary"]["unknown"], 1)
+            self.assertFalse(result["paid_sales_verified"])
+
+            saved = json.loads(
+                Path(result["snapshot_path"]).read_text(encoding="utf-8")
+            )
+            self.assertEqual(saved["seats"]["CLUB|A|2"]["source_status"], "accessible")
+            self.assertEqual(saved["seats"]["CLUB|A|3"]["status"], "booked")
+            self.assertEqual(saved["seats"]["CLUB|A|4"]["status"], "held")
+            self.assertEqual(saved["seats"]["CLUB|A|5"]["status"], "unknown")
+            self.assertFalse(saved["summary"]["paid_sales_verified"])
 
     def test_requires_exactly_one_show(self):
         payload = fixture()

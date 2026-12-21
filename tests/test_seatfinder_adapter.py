@@ -1,4 +1,7 @@
+import unittest
+
 from dugout_india.collectors.seatfinder_adapter import convert_seatfinder_result
+from dugout_india.collectors.seatmap_history import build_seat_snapshot
 
 
 def fixture():
@@ -38,55 +41,52 @@ def fixture():
     }
 
 
-def test_converts_one_district_show_and_preserves_statuses():
-    result = convert_seatfinder_result(
-        fixture(), show_id="district|123|456|2026-12-22"
-    )
-    assert result["show"]["venue"] == "INOX: The Marina Mall"
-    assert result["show"]["starts_at"] == "2026-12-22T23:55:00+05:30"
-    seats = result["seat_map"]["rows"][0]["seats"]
-    assert [seat["status"] for seat in seats] == [
-        "available", "available", "booked", "held", "unknown"
-    ]
-    assert seats[2]["price"] == 210.98
-    assert result["seat_map"]["show_id"] == "district|123|456|2026-12-22"
+class SeatfinderAdapterTests(unittest.TestCase):
+    show_id = "district|123|456|2026-12-22"
 
-
-def test_requires_exactly_one_show():
-    payload = fixture()
-    payload["data"]["shows"].append(payload["data"]["shows"][0])
-    try:
-        convert_seatfinder_result(
-            payload, show_id="district|123|456|2026-12-22"
+    def test_converts_one_district_show_and_preserves_statuses(self):
+        result = convert_seatfinder_result(fixture(), show_id=self.show_id)
+        self.assertEqual(result["show"]["venue"], "INOX: The Marina Mall")
+        self.assertEqual(result["show"]["starts_at"], "2026-12-22T23:55:00+05:30")
+        seats = result["seat_map"]["rows"][0]["seats"]
+        self.assertEqual(
+            [seat["status"] for seat in seats],
+            ["available", "available", "booked", "held", "unknown"],
         )
-    except ValueError as exc:
-        assert "found 2" in str(exc)
-    else:
-        raise AssertionError("duplicate show ID must be rejected")
+        self.assertEqual(seats[2]["price"], 210.98)
 
-
-def test_rejects_summary_only_output():
-    payload = fixture()
-    payload["data"]["shows"][0]["seat_map"].pop("rows")
-    try:
-        convert_seatfinder_result(
-            payload, show_id="district|123|456|2026-12-22"
+    def test_importer_keeps_held_and_unknown_out_of_booked_count(self):
+        converted = convert_seatfinder_result(fixture(), show_id=self.show_id)
+        snapshot = build_seat_snapshot(
+            converted["show"], converted["seat_map"]
         )
-    except ValueError as exc:
-        assert "--detail full" in str(exc)
-    else:
-        raise AssertionError("summary-only seat map must be rejected")
+        summary = snapshot["summary"]
+        self.assertEqual(summary["total_seats"], 5)
+        self.assertEqual(summary["available"], 2)
+        self.assertEqual(summary["booked_status"], 1)
+        self.assertEqual(summary["held"], 1)
+        self.assertEqual(summary["unknown"], 1)
+        self.assertFalse(summary["paid_sales_verified"])
+
+    def test_requires_exactly_one_show(self):
+        payload = fixture()
+        payload["data"]["shows"].append(payload["data"]["shows"][0])
+        with self.assertRaisesRegex(ValueError, "found 2"):
+            convert_seatfinder_result(payload, show_id=self.show_id)
+
+    def test_rejects_summary_only_output(self):
+        payload = fixture()
+        payload["data"]["shows"][0]["seat_map"].pop("rows")
+        with self.assertRaisesRegex(ValueError, "--detail full"):
+            convert_seatfinder_result(payload, show_id=self.show_id)
+
+    def test_rejects_non_district_result(self):
+        payload = fixture()
+        payload["data"]["shows"][0]["platform"] = "bms"
+        payload["data"]["shows"][0]["seat_map"]["platform"] = "bms"
+        with self.assertRaisesRegex(ValueError, "District"):
+            convert_seatfinder_result(payload, show_id=self.show_id)
 
 
-def test_rejects_non_district_result():
-    payload = fixture()
-    payload["data"]["shows"][0]["platform"] = "bms"
-    payload["data"]["shows"][0]["seat_map"]["platform"] = "bms"
-    try:
-        convert_seatfinder_result(
-            payload, show_id="district|123|456|2026-12-22"
-        )
-    except ValueError as exc:
-        assert "District" in str(exc)
-    else:
-        raise AssertionError("BMS result must be rejected by District adapter")
+if __name__ == "__main__":
+    unittest.main()

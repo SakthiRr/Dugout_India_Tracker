@@ -51,7 +51,7 @@ class SeatfinderAdapterTests(unittest.TestCase):
         seats = result["seat_map"]["rows"][0]["seats"]
         self.assertEqual(
             [seat["status"] for seat in seats],
-            ["available", "available", "booked", "held", "unknown"],
+            ["available", "accessible", "booked", "held", "unknown"],
         )
         self.assertEqual(seats[2]["price"], 210.98)
 
@@ -67,6 +67,9 @@ class SeatfinderAdapterTests(unittest.TestCase):
         self.assertEqual(summary["held"], 1)
         self.assertEqual(summary["unknown"], 1)
         self.assertFalse(summary["paid_sales_verified"])
+        accessible = snapshot["seats"]["CLUB|A|2"]
+        self.assertEqual(accessible["status"], "available")
+        self.assertEqual(accessible["source_status"], "accessible")
 
     def test_requires_exactly_one_show(self):
         payload = fixture()

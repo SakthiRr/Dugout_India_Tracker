@@ -9,7 +9,7 @@ This branch adds an offline adapter for a full District result exported by seatf
 - Input: seatfinder seats --platform district --detail full --json output.
 - Selection: exact stable show_id is required; duplicate or missing matches fail.
 - Output: Dugout's existing show + seat_map import envelope.
-- Statuses: accessible is normalized to available; booked, held and unknown remain distinct.
+- Statuses: the adapter preserves Seatfinder's status label, including `accessible`; Dugout's history normalizer counts `accessible` as available while retaining the original label as source evidence. `booked`, `held` and `unknown` remain distinct.
 - The adapter does not make network requests, log in, book seats, or handle cookies.
 - The existing importer records observations and does not claim paid transactions are verified.
 
@@ -31,7 +31,7 @@ BookMyShow is deliberately excluded from this adapter. seatfinder's BMS provider
 
 ## Limitations
 
-- seatfinder's District parser currently maps provider seat status codes to available, accessible, booked or unknown. It does not independently prove a completed payment.
-- District blocked/held distinctions may not be available in every source response. Any held state explicitly present in an export is preserved; missing distinctions are not invented.
+- Seatfinder's District parser maps provider codes `0` to `available`, `1` to `booked`, and `1000`, `1001`, `1002` to `accessible`; other codes become `unknown`. Its current District parser does not emit a distinct `held` or `blocked` state. These mappings are provider availability labels, not payment verification.
+- District blocked/held distinctions are not represented by the current Seatfinder District status mapping. If a future export explicitly contains `held` or `blocked`, Dugout preserves it; missing distinctions are not invented.
 - A seat marked booked is a provider status, not a payment receipt.
 - No live capture or successful source connection is implied by this integration.

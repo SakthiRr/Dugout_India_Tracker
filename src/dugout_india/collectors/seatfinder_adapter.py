@@ -70,8 +70,6 @@ def convert_seatfinder_result(
         for seat in seats:
             seat_obj = _object(seat, "seat")
             status = str(seat_obj.get("status") or "unknown").lower()
-            if status == "accessible":
-                status = "available"
             normalized_seats.append(
                 {
                     "number": str(seat_obj.get("number") or ""),

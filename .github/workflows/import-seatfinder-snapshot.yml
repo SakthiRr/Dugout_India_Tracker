@@ -1,0 +1,82 @@
+name: Import seatfinder District Snapshot
+
+on:
+  workflow_dispatch:
+    inputs:
+      seatfinder_json_path:
+        description: "Uploaded seatfinder JSON under data/incoming/"
+        required: true
+        default: "data/incoming/seatfinder.json"
+        type: string
+      show_id:
+        description: "Exact District show_id from data.shows[].show_id"
+        required: true
+        type: string
+      source_note:
+        description: "Non-sensitive provenance note"
+        required: false
+        default: "User-supplied seatfinder JSON export; provenance not verified"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate uploaded JSON path
+        env:
+          INPUT_PATH: ${{ inputs.seatfinder_json_path }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          path = Path(os.environ["INPUT_PATH"]).resolve()
+          incoming = Path("data/incoming").resolve()
+          if path.suffix.lower() != ".json" or not path.is_relative_to(incoming):
+              raise SystemExit("Input must be a .json file under data/incoming/")
+          if not path.is_file():
+              raise SystemExit(f"Seatfinder JSON not found: {path}")
+          PY
+
+      - name: Convert seatfinder output into Dugout format
+        env:
+          PYTHONPATH: src
+          INPUT_PATH: ${{ inputs.seatfinder_json_path }}
+          SHOW_ID: ${{ inputs.show_id }}
+        run: |
+          python -m dugout_india.collectors.seatfinder_adapter \
+            --input "$INPUT_PATH" \
+            --show-id "$SHOW_ID" \
+            --output data/incoming/seatfinder-converted.json
+
+      - name: Import snapshot and create history diff
+        env:
+          PYTHONPATH: src
+          SOURCE_NOTE: ${{ inputs.source_note }}
+        run: |
+          python -m dugout_india.collectors.seatmap_import \
+            --input data/incoming/seatfinder-converted.json \
+            --data-dir data \
+            --source-note "$SOURCE_NOTE"
+
+      - name: Commit immutable snapshot history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots data/diffs
+          if git diff --cached --quiet; then
+            echo "No new snapshot files to commit."
+          else
+            git commit -m "Import seatfinder District snapshot"
+            git push
+          fi

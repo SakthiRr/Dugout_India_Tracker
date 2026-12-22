@@ -129,9 +129,9 @@ def diff_seat_snapshots(
         old = before.get(key)
         new = after.get(key)
         if old is None:
-            changes.append({"seat": key, "from": None, "to": new["status"], "change": "added"})
+            changes.append({"seat": key, "from": None, "to": new["availability"], "to_source_status": new.get("source_status"), "change": "added"})
         elif new is None:
-            changes.append({"seat": key, "from": old["status"], "to": None, "change": "removed"})
+            changes.append({"seat": key, "from": old["availability"], "to": None, "from_source_status": old.get("source_status"), "change": "removed"})
         elif old.get("availability") != new.get("availability"):
             changes.append({
                 "seat": key,

@@ -115,3 +115,5 @@ jobs:
               print("TOOL:", tool.get("name", "(unnamed)"))
           print("RESULT: GitHub Actions reached District MCP and completed read-only tool discovery.")
           PY
+
+# Trigger a one-time endpoint connectivity test from the Actions runner.

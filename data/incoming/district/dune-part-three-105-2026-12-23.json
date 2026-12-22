@@ -1,0 +1,1074 @@
+{
+  "show": {
+    "movie": "Dune: Part Three",
+    "city": "Chennai",
+    "venue": "PVR XB Mall, Velachery",
+    "starts_at": "2026-12-23T19:15:00+05:30",
+    "screen": "SCREEN 2",
+    "format": "2D",
+    "language": "English",
+    "platform": "district"
+  },
+  "seat_map": {
+    "platform": "district",
+    "show_id": "105",
+    "fetched_at": "2026-12-22T23:40:18.837Z",
+    "areas": [
+      {
+        "area_code": "QR",
+        "area_num": "1",
+        "name": "PRIME ROWS",
+        "price": 210.98,
+        "ticket_type": "105_QR",
+        "available_count": 107,
+        "total_count": 109
+      },
+      {
+        "area_code": "CR",
+        "area_num": "2",
+        "name": "CLASSIC ROWS",
+        "price": 61.74,
+        "ticket_type": "105_CR",
+        "available_count": 13,
+        "total_count": 15
+      }
+    ],
+    "rows": [
+      {
+        "label": "H",
+        "seats": [
+          {
+            "number": "3",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "G",
+        "seats": [
+          {
+            "number": "2",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "seats": [
+          {
+            "number": "3",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "seats": [
+          {
+            "number": "7",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "seats": [
+          {
+            "number": "7",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "QR",
+            "area_name": "PRIME ROWS",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "A",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "sold",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "CR",
+            "area_name": "CLASSIC ROWS",
+            "status": "sold",
+            "price": 61.74,
+            "seat_type": ""
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "Captured through read-only District MCP. Provider 'sold' means booked or held; payment is not independently verified."
+    ]
+  }
+}

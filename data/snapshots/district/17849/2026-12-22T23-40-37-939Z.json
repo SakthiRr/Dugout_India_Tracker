@@ -1,0 +1,2338 @@
+{
+  "areas": [
+    {
+      "area_code": "0000000003",
+      "area_num": "2",
+      "available_count": 100,
+      "name": "EXECUTIVE",
+      "price": 210.98,
+      "ticket_type": "0002",
+      "total_count": 100
+    },
+    {
+      "area_code": "0000000002",
+      "area_num": "1",
+      "available_count": 0,
+      "name": "SPECIAL",
+      "price": 61.74,
+      "ticket_type": "0001",
+      "total_count": 10
+    }
+  ],
+  "captured_at": "2026-12-22T23:40:37.939Z",
+  "platform": "district",
+  "provenance": {
+    "authorisation_verified_by_importer": false,
+    "import_mode": "offline_json",
+    "source_note": "Read-only District MCP capture"
+  },
+  "raw_source_payload": {
+    "areas": [
+      {
+        "area_code": "0000000003",
+        "area_num": "2",
+        "available_count": 100,
+        "name": "EXECUTIVE",
+        "price": 210.98,
+        "ticket_type": "0002",
+        "total_count": 100
+      },
+      {
+        "area_code": "0000000002",
+        "area_num": "1",
+        "available_count": 0,
+        "name": "SPECIAL",
+        "price": 61.74,
+        "ticket_type": "0001",
+        "total_count": 10
+      }
+    ],
+    "fetched_at": "2026-12-22T23:40:37.939Z",
+    "platform": "district",
+    "rows": [
+      {
+        "label": "J",
+        "seats": [
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "I",
+        "seats": [
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "H",
+        "seats": [
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "G",
+        "seats": [
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "seats": [
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "seats": [
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "seats": [
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "seats": [
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "seats": [
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "0000000003",
+            "area_name": "EXECUTIVE",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "A",
+        "seats": [
+          {
+            "area_code": "0000000002",
+            "area_name": "SPECIAL",
+            "number": "1",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "0000000002",
+            "area_name": "SPECIAL",
+            "number": "2",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "0000000002",
+            "area_name": "SPECIAL",
+            "number": "3",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "0000000002",
+            "area_name": "SPECIAL",
+            "number": "4",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "0000000002",
+            "area_name": "SPECIAL",
+            "number": "5",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "0000000002",
+            "area_name": "SPECIAL",
+            "number": "6",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "0000000002",
+            "area_name": "SPECIAL",
+            "number": "7",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "0000000002",
+            "area_name": "SPECIAL",
+            "number": "8",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "0000000002",
+            "area_name": "SPECIAL",
+            "number": "9",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "0000000002",
+            "area_name": "SPECIAL",
+            "number": "10",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          }
+        ]
+      }
+    ],
+    "show_id": "17849",
+    "warnings": [
+      "Captured through read-only District MCP. Provider 'sold' means booked or held; payment is not independently verified."
+    ]
+  },
+  "schema_version": 2,
+  "seats": {
+    "0000000002|A|1": {
+      "area_code": "0000000002",
+      "area_name": "SPECIAL",
+      "availability": "unavailable",
+      "number": "1",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000002|A|10": {
+      "area_code": "0000000002",
+      "area_name": "SPECIAL",
+      "availability": "unavailable",
+      "number": "10",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000002|A|2": {
+      "area_code": "0000000002",
+      "area_name": "SPECIAL",
+      "availability": "unavailable",
+      "number": "2",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000002|A|3": {
+      "area_code": "0000000002",
+      "area_name": "SPECIAL",
+      "availability": "unavailable",
+      "number": "3",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000002|A|4": {
+      "area_code": "0000000002",
+      "area_name": "SPECIAL",
+      "availability": "unavailable",
+      "number": "4",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000002|A|5": {
+      "area_code": "0000000002",
+      "area_name": "SPECIAL",
+      "availability": "unavailable",
+      "number": "5",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000002|A|6": {
+      "area_code": "0000000002",
+      "area_name": "SPECIAL",
+      "availability": "unavailable",
+      "number": "6",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000002|A|7": {
+      "area_code": "0000000002",
+      "area_name": "SPECIAL",
+      "availability": "unavailable",
+      "number": "7",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000002|A|8": {
+      "area_code": "0000000002",
+      "area_name": "SPECIAL",
+      "availability": "unavailable",
+      "number": "8",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000002|A|9": {
+      "area_code": "0000000002",
+      "area_name": "SPECIAL",
+      "availability": "unavailable",
+      "number": "9",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|B|1": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|B|10": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|B|2": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|B|3": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|B|4": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|B|5": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|B|6": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|B|7": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|B|8": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|B|9": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|1": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|10": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|11": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|12": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|2": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|3": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|4": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|5": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|6": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|7": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|8": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|C|9": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|1": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|10": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|11": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|12": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|2": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|3": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|4": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|5": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|6": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|7": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|8": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|D|9": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|1": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|10": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|11": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|12": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|2": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|3": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|4": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|5": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|6": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|7": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|8": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|E|9": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|1": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|10": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|11": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|12": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|2": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|3": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|4": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|5": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|6": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|7": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|8": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|F|9": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|1": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|10": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|11": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|12": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|2": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|3": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|4": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|5": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|6": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|7": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|8": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|G|9": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|1": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|10": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|11": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|12": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|2": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|3": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|4": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|5": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|6": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|7": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|8": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|H|9": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|1": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|10": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|11": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|12": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|2": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|3": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|4": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|5": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|6": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|7": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|8": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|I|9": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|J|1": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|J|2": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|J|3": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|J|4": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|J|5": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "0000000003|J|6": {
+      "area_code": "0000000003",
+      "area_name": "EXECUTIVE",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    }
+  },
+  "show": {
+    "city": "Chennai",
+    "format": "2D",
+    "movie": "Dune: Part Three",
+    "screen": "SCREEN 4",
+    "starts_at": "2026-12-23T19:10:00+05:30",
+    "venue": "Miraj Cinemas : Sekaran Mall, Perumbakkam"
+  },
+  "show_id": "17849",
+  "source": "seatfinder-adapted",
+  "summary": {
+    "available": 100,
+    "counts_reconcile_to_total": true,
+    "currency": "INR",
+    "paid_sales_verified": false,
+    "source_status_counts": {
+      "available": 100,
+      "booked": 10
+    },
+    "total_seats": 110,
+    "unavailable": 10,
+    "unavailable_pct": 9.09
+  },
+  "warnings": [
+    "Captured through read-only District MCP. Provider 'sold' means booked or held; payment is not independently verified."
+  ]
+}

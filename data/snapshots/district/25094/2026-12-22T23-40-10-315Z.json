@@ -1,0 +1,4548 @@
+{
+  "areas": [
+    {
+      "area_code": "PE",
+      "area_num": "1",
+      "available_count": 170,
+      "name": "PRIME",
+      "price": 210.98,
+      "ticket_type": "25094_PE",
+      "total_count": 186
+    },
+    {
+      "area_code": "CC",
+      "area_num": "2",
+      "available_count": 0,
+      "name": "CLASSIC",
+      "price": 61.74,
+      "ticket_type": "25094_CC",
+      "total_count": 34
+    }
+  ],
+  "captured_at": "2026-12-22T23:40:10.315Z",
+  "platform": "district",
+  "provenance": {
+    "authorisation_verified_by_importer": false,
+    "import_mode": "offline_json",
+    "source_note": "Read-only District MCP capture"
+  },
+  "raw_source_payload": {
+    "areas": [
+      {
+        "area_code": "PE",
+        "area_num": "1",
+        "available_count": 170,
+        "name": "PRIME",
+        "price": 210.98,
+        "ticket_type": "25094_PE",
+        "total_count": 186
+      },
+      {
+        "area_code": "CC",
+        "area_num": "2",
+        "available_count": 0,
+        "name": "CLASSIC",
+        "price": 61.74,
+        "ticket_type": "25094_CC",
+        "total_count": 34
+      }
+    ],
+    "fetched_at": "2026-12-22T23:40:10.315Z",
+    "platform": "district",
+    "rows": [
+      {
+        "label": "M",
+        "seats": [
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "K",
+        "seats": [
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "J",
+        "seats": [
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "H",
+        "seats": [
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "G",
+        "seats": [
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "seats": [
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "seats": [
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "seats": [
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "seats": [
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "L",
+        "seats": [
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PE",
+            "area_name": "PRIME",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "seats": [
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "17",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "16",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "15",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "14",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "13",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "12",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "11",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "10",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "9",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "8",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "7",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "6",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "5",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "4",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "3",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "2",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "1",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          }
+        ]
+      },
+      {
+        "label": "A",
+        "seats": [
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "17",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "16",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "15",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "14",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "13",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "12",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "11",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "10",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "9",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "8",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "7",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "6",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "5",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "4",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "3",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "2",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "CC",
+            "area_name": "CLASSIC",
+            "number": "1",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          }
+        ]
+      }
+    ],
+    "show_id": "25094",
+    "warnings": [
+      "Captured through read-only District MCP. Provider 'sold' means booked or held; payment is not independently verified."
+    ]
+  },
+  "schema_version": 2,
+  "seats": {
+    "CC|A|1": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "1",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|10": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "10",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|11": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "11",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|12": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "12",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|13": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "13",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|14": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "14",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|15": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "15",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|16": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "16",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|17": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "17",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|2": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "2",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|3": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "3",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|4": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "4",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|5": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "5",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|6": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "6",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|7": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "7",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|8": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "8",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|A|9": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "9",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|1": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "1",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|10": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "10",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|11": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "11",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|12": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "12",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|13": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "13",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|14": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "14",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|15": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "15",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|16": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "16",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|17": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "17",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|2": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "2",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|3": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "3",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|4": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "4",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|5": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "5",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|6": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "6",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|7": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "7",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|8": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "8",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "CC|B|9": {
+      "area_code": "CC",
+      "area_name": "CLASSIC",
+      "availability": "unavailable",
+      "number": "9",
+      "price": 61.74,
+      "row": "B",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|1": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|10": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|11": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|12": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|13": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|14": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|15": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|16": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|17": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|2": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|3": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|4": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|5": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|6": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|7": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|8": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|C|9": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|1": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|10": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|11": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|12": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|13": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|14": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|15": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|16": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|17": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|2": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|3": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|4": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|5": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|6": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|7": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|8": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|D|9": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|1": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|10": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|11": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|12": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|13": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|14": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|15": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|16": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|17": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|18": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|19": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|2": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|20": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|3": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|4": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|5": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|6": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|7": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|8": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|E|9": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|1": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|10": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|11": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|12": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|13": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|14": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|15": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|16": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|17": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|18": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|19": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|2": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|20": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|3": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|4": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|5": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|6": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|7": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|8": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|F|9": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|1": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|10": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|11": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|12": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|13": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|14": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|15": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|16": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|17": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|18": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|19": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|2": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|20": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|3": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|4": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|5": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|6": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|7": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|8": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|G|9": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|1": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|10": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|11": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|12": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|13": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|14": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|15": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|16": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|17": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|18": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|19": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|2": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|20": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|3": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|4": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|5": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|6": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|7": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|8": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|H|9": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|1": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|10": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|11": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|12": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|13": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|14": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|15": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|16": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|17": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|18": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|19": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|2": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|20": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|3": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|4": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|5": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|6": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|7": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|8": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|J|9": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|1": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|10": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|11": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|12": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|13": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|14": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|15": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|16": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|17": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|18": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|19": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|2": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|20": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|3": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|4": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|5": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|6": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|7": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|8": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|K|9": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|1": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "1",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|10": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "10",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|11": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "11",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|12": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "12",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|13": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "13",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|14": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "14",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|15": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "15",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|16": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "16",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|2": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "2",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|3": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "3",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|4": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "4",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|5": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "5",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|6": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "6",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|7": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "7",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|8": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "8",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|L|9": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "unavailable",
+      "number": "9",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|1": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|10": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|11": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|12": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|13": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|14": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|15": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|16": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|2": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|3": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|4": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|5": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|6": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|7": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|8": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "PE|M|9": {
+      "area_code": "PE",
+      "area_name": "PRIME",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "M",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    }
+  },
+  "show": {
+    "city": "Chennai",
+    "format": "2D",
+    "movie": "Dune: Part Three",
+    "screen": "AUDI 03",
+    "starts_at": "2026-12-23T19:25:00+05:30",
+    "venue": "PVR Grand Galada Mall, Pallavaram, Chennai"
+  },
+  "show_id": "25094",
+  "source": "seatfinder-adapted",
+  "summary": {
+    "available": 170,
+    "counts_reconcile_to_total": true,
+    "currency": "INR",
+    "paid_sales_verified": false,
+    "source_status_counts": {
+      "available": 170,
+      "booked": 50
+    },
+    "total_seats": 220,
+    "unavailable": 50,
+    "unavailable_pct": 22.73
+  },
+  "warnings": [
+    "Captured through read-only District MCP. Provider 'sold' means booked or held; payment is not independently verified."
+  ]
+}

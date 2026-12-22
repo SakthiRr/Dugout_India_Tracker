@@ -58,7 +58,7 @@ jobs:
         run: |
           python - <<'PY'
           import os, re
-          if not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", os.environ["DATE"]):
+          if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", os.environ["DATE"]):
               raise SystemExit("date must be YYYY-MM-DD")
           if not os.environ["CITY"].strip() or not os.environ["MOVIE"].strip():
               raise SystemExit("city and movie are required")

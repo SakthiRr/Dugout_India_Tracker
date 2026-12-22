@@ -67,9 +67,10 @@ class SeatfinderAdapterTests(unittest.TestCase):
         summary = snapshot["summary"]
         self.assertEqual(summary["total_seats"], 5)
         self.assertEqual(summary["available"], 2)
-        self.assertEqual(summary["booked_status"], 1)
-        self.assertEqual(summary["held"], 1)
-        self.assertEqual(summary["unknown"], 1)
+        self.assertEqual(summary["unavailable"], 3)
+        self.assertEqual(summary["source_status_counts"]["booked"], 1)
+        self.assertEqual(summary["source_status_counts"]["held"], 1)
+        self.assertEqual(summary["source_status_counts"]["unknown"], 1)
         self.assertFalse(summary["paid_sales_verified"])
         accessible = snapshot["seats"]["CLUB|A|2"]
         self.assertEqual(accessible["status"], "available")
@@ -91,9 +92,7 @@ class SeatfinderAdapterTests(unittest.TestCase):
             self.assertEqual(result["show_id"], self.show_id)
             self.assertEqual(result["summary"]["total_seats"], 5)
             self.assertEqual(result["summary"]["available"], 2)
-            self.assertEqual(result["summary"]["booked_status"], 1)
-            self.assertEqual(result["summary"]["held"], 1)
-            self.assertEqual(result["summary"]["unknown"], 1)
+            self.assertEqual(result["summary"]["unavailable"], 3)
             self.assertFalse(result["paid_sales_verified"])
 
             saved = json.loads(

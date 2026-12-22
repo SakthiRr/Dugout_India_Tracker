@@ -9,7 +9,7 @@ This branch adds an offline adapter for a full District result exported by seatf
 - Input: seatfinder seats --platform district --detail full --json output.
 - Selection: exact stable show_id is required; duplicate or missing matches fail.
 - Output: Dugout's existing show + seat_map import envelope.
-- Statuses: the adapter preserves Seatfinder's status label, including `accessible`; Dugout's history normalizer counts `accessible` as available while retaining the original label as source evidence. `booked`, `held` and `unknown` remain distinct.
+- Phase 1 availability: Dugout reports only `available` and `unavailable` in its primary totals. Every non-available seat is counted as unavailable; original normalized/provider status labels remain in each seat and `source_status_counts` for later analysis. `accessible` is treated as available. No unavailable seat is called a paid sale or blocked seat.
 - The adapter does not make network requests, log in, book seats, or handle cookies.
 - The existing importer records observations and does not claim paid transactions are verified.
 

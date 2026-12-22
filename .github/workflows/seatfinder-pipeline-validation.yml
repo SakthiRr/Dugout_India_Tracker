@@ -9,6 +9,7 @@ on:
       - "src/dugout_india/collectors/seatmap_import.py"
       - "src/dugout_india/collectors/seatmap_history.py"
       - "tests/test_seatfinder_adapter.py"
+      - "tests/test_seatmap_history.py"
       - ".github/workflows/seatfinder-pipeline-validation.yml"
   pull_request:
     paths:
@@ -16,6 +17,7 @@ on:
       - "src/dugout_india/collectors/seatmap_import.py"
       - "src/dugout_india/collectors/seatmap_history.py"
       - "tests/test_seatfinder_adapter.py"
+      - "tests/test_seatmap_history.py"
       - ".github/workflows/seatfinder-pipeline-validation.yml"
 
 permissions:
@@ -51,7 +53,7 @@ jobs:
             echo "## Seatfinder pipeline validation"
             echo "- District fixture converted by the local adapter."
             echo "- Dugout importer persisted a snapshot in a temporary directory."
-            echo "- available, accessible, booked, held and unknown states were checked."
+            echo "- Primary totals count available and unavailable only; original source labels remain preserved for later analysis."
             echo "- No District or BookMyShow network request was made."
-            echo "- Provider booked status is not proof of a paid transaction."
+            echo "- Unavailable seats are not proof of paid transactions; blocked-seat classification is deferred."
           } >> "$GITHUB_STEP_SUMMARY"

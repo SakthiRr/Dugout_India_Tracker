@@ -35,7 +35,7 @@ def sample_map():
 
 
 class SeatMapHistoryTests(unittest.TestCase):
-    def test_snapshot_keeps_booked_held_unknown_separate(self):
+    def test_phase_one_counts_available_and_unavailable_only(self):
         snapshot = build_seat_snapshot(
             {"movie": "Avengers: Doomsday", "city": "Chennai",
              "venue": "INOX Marina Mall", "starts_at": "2026-12-17T23:50+05:30"},
@@ -43,11 +43,10 @@ class SeatMapHistoryTests(unittest.TestCase):
         )
         self.assertEqual(snapshot["summary"]["total_seats"], 4)
         self.assertEqual(snapshot["summary"]["available"], 1)
-        self.assertEqual(snapshot["summary"]["booked_status"], 1)
-        self.assertEqual(snapshot["summary"]["blocked"], 0)
-        self.assertEqual(snapshot["summary"]["held"], 1)
-        self.assertEqual(snapshot["summary"]["unknown"], 1)
-        self.assertEqual(snapshot["summary"]["booked_status_price_estimate"], 210.98)
+        self.assertEqual(snapshot["summary"]["unavailable"], 3)
+        self.assertEqual(snapshot["summary"]["source_status_counts"]["booked"], 1)
+        self.assertEqual(snapshot["summary"]["source_status_counts"]["held"], 1)
+        self.assertEqual(snapshot["summary"]["source_status_counts"]["unknown"], 1)
         self.assertFalse(snapshot["summary"]["paid_sales_verified"])
 
     def test_diff_reports_seat_transitions_without_claiming_sales(self):
@@ -58,8 +57,20 @@ class SeatMapHistoryTests(unittest.TestCase):
         second = build_seat_snapshot({}, changed)
         diff = diff_seat_snapshots(first, second)
         self.assertEqual(diff["compared_seats"], 4)
-        self.assertEqual(diff["transition_counts"], {"available->booked": 1})
+        self.assertEqual(diff["transition_counts"], {"available->unavailable": 1})
         self.assertFalse(diff["paid_sales_verified"])
+
+    def test_booked_to_held_stays_unavailable_in_phase_one(self):
+        first_map = sample_map()
+        second_map = sample_map()
+        second_map["fetched_at"] = "2026-12-16T13:00:00+05:30"
+        second_map["rows"][0]["seats"][1]["status"] = "held"
+        first = build_seat_snapshot({}, first_map)
+        second = build_seat_snapshot({}, second_map)
+        diff = diff_seat_snapshots(first, second)
+        self.assertEqual(diff["changes"], [])
+        self.assertEqual(second["seats"]["CLUB|A|2"]["availability"], "unavailable")
+        self.assertEqual(second["seats"]["CLUB|A|2"]["source_status"], "held")
 
     def test_different_shows_cannot_be_compared(self):
         first = build_seat_snapshot({}, sample_map())
@@ -73,9 +84,8 @@ class SeatMapHistoryTests(unittest.TestCase):
         raw = sample_map()
         raw["rows"][0]["seats"][0]["status"] = "blocked"
         snapshot = build_seat_snapshot({}, raw)
-        self.assertEqual(snapshot["summary"]["blocked"], 1)
-        self.assertEqual(snapshot["summary"]["booked_status"], 1)
-        self.assertEqual(snapshot["summary"]["booked_status_price_estimate"], 210.98)
+        self.assertEqual(snapshot["summary"]["unavailable"], 4)
+        self.assertEqual(snapshot["seats"]["CLUB|A|1"]["availability"], "unavailable")
 
     def test_empty_seatmap_is_rejected(self):
         empty = sample_map()
@@ -107,9 +117,8 @@ class SeatMapHistoryTests(unittest.TestCase):
         raw = sample_map()
         raw["rows"][0]["seats"][0]["status"] = "blocked_by_provider"
         snapshot = build_seat_snapshot({}, raw)
-        self.assertEqual(snapshot["summary"]["unknown"], 1)
-        self.assertEqual(snapshot["summary"]["unavailable_unknown"], 1)
-        self.assertEqual(snapshot["summary"]["booked_status"], 1)
+        self.assertEqual(snapshot["summary"]["unavailable"], 4)
+        self.assertIn("unknown", snapshot["summary"]["source_status_counts"])
 
 
 if __name__ == "__main__":

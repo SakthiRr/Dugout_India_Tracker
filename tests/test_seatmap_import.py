@@ -43,8 +43,7 @@ class SeatMapImportTests(unittest.TestCase):
                 source_note="Permitted manual export",
             )
             self.assertEqual(result["status"], "snapshot_saved")
-            self.assertEqual(result["summary"]["booked_status"], 1)
-            self.assertEqual(result["summary"]["held"], 1)
+            self.assertEqual(result["summary"]["unavailable"], 2)
             self.assertFalse(result["paid_sales_verified"])
             saved = json.loads(Path(result["snapshot_path"]).read_text(encoding="utf-8"))
             self.assertEqual(saved["provenance"]["source_note"], "Permitted manual export")

@@ -1,0 +1,1208 @@
+{
+  "show": {
+    "movie": "Dune: Part Three",
+    "city": "Chennai",
+    "venue": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
+    "starts_at": "2026-12-23T19:10:00+05:30",
+    "screen": "AUDI 3",
+    "format": "2D",
+    "language": "English",
+    "platform": "district"
+  },
+  "seat_map": {
+    "platform": "district",
+    "show_id": "35483__1798033200__14__13046",
+    "fetched_at": "2026-12-22T23:39:40.690Z",
+    "areas": [
+      {
+        "area_code": "10",
+        "area_num": "1",
+        "name": "ELITE",
+        "price": 130,
+        "ticket_type": "35483__1798033200__14__13046_Elite",
+        "available_count": 98,
+        "total_count": 140
+      }
+    ],
+    "rows": [
+      {
+        "label": "B",
+        "seats": [
+          {
+            "number": "2",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "seats": [
+          {
+            "number": "10",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "seats": [
+          {
+            "number": "3",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "seats": [
+          {
+            "number": "3",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "G",
+        "seats": [
+          {
+            "number": "7",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "H",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "I",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "J",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "K",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "A",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "10",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "Captured through read-only District MCP. Provider 'sold' means booked or held; payment is not independently verified."
+    ]
+  }
+}

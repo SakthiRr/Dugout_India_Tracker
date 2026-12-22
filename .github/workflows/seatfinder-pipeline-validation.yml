@@ -17,6 +17,7 @@ on:
       - "src/dugout_india/collectors/seatmap_import.py"
       - "src/dugout_india/collectors/seatmap_history.py"
       - "tests/test_seatfinder_adapter.py"
+      - "tests/test_seatmap_history.py"
       - ".github/workflows/seatfinder-pipeline-validation.yml"
 
 permissions:

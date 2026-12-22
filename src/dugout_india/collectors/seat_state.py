@@ -25,11 +25,14 @@ def normalize_seat_state(raw_status: Any) -> dict[str, str]:
     raw = "" if raw_status is None else str(raw_status).strip()
     key = raw.lower().replace("-", "_").replace(" ", "_")
 
-    # Explicit state labels only. Do not treat generic taken/unavailable as sales.
+    # District marks these as bookable, but restricted to eligible users.
+    # Keep the original label in source_status_code while counting them as available.
     aliases = {
         "available": "available",
         "accessible": "available",
         "open": "available",
+        "wheelchair": "available",
+        "wheelchair_companion": "available",
         "booked": "booked",
         "sold": "booked",
         "confirmed": "booked",
@@ -51,7 +54,6 @@ def normalize_seat_state(raw_status: Any) -> dict[str, str]:
     }
     state = aliases.get(key, "unknown")
     if state == "unknown" and key not in {"", "unknown"}:
-        # Preserve ambiguity explicitly instead of silently treating it as free.
         state = "unavailable_unknown"
     evidence = (
         "explicit_source_label"

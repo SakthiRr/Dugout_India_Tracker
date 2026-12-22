@@ -1,0 +1,2022 @@
+{
+  "show": {
+    "movie": "Avengers: Doomsday",
+    "city": "Chennai",
+    "venue": "INOX The Marina Mall OMR, Egatoor, Chennai",
+    "starts_at": "2026-12-22T18:25:00.000Z",
+    "screen": "SCREEN 3",
+    "format": "3D",
+    "language": "Tamil",
+    "platform": "district",
+    "show_id": "94515"
+  },
+  "seat_map": {
+    "platform": "district",
+    "show_id": "94515",
+    "fetched_at": "2026-12-22T02:37:07.688Z",
+    "areas": [
+      {
+        "code": "CL-1",
+        "provider_area_code": "CL",
+        "area_num": "1",
+        "name": "CLUB",
+        "price": 223.8,
+        "available_count": 196,
+        "total_count": 202
+      },
+      {
+        "code": "EX-2",
+        "provider_area_code": "EX",
+        "area_num": "2",
+        "name": "EXECUTIVE",
+        "price": 94.35,
+        "available_count": 4,
+        "total_count": 7
+      },
+      {
+        "code": "CL-2",
+        "provider_area_code": "CL",
+        "area_num": "2",
+        "name": "CLUB",
+        "price": 223.8,
+        "available_count": 10,
+        "total_count": 10
+      },
+      {
+        "code": "EX-3",
+        "provider_area_code": "EX",
+        "area_num": "3",
+        "name": "EXECUTIVE",
+        "price": 94.35,
+        "available_count": 8,
+        "total_count": 17
+      }
+    ],
+    "rows": [
+      {
+        "label": "A",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "11",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "12",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "13",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "sold",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "sold",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "sold",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "sold",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "sold",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "sold",
+            "price": 223.8,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "seats": [
+          {
+            "number": "3",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "4",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "1",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "2",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "1",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "2",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "3",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "seats": [
+          {
+            "number": "5",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "1",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "2",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "3",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "4",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "G",
+        "seats": [
+          {
+            "number": "7",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "1",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "2",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "3",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "4",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "H",
+        "seats": [
+          {
+            "number": "9",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "4",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "I",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "J",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "K",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-1",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "L",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "EX-2",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "EX-2",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "EX-2",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "EX-2",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "14",
+            "area_code": "CL-2",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "15",
+            "area_code": "CL-2",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "16",
+            "area_code": "CL-2",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "CL-2",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "CL-2",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "CL-2",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "CL-2",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "CL-2",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "CL-2",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "CL-2",
+            "area_name": "CLUB",
+            "status": "available",
+            "price": 223.8,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "EX-2",
+            "area_name": "EXECUTIVE",
+            "status": "sold",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "EX-2",
+            "area_name": "EXECUTIVE",
+            "status": "sold",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "10",
+            "area_code": "EX-2",
+            "area_name": "EXECUTIVE",
+            "status": "sold",
+            "price": 94.35,
+            "seat_type": "standard"
+          }
+        ]
+      },
+      {
+        "label": "M",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "5",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "6",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "7",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "8",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "21",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "22",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "23",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "available",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "9",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "wheelchair",
+            "price": 94.35,
+            "seat_type": "wheelchair"
+          },
+          {
+            "number": "10",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "wheelchair_companion",
+            "price": 94.35,
+            "seat_type": "wheelchair_companion"
+          },
+          {
+            "number": "14",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "wheelchair",
+            "price": 94.35,
+            "seat_type": "wheelchair"
+          },
+          {
+            "number": "15",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "wheelchair_companion",
+            "price": 94.35,
+            "seat_type": "wheelchair_companion"
+          },
+          {
+            "number": "16",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "sold",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "17",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "sold",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "18",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "sold",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "19",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "sold",
+            "price": 94.35,
+            "seat_type": "standard"
+          },
+          {
+            "number": "20",
+            "area_code": "EX-3",
+            "area_name": "EXECUTIVE",
+            "status": "sold",
+            "price": 94.35,
+            "seat_type": "standard"
+          }
+        ]
+      }
+    ],
+    "source_status_legend": {
+      "available": "Free to book.",
+      "wheelchair": "Bookable, but reserved for wheelchair users; pick only if the user needs it.",
+      "wheelchair_companion": "Bookable, but reserved for companions of wheelchair users.",
+      "sold": "Already booked or held by someone else; cannot be booked.",
+      "blocked": "Kept empty by the cinema (spacing); cannot be booked.",
+      "unavailable": "Cannot be booked."
+    },
+    "warnings": [],
+    "source": "District MCP consumer.movie_select_seat",
+    "raw_seat_count": 236
+  }
+}

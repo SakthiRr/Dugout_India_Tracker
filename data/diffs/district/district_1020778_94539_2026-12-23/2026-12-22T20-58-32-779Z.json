@@ -1,0 +1,12 @@
+{
+  "changes": [],
+  "compared_seats": 219,
+  "current_captured_at": "2026-12-22T20:58:32.779Z",
+  "interpretation": "Phase 1 groups every non-available seat into unavailable, without classifying it as sold, held or blocked. Original source status labels are retained per seat and in source_status_counts for later analysis. Unavailable seats are not proof of paid transactions.",
+  "paid_sales_verified": false,
+  "platform": "district",
+  "previous_captured_at": "2026-12-22T20:57:26.379Z",
+  "schema_version": 2,
+  "show_id": "district|1020778|94539|2026-12-23",
+  "transition_counts": {}
+}

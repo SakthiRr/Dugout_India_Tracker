@@ -1877,6 +1877,6 @@
     "warnings": [],
     "source": "District MCP consumer.movie_select_seat",
     "raw_seat_count": 219,
-    "import_retry_marker": "retry-after-force-stage"
+    "import_retry_marker": "retry-after-optional-diffs-fix"
   }
 }

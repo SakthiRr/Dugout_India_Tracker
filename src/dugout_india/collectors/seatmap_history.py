@@ -1,7 +1,8 @@
-"""Normalize completed seat-map captures into immutable snapshots and diffs.
+"""Normalize seat-map captures into immutable availability snapshots and diffs.
 
-This module is network-free. It never equates unavailable, held or blocked seats
-with confirmed bookings or completed paid transactions.
+Phase 1 reports available versus unavailable only. The original normalized and
+provider statuses remain stored as evidence for a later blocked/held analysis.
+No status is treated as proof of a paid transaction.
 """
 from __future__ import annotations
 
@@ -68,6 +69,7 @@ def build_seat_snapshot(
                 "area_code": str(seat.get("area_code") or ""),
                 "area_name": str(seat.get("area_name") or ""),
                 "status": normalized["seat_status"],
+                "availability": "available" if normalized["seat_status"] == "available" else "unavailable",
                 "status_evidence": normalized["status_evidence"],
                 "source_status": normalized["source_status_code"],
                 "price": float(price) if price is not None else None,
@@ -78,17 +80,8 @@ def build_seat_snapshot(
     if not seats:
         raise ValueError("seat map contains no named seats")
 
-    booked_estimate = sum(
-        seat["price"] or 0.0
-        for seat in seats.values()
-        if seat["status"] == "booked" and seat["price"] is not None
-    )
-    priced_booked = sum(
-        1 for seat in seats.values()
-        if seat["status"] == "booked" and seat["price"] is not None
-    )
     total = len(seats)
-    occupied_status = states["booked"] + states["held"]
+    unavailable = total - states["available"]
     return {
         "schema_version": 2,
         "source": "seatfinder-adapted",
@@ -106,15 +99,9 @@ def build_seat_snapshot(
         "summary": {
             "total_seats": total,
             "available": states["available"],
-            "booked_status": states["booked"],
-            "held": states["held"],
-            "blocked": states["blocked"],
-            "not_for_sale": states["not_for_sale"],
-            "unavailable_unknown": states["unavailable_unknown"],
-            "unknown": states["unknown"],
-            "occupied_or_held_pct": round(occupied_status / total * 100, 2),
-            "booked_status_price_estimate": round(booked_estimate, 2),
-            "booked_status_priced_seats": priced_booked,
+            "unavailable": unavailable,
+            "unavailable_pct": round(unavailable / total * 100, 2),
+            "source_status_counts": dict(sorted(states.items())),
             "currency": "INR",
             "paid_sales_verified": False,
             "counts_reconcile_to_total": sum(states.values()) == total,
@@ -145,12 +132,14 @@ def diff_seat_snapshots(
             changes.append({"seat": key, "from": None, "to": new["status"], "change": "added"})
         elif new is None:
             changes.append({"seat": key, "from": old["status"], "to": None, "change": "removed"})
-        elif old.get("status") != new.get("status"):
+        elif old.get("availability") != new.get("availability"):
             changes.append({
                 "seat": key,
-                "from": old.get("status"),
-                "to": new.get("status"),
-                "change": "status_changed",
+                "from": old.get("availability"),
+                "to": new.get("availability"),
+                "from_source_status": old.get("source_status"),
+                "to_source_status": new.get("source_status"),
+                "change": "availability_changed",
             })
 
     transitions = Counter(
@@ -168,9 +157,10 @@ def diff_seat_snapshots(
         "transition_counts": dict(sorted(transitions.items())),
         "paid_sales_verified": False,
         "interpretation": (
-            "Only explicit booked labels contribute to the booked-status estimate. "
-            "Blocked, held, not-for-sale and unavailable-unknown seats remain separate. "
-            "A booked label is still not proof of a completed paid transaction."
+            "Phase 1 groups every non-available seat into unavailable, without "
+            "classifying it as sold, held or blocked. Original source status labels "
+            "are retained per seat and in source_status_counts for later analysis. "
+            "Unavailable seats are not proof of paid transactions."
         ),
     }
 

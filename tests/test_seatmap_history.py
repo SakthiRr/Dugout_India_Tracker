@@ -60,6 +60,18 @@ class SeatMapHistoryTests(unittest.TestCase):
         self.assertEqual(diff["transition_counts"], {"available->unavailable": 1})
         self.assertFalse(diff["paid_sales_verified"])
 
+    def test_booked_to_held_stays_unavailable_in_phase_one(self):
+        first_map = sample_map()
+        second_map = sample_map()
+        second_map["fetched_at"] = "2026-12-16T13:00:00+05:30"
+        second_map["rows"][0]["seats"][1]["status"] = "held"
+        first = build_seat_snapshot({}, first_map)
+        second = build_seat_snapshot({}, second_map)
+        diff = diff_seat_snapshots(first, second)
+        self.assertEqual(diff["changes"], [])
+        self.assertEqual(second["seats"]["CLUB|A|2"]["availability"], "unavailable")
+        self.assertEqual(second["seats"]["CLUB|A|2"]["source_status"], "held")
+
     def test_different_shows_cannot_be_compared(self):
         first = build_seat_snapshot({}, sample_map())
         other = deepcopy(sample_map())

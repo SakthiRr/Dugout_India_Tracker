@@ -25,6 +25,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -85,5 +87,22 @@ jobs:
             echo "No new snapshot files to commit."
           else
             git commit -m "Import District seat-map snapshots"
-            git push
+            # Other workflows may update main while this job is running.
+            # Rebase our immutable snapshot additions onto the latest main and retry.
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "Rebase conflict; refusing to overwrite concurrent repository changes."
+                exit 1
+              fi
+              if git push origin HEAD:main; then
+                echo "Snapshot commit pushed successfully on attempt $attempt."
+                exit 0
+              fi
+              echo "Push attempt $attempt failed; retrying after refresh."
+              sleep $((attempt * 2))
+            done
+            echo "Unable to push snapshot commit after 5 attempts."
+            exit 1
           fi

@@ -1,0 +1,5080 @@
+{
+  "schema_version": 1,
+  "purpose": "District movie-showtimes discovery batch; raw responses retained for audit",
+  "movie": {
+    "id": "207332",
+    "title": "Dune: Part Three"
+  },
+  "city": "Chennai",
+  "date": "2026-12-23",
+  "requested_center": {
+    "lat": 12.959950527158433,
+    "lng": 80.12616146673949
+  },
+  "method": "Nine cinema_name-filtered movie_showtimes requests. Each request returned the matching cinema list and all sessions included by District for that filter.",
+  "pagination_note": "No explicit page/cursor fields were used. This batch tests name-filter partitioning; geographic tiles remain necessary to find cinemas not covered by these name filters.",
+  "filters": [
+    {
+      "cinema_name": "PVR",
+      "cinema_count": 11,
+      "session_count": 44
+    },
+    {
+      "cinema_name": "INOX",
+      "cinema_count": 4,
+      "session_count": 13
+    },
+    {
+      "cinema_name": "AGS",
+      "cinema_count": 4,
+      "session_count": 14
+    },
+    {
+      "cinema_name": "Cinepolis",
+      "cinema_count": 1,
+      "session_count": 4
+    },
+    {
+      "cinema_name": "Murugan",
+      "cinema_count": 1,
+      "session_count": 1
+    },
+    {
+      "cinema_name": "Seven Screen",
+      "cinema_count": 1,
+      "session_count": 1
+    },
+    {
+      "cinema_name": "Miraj",
+      "cinema_count": 1,
+      "session_count": 3
+    },
+    {
+      "cinema_name": "Varadaraja",
+      "cinema_count": 1,
+      "session_count": 1
+    },
+    {
+      "cinema_name": "MK Cinemas",
+      "cinema_count": 1,
+      "session_count": 3
+    }
+  ],
+  "summary": {
+    "unique_cinemas": 25,
+    "unique_sessions": 84,
+    "duplicate_session_rows": 0
+  },
+  "cinemas": [
+    {
+      "id": "1022276",
+      "name": "PVR Grand Galada Mall, Pallavaram, Chennai",
+      "address": "Grand Galada Mall, Kohinoor 2, Officers Line, GST Road, Pallavaram, Chennai 600043, India",
+      "city": "Chennai",
+      "distance_km": 4.4,
+      "sessions": [
+        {
+          "id": "25092",
+          "start_time": "2026-12-23T12:30:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 03",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 170
+        },
+        {
+          "id": "25093",
+          "start_time": "2026-12-23T15:55:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 03",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 159
+        },
+        {
+          "id": "25094",
+          "start_time": "2026-12-23T19:25:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 03",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 170
+        },
+        {
+          "id": "25095",
+          "start_time": "2026-12-23T22:50:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 03",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 164
+        }
+      ],
+      "discovery_filters": [
+        "PVR"
+      ]
+    },
+    {
+      "id": "1022289",
+      "name": "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+      "address": "2nd Floor, Aerohub East Wing, MLCP Block, Chennai International Airport, GST Road, Chennai, Tamil Nadu 600027, India",
+      "city": "Chennai",
+      "distance_km": 4.9,
+      "sessions": [
+        {
+          "id": "24201",
+          "start_time": "2026-12-23T12:00:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 05",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 132
+        },
+        {
+          "id": "24202",
+          "start_time": "2026-12-23T15:25:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 05",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 139
+        },
+        {
+          "id": "24203",
+          "start_time": "2026-12-23T18:50:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 05",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 146
+        },
+        {
+          "id": "24204",
+          "start_time": "2026-12-23T22:15:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 05",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 152
+        }
+      ],
+      "discovery_filters": [
+        "PVR"
+      ]
+    },
+    {
+      "id": "1102631",
+      "name": "PVR XB Mall, Velachery",
+      "address": "3rd Floor, XB Mall, X6F6+P7W, 4th Street Extension, Padmavathy Nagar, Velachery, Chennai, Tamil Nadu 600042, India",
+      "city": "Chennai",
+      "distance_km": 9.3,
+      "sessions": [
+        {
+          "id": "103",
+          "start_time": "2026-12-23T12:55:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 2",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 117
+        },
+        {
+          "id": "104",
+          "start_time": "2026-12-23T16:05:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 2",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 119
+        },
+        {
+          "id": "105",
+          "start_time": "2026-12-23T19:15:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 2",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 120
+        },
+        {
+          "id": "106",
+          "start_time": "2026-12-23T22:25:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 2",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 122
+        }
+      ],
+      "discovery_filters": [
+        "PVR"
+      ]
+    },
+    {
+      "id": "1022271",
+      "name": "PVR Grand Mall, Velachery, Chennai",
+      "address": "3rd Floor, Grand Square Mall, No.137, Tambaram Velachery Road, V.O.C Nagar, Doctor Seetaram Nagar, Chennai, Tamil Nadu 600042, India",
+      "city": "Chennai",
+      "distance_km": 10.3,
+      "sessions": [
+        {
+          "id": "24820",
+          "start_time": "2026-12-23T12:00:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 01",
+          "min_price": 66.74,
+          "max_price": 210.98,
+          "available_seats": 169
+        },
+        {
+          "id": "24821",
+          "start_time": "2026-12-23T15:20:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 01",
+          "min_price": 66.74,
+          "max_price": 210.98,
+          "available_seats": 170
+        },
+        {
+          "id": "24822",
+          "start_time": "2026-12-23T18:40:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 01",
+          "min_price": 66.74,
+          "max_price": 210.98,
+          "available_seats": 185
+        },
+        {
+          "id": "24823",
+          "start_time": "2026-12-23T22:00:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 01",
+          "min_price": 66.74,
+          "max_price": 210.98,
+          "available_seats": 183
+        }
+      ],
+      "discovery_filters": [
+        "PVR"
+      ]
+    },
+    {
+      "id": "1022274",
+      "name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "address": "3rd Floor, 183, Arcot Road, Vadapalani, Nexus Vijaya Mall, Chennai, Tamil Nadu 600026, India",
+      "city": "Chennai",
+      "distance_km": 13.5,
+      "sessions": [
+        {
+          "id": "42722",
+          "start_time": "2026-12-23T09:40:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "IMAX 2D",
+          "screen": "AUDI 5",
+          "premium_label": "IMAX",
+          "min_price": 508.34,
+          "max_price": 508.34,
+          "available_seats": 147
+        },
+        {
+          "id": "42723",
+          "start_time": "2026-12-23T13:05:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "IMAX 2D",
+          "screen": "AUDI 5",
+          "premium_label": "IMAX",
+          "min_price": 508.34,
+          "max_price": 508.34,
+          "available_seats": 117
+        },
+        {
+          "id": "42724",
+          "start_time": "2026-12-23T16:30:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "IMAX 2D",
+          "screen": "AUDI 5",
+          "premium_label": "IMAX",
+          "min_price": 508.34,
+          "max_price": 508.34,
+          "available_seats": 104
+        },
+        {
+          "id": "42725",
+          "start_time": "2026-12-23T19:45:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "IMAX 2D",
+          "screen": "AUDI 5",
+          "premium_label": "IMAX",
+          "min_price": 508.34,
+          "max_price": 508.34,
+          "available_seats": 97
+        },
+        {
+          "id": "42726",
+          "start_time": "2026-12-23T23:00:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "IMAX 2D",
+          "screen": "AUDI 5",
+          "premium_label": "IMAX",
+          "min_price": 508.34,
+          "max_price": 508.34,
+          "available_seats": 126
+        }
+      ],
+      "discovery_filters": [
+        "PVR"
+      ]
+    },
+    {
+      "id": "1022304",
+      "name": "PVR VR Mall, Anna Nagar, Chennai",
+      "address": "3rd Floor, VR Mall, MetroZone No 44, Pillaiyar Koil Street, Jawaharlal Nehru Road, Anna Nagar, Chennai, Tamil Nadu 600040, India",
+      "city": "Chennai",
+      "distance_km": 15.5,
+      "sessions": [
+        {
+          "id": "50073",
+          "start_time": "2026-12-23T12:55:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 04",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 242
+        },
+        {
+          "id": "50074",
+          "start_time": "2026-12-23T16:15:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 04",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 260
+        },
+        {
+          "id": "50075",
+          "start_time": "2026-12-23T19:35:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 04",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 228
+        },
+        {
+          "id": "50076",
+          "start_time": "2026-12-23T22:55:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 04",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 336
+        }
+      ],
+      "discovery_filters": [
+        "PVR"
+      ]
+    },
+    {
+      "id": "1022258",
+      "name": "PVR Ampa Skywalk Mall, Aminjikarai, Chennai",
+      "address": "4th Floor, Ampa Skywalk Mall, Nelson Manickam Road, Aminjikarai, Chennai, Tamil Nadu 600029, India",
+      "city": "Chennai",
+      "distance_km": 16.3,
+      "sessions": [
+        {
+          "id": "35601",
+          "start_time": "2026-12-23T15:55:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 05",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 225
+        },
+        {
+          "id": "35574",
+          "start_time": "2026-12-23T18:45:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 02",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 151
+        },
+        {
+          "id": "35603",
+          "start_time": "2026-12-23T22:20:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 05",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 227
+        }
+      ],
+      "discovery_filters": [
+        "PVR"
+      ]
+    },
+    {
+      "id": "1022292",
+      "name": "PVR Heritage RSL, ECR, Chennai",
+      "address": "1st Floor, Near Uthandi Toll Gate, Survey No: 3/488B1A And 3/700 No.17. Uthandi Village, Sholinganallur Taluk, East Coast Road, Chennai, Tamil Nadu 600119, India",
+      "city": "Chennai",
+      "distance_km": 16.6,
+      "sessions": [
+        {
+          "id": "48057",
+          "start_time": "2026-12-23T12:10:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 02",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 137
+        },
+        {
+          "id": "48058",
+          "start_time": "2026-12-23T15:30:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 02",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 139
+        },
+        {
+          "id": "48059",
+          "start_time": "2026-12-23T18:50:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 02",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 130
+        },
+        {
+          "id": "48060",
+          "start_time": "2026-12-23T22:10:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 02",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 139
+        }
+      ],
+      "discovery_filters": [
+        "PVR"
+      ]
+    },
+    {
+      "id": "1022244",
+      "name": "PVR Sathyam, Royapettah, Chennai",
+      "address": "8, Thiru Vi Ka Road, Royapettah, Chennai, Tamil Nadu 600014, India",
+      "city": "Chennai",
+      "distance_km": 17.8,
+      "sessions": [
+        {
+          "id": "30843",
+          "start_time": "2026-12-23T12:50:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SEASONS",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 224
+        },
+        {
+          "id": "30854",
+          "start_time": "2026-12-23T16:25:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SERENE",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 240
+        },
+        {
+          "id": "30845",
+          "start_time": "2026-12-23T19:20:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SEASONS",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 219
+        },
+        {
+          "id": "30856",
+          "start_time": "2026-12-23T22:50:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SERENE",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 255
+        }
+      ],
+      "discovery_filters": [
+        "PVR"
+      ]
+    },
+    {
+      "id": "1022257",
+      "name": "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+      "address": "3rd Floor, Express Avenue, Whites Road, Royapettah, Chennai, Tamil Nadu 600014, India",
+      "city": "Chennai",
+      "distance_km": 18.5,
+      "sessions": [
+        {
+          "id": "37888",
+          "start_time": "2026-12-23T12:35:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 4 STREAK",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 214
+        },
+        {
+          "id": "37865",
+          "start_time": "2026-12-23T15:30:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 7 CARVE",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 52
+        },
+        {
+          "id": "37890",
+          "start_time": "2026-12-23T18:50:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 4 STREAK",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 193
+        },
+        {
+          "id": "37918",
+          "start_time": "2026-12-23T22:40:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 2 WEAVE",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 66
+        }
+      ],
+      "discovery_filters": [
+        "PVR"
+      ]
+    },
+    {
+      "id": "1022266",
+      "name": "PVR Perambur Spectrum Mall, Perambur, Chennai",
+      "address": "2nd Floor, Spectrum Mall, Paper Mills Road, Perambur, Chennai, Tamil Nadu 600011, India",
+      "city": "Chennai",
+      "distance_km": 20.7,
+      "sessions": [
+        {
+          "id": "27542",
+          "start_time": "2026-12-23T12:35:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 4",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 244
+        },
+        {
+          "id": "27543",
+          "start_time": "2026-12-23T15:55:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 4",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 239
+        },
+        {
+          "id": "27544",
+          "start_time": "2026-12-23T19:20:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 4",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 238
+        },
+        {
+          "id": "27545",
+          "start_time": "2026-12-23T22:40:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 4",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 248
+        }
+      ],
+      "discovery_filters": [
+        "PVR"
+      ]
+    },
+    {
+      "id": "1020779",
+      "name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "address": "2nd Floor, Phoenix Market City,  Velachery Main Road, Velachery, Chennai, Tamil Nadu 600042, India",
+      "city": "Chennai",
+      "distance_km": 10.4,
+      "sessions": [
+        {
+          "id": "71218",
+          "start_time": "2026-12-23T09:30:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "IMAX 2D",
+          "screen": "SCREEN 1",
+          "premium_label": "IMAX",
+          "min_price": 508,
+          "max_price": 508,
+          "available_seats": 177
+        },
+        {
+          "id": "71205",
+          "start_time": "2026-12-23T12:45:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "IMAX 2D",
+          "screen": "SCREEN 1",
+          "premium_label": "IMAX",
+          "min_price": 508,
+          "max_price": 508,
+          "available_seats": 134
+        },
+        {
+          "id": "71206",
+          "start_time": "2026-12-23T16:05:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "IMAX 2D",
+          "screen": "SCREEN 1",
+          "premium_label": "IMAX",
+          "min_price": 508,
+          "max_price": 508,
+          "available_seats": 105
+        },
+        {
+          "id": "71207",
+          "start_time": "2026-12-23T19:25:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "IMAX 2D",
+          "screen": "SCREEN 1",
+          "premium_label": "IMAX",
+          "min_price": 508.34,
+          "max_price": 508.34,
+          "available_seats": 117
+        },
+        {
+          "id": "71208",
+          "start_time": "2026-12-23T22:45:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "IMAX 2D",
+          "screen": "SCREEN 1",
+          "premium_label": "IMAX",
+          "min_price": 508.34,
+          "max_price": 508.34,
+          "available_seats": 121
+        }
+      ],
+      "discovery_filters": [
+        "INOX"
+      ]
+    },
+    {
+      "id": "1020773",
+      "name": "INOX National, Virugambakkam, Chennai",
+      "address": "Metro Stationery, 3rd Floor, Chandra Metro Mall, Arcot Road, Virugambakkam, Chennai, Tamil Nadu 600092, India",
+      "city": "Chennai",
+      "distance_km": 11.9,
+      "sessions": [
+        {
+          "id": "107445",
+          "start_time": "2026-12-23T12:20:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 5",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 171
+        },
+        {
+          "id": "107446",
+          "start_time": "2026-12-23T15:50:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 5",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 172
+        },
+        {
+          "id": "107447",
+          "start_time": "2026-12-23T19:15:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 5",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 170
+        },
+        {
+          "id": "107448",
+          "start_time": "2026-12-23T22:35:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 5",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 168
+        }
+      ],
+      "discovery_filters": [
+        "INOX"
+      ]
+    },
+    {
+      "id": "1020778",
+      "name": "INOX The Marina Mall OMR, Egatoor, Chennai",
+      "address": "3rd Floor, The Marina Mall, Old Mahabalipuram Road, Egatoor, Chennai, Tami Nadu 603103, India",
+      "city": "Chennai",
+      "distance_km": 17.8,
+      "sessions": [
+        {
+          "id": "94592",
+          "start_time": "2026-12-23T12:15:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 8",
+          "min_price": 66.74,
+          "max_price": 210.98,
+          "available_seats": 100
+        },
+        {
+          "id": "94555",
+          "start_time": "2026-12-23T16:50:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 5",
+          "min_price": 66.74,
+          "max_price": 210.98,
+          "available_seats": 92
+        },
+        {
+          "id": "94556",
+          "start_time": "2026-12-23T20:15:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 5",
+          "min_price": 66.74,
+          "max_price": 210.98,
+          "available_seats": 115
+        }
+      ],
+      "discovery_filters": [
+        "INOX"
+      ]
+    },
+    {
+      "id": "1020774",
+      "name": "INOX Chennai Citi Centre, Mylapore, Chennai",
+      "address": "3rd Floor, Chennai Citi Center, Doctor Radha Krishnan Salai, Mylapore, Chennai, Tamil Nadu 600004, India",
+      "city": "Chennai",
+      "distance_km": 18.5,
+      "sessions": [
+        {
+          "id": "82598",
+          "start_time": "2026-12-23T19:15:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 2",
+          "min_price": 66.74,
+          "max_price": 210.98,
+          "available_seats": 148
+        }
+      ],
+      "discovery_filters": [
+        "INOX"
+      ]
+    },
+    {
+      "id": "10184",
+      "name": "AGS Cinemas, Villivakkam, Chennai",
+      "address": "No. 1/1, Mettu Street Villivakkam, Behind, Villivakkam Bus Depot, Chennai, Tamil Nadu 600049, India",
+      "city": "Chennai",
+      "distance_km": 18.4,
+      "sessions": [
+        {
+          "id": "59118",
+          "start_time": "2026-12-23T13:35:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 3",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 183
+        },
+        {
+          "id": "59119",
+          "start_time": "2026-12-23T16:45:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 3",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 162
+        },
+        {
+          "id": "59120",
+          "start_time": "2026-12-23T19:50:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 3",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 166
+        },
+        {
+          "id": "59121",
+          "start_time": "2026-12-23T22:55:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 3",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 167
+        }
+      ],
+      "discovery_filters": [
+        "AGS"
+      ]
+    },
+    {
+      "id": "10186",
+      "name": "AGS Cinemas, Maduravoyal, Chennai",
+      "address": "No 3/47, Alapakkam Main Road, Subramaniapuram, Pallavan Nagar, Chennai, Tamil Nadu 600095, India",
+      "city": "Chennai",
+      "distance_km": 11.9,
+      "sessions": [
+        {
+          "id": "59328",
+          "start_time": "2026-12-23T13:55:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 2",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 198
+        },
+        {
+          "id": "59329",
+          "start_time": "2026-12-23T16:55:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 2",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 194
+        },
+        {
+          "id": "59331",
+          "start_time": "2026-12-23T23:05:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 2",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 205
+        }
+      ],
+      "discovery_filters": [
+        "AGS"
+      ]
+    },
+    {
+      "id": "10185",
+      "name": "AGS Cinemas OMR, Navlur, Chennai",
+      "address": "Coromandel Plaza 87/1A, 5th Floor, Navalur, Old Mahabalipuram Road, Near ETA Techno Park Entrance, Chennai, Tamil Nadu 603103, India",
+      "city": "Chennai",
+      "distance_km": 16.3,
+      "sessions": [
+        {
+          "id": "49459",
+          "start_time": "2026-12-23T13:20:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 1",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 338
+        },
+        {
+          "id": "49465",
+          "start_time": "2026-12-23T16:25:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 2",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 260
+        },
+        {
+          "id": "49461",
+          "start_time": "2026-12-23T19:35:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 1",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 313
+        },
+        {
+          "id": "49467",
+          "start_time": "2026-12-23T22:35:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 2",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 265
+        }
+      ],
+      "discovery_filters": [
+        "AGS"
+      ]
+    },
+    {
+      "id": "10183",
+      "name": "AGS Cinemas, T. Nagar, Chennai",
+      "address": "No: 24/1, GN Chetty Road, T. Nagar, Opposite Dr. M.G.R. Educational and Research Institute, Chennai, Tamil Nadu 600017, India",
+      "city": "Chennai",
+      "distance_km": 16.1,
+      "sessions": [
+        {
+          "id": "48415",
+          "start_time": "2026-12-23T13:45:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 3",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 164
+        },
+        {
+          "id": "48416",
+          "start_time": "2026-12-23T16:45:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 3",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 166
+        },
+        {
+          "id": "48418",
+          "start_time": "2026-12-23T22:45:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 3",
+          "premium_label": "4K DOLBY 7.1",
+          "min_price": 60,
+          "max_price": 210,
+          "available_seats": 175
+        }
+      ],
+      "discovery_filters": [
+        "AGS"
+      ]
+    },
+    {
+      "id": "9505",
+      "name": "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
+      "address": "BSR Mall, Thoraipakkam, Chennai, Tamil Nadu 600097, India",
+      "city": "Chennai",
+      "distance_km": 12.4,
+      "sessions": [
+        {
+          "id": "18100",
+          "start_time": "2026-12-23T13:00:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI05",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 138
+        },
+        {
+          "id": "18101",
+          "start_time": "2026-12-23T16:15:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI05",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 143
+        },
+        {
+          "id": "18102",
+          "start_time": "2026-12-23T19:30:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI05",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 133
+        },
+        {
+          "id": "18103",
+          "start_time": "2026-12-23T22:45:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI05",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 142
+        }
+      ],
+      "discovery_filters": [
+        "Cinepolis"
+      ]
+    },
+    {
+      "id": "1042465",
+      "name": "Murugan Cinemas PLF 4K, Ambattur, Chennai",
+      "address": "No. 10, O.V. Alagesan Nagar, Near Ambattur Railway Station, Chennai, Tamil Nadu 600053, India",
+      "city": "Chennai",
+      "distance_km": 17.4,
+      "sessions": [
+        {
+          "id": "35667__1798006200__1663__135486",
+          "start_time": "2026-12-23T11:40:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SAKTHI MURUGAN A/C 4K DOLBY ATMOS",
+          "premium_label": "SAKTHI MURUGAN",
+          "min_price": 130,
+          "max_price": 130,
+          "available_seats": 62
+        }
+      ],
+      "discovery_filters": [
+        "Murugan"
+      ]
+    },
+    {
+      "id": "1102122",
+      "name": "Seven Screen's Cinemas, Kilambakkam, Chennai",
+      "address": "Old SF No 155/A1A, New SF No 155/1AA, G S T Road, Kilambakkam, Chennai, Chengalpattu, Tamil Nadu 603210, India",
+      "city": "Chennai",
+      "distance_km": 10.9,
+      "sessions": [
+        {
+          "id": "35483__1798032600__4__12681",
+          "start_time": "2026-12-23T19:00:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "SCREEN 4",
+          "premium_label": "ATMOS",
+          "min_price": 210.98,
+          "max_price": 210.98,
+          "available_seats": 157
+        }
+      ],
+      "discovery_filters": [
+        "Seven Screen"
+      ]
+    },
+    {
+      "id": "1030432",
+      "name": "Miraj Cinemas : Sekaran Mall, Perrumbakkam",
+      "address": "Sekaran Mall, 4th & 5th Floor, Survey No.452(3), Village Perumbakkam, Taluk Sholinganallur, Kancheepuram, Tamil Nadu 600100, India",
+      "city": "Chennai",
+      "distance_km": 10.6,
+      "sessions": [
+        {
+          "id": "17848",
+          "start_time": "2026-12-23T15:55:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 4",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 100
+        },
+        {
+          "id": "17849",
+          "start_time": "2026-12-23T19:10:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 4",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 100
+        },
+        {
+          "id": "17850",
+          "start_time": "2026-12-23T22:30:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 4",
+          "min_price": 61.74,
+          "max_price": 210.98,
+          "available_seats": 100
+        }
+      ],
+      "discovery_filters": [
+        "Miraj"
+      ]
+    },
+    {
+      "id": "1037507",
+      "name": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
+      "address": "190/2B, 1st Main Rd, Jothi Nagar, Chitlapakkam, Chennai, Tamil Nadu 600064, India",
+      "city": "Chennai",
+      "distance_km": 2.8,
+      "sessions": [
+        {
+          "id": "35483__1798033200__14__13046",
+          "start_time": "2026-12-23T19:10:00+05:30",
+          "language": "English",
+          "subtitles": "English",
+          "format": "2D",
+          "screen": "AUDI 3",
+          "premium_label": "AUDI 3",
+          "min_price": 130,
+          "max_price": 130,
+          "available_seats": 98
+        }
+      ],
+      "discovery_filters": [
+        "Varadaraja"
+      ]
+    },
+    {
+      "id": "1102406",
+      "name": "MK Cinemas Multiplex, Sriperumbudur (Digital Laser | Dolby Atmos | Barco Projectors)",
+      "address": "Survey No. 176/8E, Mambakkam Main road, Mambakkam, SIPCOT Industrial Park Sriperumbudur, Kancheepuram, Tamil Nadu 602106, India",
+      "city": "Chennai",
+      "distance_km": 24,
+      "sessions": [
+        {
+          "id": "35667__1798010100__1503__2454008",
+          "start_time": "2026-12-23T12:45:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 3",
+          "min_price": 210.98,
+          "max_price": 210.98,
+          "available_seats": 289
+        },
+        {
+          "id": "35667__1798020900__1503__2454009",
+          "start_time": "2026-12-23T15:45:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 3",
+          "min_price": 210.98,
+          "max_price": 210.98,
+          "available_seats": 289
+        },
+        {
+          "id": "35667__1798034400__1502__2443400",
+          "start_time": "2026-12-23T19:30:00+05:30",
+          "language": "English",
+          "format": "2D",
+          "screen": "SCREEN 2",
+          "min_price": 210.98,
+          "max_price": 210.98,
+          "available_seats": 128
+        }
+      ],
+      "discovery_filters": [
+        "MK Cinemas"
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "cinema_id": "1022276",
+      "cinema_name": "PVR Grand Galada Mall, Pallavaram, Chennai",
+      "session": {
+        "id": "25092",
+        "start_time": "2026-12-23T12:30:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 03",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 170
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022276",
+      "cinema_name": "PVR Grand Galada Mall, Pallavaram, Chennai",
+      "session": {
+        "id": "25093",
+        "start_time": "2026-12-23T15:55:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 03",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 159
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022276",
+      "cinema_name": "PVR Grand Galada Mall, Pallavaram, Chennai",
+      "session": {
+        "id": "25094",
+        "start_time": "2026-12-23T19:25:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 03",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 170
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022276",
+      "cinema_name": "PVR Grand Galada Mall, Pallavaram, Chennai",
+      "session": {
+        "id": "25095",
+        "start_time": "2026-12-23T22:50:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 03",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 164
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022289",
+      "cinema_name": "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+      "session": {
+        "id": "24201",
+        "start_time": "2026-12-23T12:00:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 05",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 132
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022289",
+      "cinema_name": "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+      "session": {
+        "id": "24202",
+        "start_time": "2026-12-23T15:25:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 05",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 139
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022289",
+      "cinema_name": "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+      "session": {
+        "id": "24203",
+        "start_time": "2026-12-23T18:50:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 05",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 146
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022289",
+      "cinema_name": "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+      "session": {
+        "id": "24204",
+        "start_time": "2026-12-23T22:15:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 05",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 152
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1102631",
+      "cinema_name": "PVR XB Mall, Velachery",
+      "session": {
+        "id": "103",
+        "start_time": "2026-12-23T12:55:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 2",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 117
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1102631",
+      "cinema_name": "PVR XB Mall, Velachery",
+      "session": {
+        "id": "104",
+        "start_time": "2026-12-23T16:05:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 2",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 119
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1102631",
+      "cinema_name": "PVR XB Mall, Velachery",
+      "session": {
+        "id": "105",
+        "start_time": "2026-12-23T19:15:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 2",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 120
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1102631",
+      "cinema_name": "PVR XB Mall, Velachery",
+      "session": {
+        "id": "106",
+        "start_time": "2026-12-23T22:25:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 2",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 122
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022271",
+      "cinema_name": "PVR Grand Mall, Velachery, Chennai",
+      "session": {
+        "id": "24820",
+        "start_time": "2026-12-23T12:00:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 01",
+        "min_price": 66.74,
+        "max_price": 210.98,
+        "available_seats": 169
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022271",
+      "cinema_name": "PVR Grand Mall, Velachery, Chennai",
+      "session": {
+        "id": "24821",
+        "start_time": "2026-12-23T15:20:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 01",
+        "min_price": 66.74,
+        "max_price": 210.98,
+        "available_seats": 170
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022271",
+      "cinema_name": "PVR Grand Mall, Velachery, Chennai",
+      "session": {
+        "id": "24822",
+        "start_time": "2026-12-23T18:40:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 01",
+        "min_price": 66.74,
+        "max_price": 210.98,
+        "available_seats": 185
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022271",
+      "cinema_name": "PVR Grand Mall, Velachery, Chennai",
+      "session": {
+        "id": "24823",
+        "start_time": "2026-12-23T22:00:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 01",
+        "min_price": 66.74,
+        "max_price": 210.98,
+        "available_seats": 183
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022274",
+      "cinema_name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "session": {
+        "id": "42722",
+        "start_time": "2026-12-23T09:40:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "IMAX 2D",
+        "screen": "AUDI 5",
+        "premium_label": "IMAX",
+        "min_price": 508.34,
+        "max_price": 508.34,
+        "available_seats": 147
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022274",
+      "cinema_name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "session": {
+        "id": "42723",
+        "start_time": "2026-12-23T13:05:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "IMAX 2D",
+        "screen": "AUDI 5",
+        "premium_label": "IMAX",
+        "min_price": 508.34,
+        "max_price": 508.34,
+        "available_seats": 117
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022274",
+      "cinema_name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "session": {
+        "id": "42724",
+        "start_time": "2026-12-23T16:30:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "IMAX 2D",
+        "screen": "AUDI 5",
+        "premium_label": "IMAX",
+        "min_price": 508.34,
+        "max_price": 508.34,
+        "available_seats": 104
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022274",
+      "cinema_name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "session": {
+        "id": "42725",
+        "start_time": "2026-12-23T19:45:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "IMAX 2D",
+        "screen": "AUDI 5",
+        "premium_label": "IMAX",
+        "min_price": 508.34,
+        "max_price": 508.34,
+        "available_seats": 97
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022274",
+      "cinema_name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "session": {
+        "id": "42726",
+        "start_time": "2026-12-23T23:00:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "IMAX 2D",
+        "screen": "AUDI 5",
+        "premium_label": "IMAX",
+        "min_price": 508.34,
+        "max_price": 508.34,
+        "available_seats": 126
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022304",
+      "cinema_name": "PVR VR Mall, Anna Nagar, Chennai",
+      "session": {
+        "id": "50073",
+        "start_time": "2026-12-23T12:55:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 04",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 242
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022304",
+      "cinema_name": "PVR VR Mall, Anna Nagar, Chennai",
+      "session": {
+        "id": "50074",
+        "start_time": "2026-12-23T16:15:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 04",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 260
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022304",
+      "cinema_name": "PVR VR Mall, Anna Nagar, Chennai",
+      "session": {
+        "id": "50075",
+        "start_time": "2026-12-23T19:35:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 04",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 228
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022304",
+      "cinema_name": "PVR VR Mall, Anna Nagar, Chennai",
+      "session": {
+        "id": "50076",
+        "start_time": "2026-12-23T22:55:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 04",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 336
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022258",
+      "cinema_name": "PVR Ampa Skywalk Mall, Aminjikarai, Chennai",
+      "session": {
+        "id": "35601",
+        "start_time": "2026-12-23T15:55:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 05",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 225
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022258",
+      "cinema_name": "PVR Ampa Skywalk Mall, Aminjikarai, Chennai",
+      "session": {
+        "id": "35574",
+        "start_time": "2026-12-23T18:45:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 02",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 151
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022258",
+      "cinema_name": "PVR Ampa Skywalk Mall, Aminjikarai, Chennai",
+      "session": {
+        "id": "35603",
+        "start_time": "2026-12-23T22:20:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 05",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 227
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022292",
+      "cinema_name": "PVR Heritage RSL, ECR, Chennai",
+      "session": {
+        "id": "48057",
+        "start_time": "2026-12-23T12:10:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 02",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 137
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022292",
+      "cinema_name": "PVR Heritage RSL, ECR, Chennai",
+      "session": {
+        "id": "48058",
+        "start_time": "2026-12-23T15:30:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 02",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 139
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022292",
+      "cinema_name": "PVR Heritage RSL, ECR, Chennai",
+      "session": {
+        "id": "48059",
+        "start_time": "2026-12-23T18:50:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 02",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 130
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022292",
+      "cinema_name": "PVR Heritage RSL, ECR, Chennai",
+      "session": {
+        "id": "48060",
+        "start_time": "2026-12-23T22:10:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 02",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 139
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022244",
+      "cinema_name": "PVR Sathyam, Royapettah, Chennai",
+      "session": {
+        "id": "30843",
+        "start_time": "2026-12-23T12:50:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SEASONS",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 224
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022244",
+      "cinema_name": "PVR Sathyam, Royapettah, Chennai",
+      "session": {
+        "id": "30854",
+        "start_time": "2026-12-23T16:25:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SERENE",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 240
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022244",
+      "cinema_name": "PVR Sathyam, Royapettah, Chennai",
+      "session": {
+        "id": "30845",
+        "start_time": "2026-12-23T19:20:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SEASONS",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 219
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022244",
+      "cinema_name": "PVR Sathyam, Royapettah, Chennai",
+      "session": {
+        "id": "30856",
+        "start_time": "2026-12-23T22:50:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SERENE",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 255
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022257",
+      "cinema_name": "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+      "session": {
+        "id": "37888",
+        "start_time": "2026-12-23T12:35:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 4 STREAK",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 214
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022257",
+      "cinema_name": "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+      "session": {
+        "id": "37865",
+        "start_time": "2026-12-23T15:30:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 7 CARVE",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 52
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022257",
+      "cinema_name": "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+      "session": {
+        "id": "37890",
+        "start_time": "2026-12-23T18:50:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 4 STREAK",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 193
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022257",
+      "cinema_name": "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+      "session": {
+        "id": "37918",
+        "start_time": "2026-12-23T22:40:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 2 WEAVE",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 66
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022266",
+      "cinema_name": "PVR Perambur Spectrum Mall, Perambur, Chennai",
+      "session": {
+        "id": "27542",
+        "start_time": "2026-12-23T12:35:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 4",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 244
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022266",
+      "cinema_name": "PVR Perambur Spectrum Mall, Perambur, Chennai",
+      "session": {
+        "id": "27543",
+        "start_time": "2026-12-23T15:55:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 4",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 239
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022266",
+      "cinema_name": "PVR Perambur Spectrum Mall, Perambur, Chennai",
+      "session": {
+        "id": "27544",
+        "start_time": "2026-12-23T19:20:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 4",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 238
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1022266",
+      "cinema_name": "PVR Perambur Spectrum Mall, Perambur, Chennai",
+      "session": {
+        "id": "27545",
+        "start_time": "2026-12-23T22:40:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 4",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 248
+      },
+      "discovered_by": [
+        "PVR"
+      ]
+    },
+    {
+      "cinema_id": "1020779",
+      "cinema_name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "session": {
+        "id": "71218",
+        "start_time": "2026-12-23T09:30:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "IMAX 2D",
+        "screen": "SCREEN 1",
+        "premium_label": "IMAX",
+        "min_price": 508,
+        "max_price": 508,
+        "available_seats": 177
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020779",
+      "cinema_name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "session": {
+        "id": "71205",
+        "start_time": "2026-12-23T12:45:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "IMAX 2D",
+        "screen": "SCREEN 1",
+        "premium_label": "IMAX",
+        "min_price": 508,
+        "max_price": 508,
+        "available_seats": 134
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020779",
+      "cinema_name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "session": {
+        "id": "71206",
+        "start_time": "2026-12-23T16:05:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "IMAX 2D",
+        "screen": "SCREEN 1",
+        "premium_label": "IMAX",
+        "min_price": 508,
+        "max_price": 508,
+        "available_seats": 105
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020779",
+      "cinema_name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "session": {
+        "id": "71207",
+        "start_time": "2026-12-23T19:25:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "IMAX 2D",
+        "screen": "SCREEN 1",
+        "premium_label": "IMAX",
+        "min_price": 508.34,
+        "max_price": 508.34,
+        "available_seats": 117
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020779",
+      "cinema_name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "session": {
+        "id": "71208",
+        "start_time": "2026-12-23T22:45:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "IMAX 2D",
+        "screen": "SCREEN 1",
+        "premium_label": "IMAX",
+        "min_price": 508.34,
+        "max_price": 508.34,
+        "available_seats": 121
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020773",
+      "cinema_name": "INOX National, Virugambakkam, Chennai",
+      "session": {
+        "id": "107445",
+        "start_time": "2026-12-23T12:20:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 5",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 171
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020773",
+      "cinema_name": "INOX National, Virugambakkam, Chennai",
+      "session": {
+        "id": "107446",
+        "start_time": "2026-12-23T15:50:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 5",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 172
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020773",
+      "cinema_name": "INOX National, Virugambakkam, Chennai",
+      "session": {
+        "id": "107447",
+        "start_time": "2026-12-23T19:15:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 5",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 170
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020773",
+      "cinema_name": "INOX National, Virugambakkam, Chennai",
+      "session": {
+        "id": "107448",
+        "start_time": "2026-12-23T22:35:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 5",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 168
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020778",
+      "cinema_name": "INOX The Marina Mall OMR, Egatoor, Chennai",
+      "session": {
+        "id": "94592",
+        "start_time": "2026-12-23T12:15:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 8",
+        "min_price": 66.74,
+        "max_price": 210.98,
+        "available_seats": 100
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020778",
+      "cinema_name": "INOX The Marina Mall OMR, Egatoor, Chennai",
+      "session": {
+        "id": "94555",
+        "start_time": "2026-12-23T16:50:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 5",
+        "min_price": 66.74,
+        "max_price": 210.98,
+        "available_seats": 92
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020778",
+      "cinema_name": "INOX The Marina Mall OMR, Egatoor, Chennai",
+      "session": {
+        "id": "94556",
+        "start_time": "2026-12-23T20:15:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 5",
+        "min_price": 66.74,
+        "max_price": 210.98,
+        "available_seats": 115
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "1020774",
+      "cinema_name": "INOX Chennai Citi Centre, Mylapore, Chennai",
+      "session": {
+        "id": "82598",
+        "start_time": "2026-12-23T19:15:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 2",
+        "min_price": 66.74,
+        "max_price": 210.98,
+        "available_seats": 148
+      },
+      "discovered_by": [
+        "INOX"
+      ]
+    },
+    {
+      "cinema_id": "10184",
+      "cinema_name": "AGS Cinemas, Villivakkam, Chennai",
+      "session": {
+        "id": "59118",
+        "start_time": "2026-12-23T13:35:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 3",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 183
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10184",
+      "cinema_name": "AGS Cinemas, Villivakkam, Chennai",
+      "session": {
+        "id": "59119",
+        "start_time": "2026-12-23T16:45:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 3",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 162
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10184",
+      "cinema_name": "AGS Cinemas, Villivakkam, Chennai",
+      "session": {
+        "id": "59120",
+        "start_time": "2026-12-23T19:50:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 3",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 166
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10184",
+      "cinema_name": "AGS Cinemas, Villivakkam, Chennai",
+      "session": {
+        "id": "59121",
+        "start_time": "2026-12-23T22:55:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 3",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 167
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10186",
+      "cinema_name": "AGS Cinemas, Maduravoyal, Chennai",
+      "session": {
+        "id": "59328",
+        "start_time": "2026-12-23T13:55:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 2",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 198
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10186",
+      "cinema_name": "AGS Cinemas, Maduravoyal, Chennai",
+      "session": {
+        "id": "59329",
+        "start_time": "2026-12-23T16:55:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 2",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 194
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10186",
+      "cinema_name": "AGS Cinemas, Maduravoyal, Chennai",
+      "session": {
+        "id": "59331",
+        "start_time": "2026-12-23T23:05:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 2",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 205
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10185",
+      "cinema_name": "AGS Cinemas OMR, Navlur, Chennai",
+      "session": {
+        "id": "49459",
+        "start_time": "2026-12-23T13:20:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 1",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 338
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10185",
+      "cinema_name": "AGS Cinemas OMR, Navlur, Chennai",
+      "session": {
+        "id": "49465",
+        "start_time": "2026-12-23T16:25:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 2",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 260
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10185",
+      "cinema_name": "AGS Cinemas OMR, Navlur, Chennai",
+      "session": {
+        "id": "49461",
+        "start_time": "2026-12-23T19:35:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 1",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 313
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10185",
+      "cinema_name": "AGS Cinemas OMR, Navlur, Chennai",
+      "session": {
+        "id": "49467",
+        "start_time": "2026-12-23T22:35:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 2",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 265
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10183",
+      "cinema_name": "AGS Cinemas, T. Nagar, Chennai",
+      "session": {
+        "id": "48415",
+        "start_time": "2026-12-23T13:45:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 3",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 164
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10183",
+      "cinema_name": "AGS Cinemas, T. Nagar, Chennai",
+      "session": {
+        "id": "48416",
+        "start_time": "2026-12-23T16:45:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 3",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 166
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "10183",
+      "cinema_name": "AGS Cinemas, T. Nagar, Chennai",
+      "session": {
+        "id": "48418",
+        "start_time": "2026-12-23T22:45:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 3",
+        "premium_label": "4K DOLBY 7.1",
+        "min_price": 60,
+        "max_price": 210,
+        "available_seats": 175
+      },
+      "discovered_by": [
+        "AGS"
+      ]
+    },
+    {
+      "cinema_id": "9505",
+      "cinema_name": "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
+      "session": {
+        "id": "18100",
+        "start_time": "2026-12-23T13:00:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI05",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 138
+      },
+      "discovered_by": [
+        "Cinepolis"
+      ]
+    },
+    {
+      "cinema_id": "9505",
+      "cinema_name": "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
+      "session": {
+        "id": "18101",
+        "start_time": "2026-12-23T16:15:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI05",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 143
+      },
+      "discovered_by": [
+        "Cinepolis"
+      ]
+    },
+    {
+      "cinema_id": "9505",
+      "cinema_name": "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
+      "session": {
+        "id": "18102",
+        "start_time": "2026-12-23T19:30:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI05",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 133
+      },
+      "discovered_by": [
+        "Cinepolis"
+      ]
+    },
+    {
+      "cinema_id": "9505",
+      "cinema_name": "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
+      "session": {
+        "id": "18103",
+        "start_time": "2026-12-23T22:45:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI05",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 142
+      },
+      "discovered_by": [
+        "Cinepolis"
+      ]
+    },
+    {
+      "cinema_id": "1042465",
+      "cinema_name": "Murugan Cinemas PLF 4K, Ambattur, Chennai",
+      "session": {
+        "id": "35667__1798006200__1663__135486",
+        "start_time": "2026-12-23T11:40:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SAKTHI MURUGAN A/C 4K DOLBY ATMOS",
+        "premium_label": "SAKTHI MURUGAN",
+        "min_price": 130,
+        "max_price": 130,
+        "available_seats": 62
+      },
+      "discovered_by": [
+        "Murugan"
+      ]
+    },
+    {
+      "cinema_id": "1102122",
+      "cinema_name": "Seven Screen's Cinemas, Kilambakkam, Chennai",
+      "session": {
+        "id": "35483__1798032600__4__12681",
+        "start_time": "2026-12-23T19:00:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "SCREEN 4",
+        "premium_label": "ATMOS",
+        "min_price": 210.98,
+        "max_price": 210.98,
+        "available_seats": 157
+      },
+      "discovered_by": [
+        "Seven Screen"
+      ]
+    },
+    {
+      "cinema_id": "1030432",
+      "cinema_name": "Miraj Cinemas : Sekaran Mall, Perrumbakkam",
+      "session": {
+        "id": "17848",
+        "start_time": "2026-12-23T15:55:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 4",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 100
+      },
+      "discovered_by": [
+        "Miraj"
+      ]
+    },
+    {
+      "cinema_id": "1030432",
+      "cinema_name": "Miraj Cinemas : Sekaran Mall, Perrumbakkam",
+      "session": {
+        "id": "17849",
+        "start_time": "2026-12-23T19:10:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 4",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 100
+      },
+      "discovered_by": [
+        "Miraj"
+      ]
+    },
+    {
+      "cinema_id": "1030432",
+      "cinema_name": "Miraj Cinemas : Sekaran Mall, Perrumbakkam",
+      "session": {
+        "id": "17850",
+        "start_time": "2026-12-23T22:30:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 4",
+        "min_price": 61.74,
+        "max_price": 210.98,
+        "available_seats": 100
+      },
+      "discovered_by": [
+        "Miraj"
+      ]
+    },
+    {
+      "cinema_id": "1037507",
+      "cinema_name": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
+      "session": {
+        "id": "35483__1798033200__14__13046",
+        "start_time": "2026-12-23T19:10:00+05:30",
+        "language": "English",
+        "subtitles": "English",
+        "format": "2D",
+        "screen": "AUDI 3",
+        "premium_label": "AUDI 3",
+        "min_price": 130,
+        "max_price": 130,
+        "available_seats": 98
+      },
+      "discovered_by": [
+        "Varadaraja"
+      ]
+    },
+    {
+      "cinema_id": "1102406",
+      "cinema_name": "MK Cinemas Multiplex, Sriperumbudur (Digital Laser | Dolby Atmos | Barco Projectors)",
+      "session": {
+        "id": "35667__1798010100__1503__2454008",
+        "start_time": "2026-12-23T12:45:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 3",
+        "min_price": 210.98,
+        "max_price": 210.98,
+        "available_seats": 289
+      },
+      "discovered_by": [
+        "MK Cinemas"
+      ]
+    },
+    {
+      "cinema_id": "1102406",
+      "cinema_name": "MK Cinemas Multiplex, Sriperumbudur (Digital Laser | Dolby Atmos | Barco Projectors)",
+      "session": {
+        "id": "35667__1798020900__1503__2454009",
+        "start_time": "2026-12-23T15:45:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 3",
+        "min_price": 210.98,
+        "max_price": 210.98,
+        "available_seats": 289
+      },
+      "discovered_by": [
+        "MK Cinemas"
+      ]
+    },
+    {
+      "cinema_id": "1102406",
+      "cinema_name": "MK Cinemas Multiplex, Sriperumbudur (Digital Laser | Dolby Atmos | Barco Projectors)",
+      "session": {
+        "id": "35667__1798034400__1502__2443400",
+        "start_time": "2026-12-23T19:30:00+05:30",
+        "language": "English",
+        "format": "2D",
+        "screen": "SCREEN 2",
+        "min_price": 210.98,
+        "max_price": 210.98,
+        "available_seats": 128
+      },
+      "discovered_by": [
+        "MK Cinemas"
+      ]
+    }
+  ],
+  "raw_responses": [
+    {
+      "cinema_name": "PVR",
+      "payload": {
+        "movie": {
+          "id": "207332",
+          "name": "Dune: Part Three",
+          "languages": [
+            "English",
+            "Hindi"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "certification": "UA16+",
+          "duration": "2h 30m"
+        },
+        "status": "now_showing",
+        "date": "2026-12-23",
+        "available_dates": [
+          "2026-12-23"
+        ],
+        "languages": [
+          {
+            "id": "6QGsW71C3S",
+            "name": "English",
+            "selected": true
+          }
+        ],
+        "filter_groups": [
+          {
+            "name": "Quick Filters",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE3LCJlbmRfaG91ciI6MjQsInZhcmlhbnQiOiJhZnRlciJ9fQ",
+                "name": "After 5 PM",
+                "subtitle": "5 PM To 12 AM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          },
+          {
+            "name": "Format",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiIyZCJ9fQ",
+                "name": "2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              }
+            ]
+          },
+          {
+            "name": "Show Time",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjgsImVuZF9ob3VyIjoxMn19",
+                "name": "Morning",
+                "subtitle": "8 AM To 12 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjEyLCJlbmRfaG91ciI6MTZ9fQ",
+                "name": "Afternoon",
+                "subtitle": "12 PM To 4 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE2LCJlbmRfaG91ciI6MTl9fQ",
+                "name": "Evening",
+                "subtitle": "4 PM To 7 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE5LCJlbmRfaG91ciI6MjR9fQ",
+                "name": "Night",
+                "subtitle": "7 PM To 12 AM"
+              }
+            ]
+          },
+          {
+            "name": "Price",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjowLCJtYXhfcHJpY2UiOjEwMH19",
+                "name": "₹ 0 - ₹ 100"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoxMDAsIm1heF9wcmljZSI6MjAwfX0",
+                "name": "₹ 100 - ₹ 200"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoyMDAsIm1heF9wcmljZSI6MzAwfX0",
+                "name": "₹ 200 - ₹ 300"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjozMDAsIm1heF9wcmljZSI6NjAwfX0",
+                "name": "₹ 300 - ₹ 600"
+              }
+            ]
+          },
+          {
+            "name": "Accessibility",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          }
+        ],
+        "cinemas": [
+          {
+            "id": "1022276",
+            "name": "PVR Grand Galada Mall, Pallavaram, Chennai",
+            "address": "Grand Galada Mall, Kohinoor 2, Officers Line, GST Road, Pallavaram, Chennai 600043, India",
+            "city": "Chennai",
+            "distance_km": 4.4,
+            "sessions": [
+              {
+                "id": "25092",
+                "start_time": "2026-12-23T12:30:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 03",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 170
+              },
+              {
+                "id": "25093",
+                "start_time": "2026-12-23T15:55:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 03",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 159
+              },
+              {
+                "id": "25094",
+                "start_time": "2026-12-23T19:25:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 03",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 170
+              },
+              {
+                "id": "25095",
+                "start_time": "2026-12-23T22:50:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 03",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 164
+              }
+            ]
+          },
+          {
+            "id": "1022289",
+            "name": "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+            "address": "2nd Floor, Aerohub East Wing, MLCP Block, Chennai International Airport, GST Road, Chennai, Tamil Nadu 600027, India",
+            "city": "Chennai",
+            "distance_km": 4.9,
+            "sessions": [
+              {
+                "id": "24201",
+                "start_time": "2026-12-23T12:00:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 05",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 132
+              },
+              {
+                "id": "24202",
+                "start_time": "2026-12-23T15:25:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 05",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 139
+              },
+              {
+                "id": "24203",
+                "start_time": "2026-12-23T18:50:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 05",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 146
+              },
+              {
+                "id": "24204",
+                "start_time": "2026-12-23T22:15:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 05",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 152
+              }
+            ]
+          },
+          {
+            "id": "1102631",
+            "name": "PVR XB Mall, Velachery",
+            "address": "3rd Floor, XB Mall, X6F6+P7W, 4th Street Extension, Padmavathy Nagar, Velachery, Chennai, Tamil Nadu 600042, India",
+            "city": "Chennai",
+            "distance_km": 9.3,
+            "sessions": [
+              {
+                "id": "103",
+                "start_time": "2026-12-23T12:55:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 2",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 117
+              },
+              {
+                "id": "104",
+                "start_time": "2026-12-23T16:05:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 2",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 119
+              },
+              {
+                "id": "105",
+                "start_time": "2026-12-23T19:15:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 2",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 120
+              },
+              {
+                "id": "106",
+                "start_time": "2026-12-23T22:25:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 2",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 122
+              }
+            ]
+          },
+          {
+            "id": "1022271",
+            "name": "PVR Grand Mall, Velachery, Chennai",
+            "address": "3rd Floor, Grand Square Mall, No.137, Tambaram Velachery Road, V.O.C Nagar, Doctor Seetaram Nagar, Chennai, Tamil Nadu 600042, India",
+            "city": "Chennai",
+            "distance_km": 10.3,
+            "sessions": [
+              {
+                "id": "24820",
+                "start_time": "2026-12-23T12:00:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 01",
+                "min_price": 66.74,
+                "max_price": 210.98,
+                "available_seats": 169
+              },
+              {
+                "id": "24821",
+                "start_time": "2026-12-23T15:20:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 01",
+                "min_price": 66.74,
+                "max_price": 210.98,
+                "available_seats": 170
+              },
+              {
+                "id": "24822",
+                "start_time": "2026-12-23T18:40:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 01",
+                "min_price": 66.74,
+                "max_price": 210.98,
+                "available_seats": 185
+              },
+              {
+                "id": "24823",
+                "start_time": "2026-12-23T22:00:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 01",
+                "min_price": 66.74,
+                "max_price": 210.98,
+                "available_seats": 183
+              }
+            ]
+          },
+          {
+            "id": "1022274",
+            "name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+            "address": "3rd Floor, 183, Arcot Road, Vadapalani, Nexus Vijaya Mall, Chennai, Tamil Nadu 600026, India",
+            "city": "Chennai",
+            "distance_km": 13.5,
+            "sessions": [
+              {
+                "id": "42722",
+                "start_time": "2026-12-23T09:40:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "IMAX 2D",
+                "screen": "AUDI 5",
+                "premium_label": "IMAX",
+                "min_price": 508.34,
+                "max_price": 508.34,
+                "available_seats": 147
+              },
+              {
+                "id": "42723",
+                "start_time": "2026-12-23T13:05:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "IMAX 2D",
+                "screen": "AUDI 5",
+                "premium_label": "IMAX",
+                "min_price": 508.34,
+                "max_price": 508.34,
+                "available_seats": 117
+              },
+              {
+                "id": "42724",
+                "start_time": "2026-12-23T16:30:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "IMAX 2D",
+                "screen": "AUDI 5",
+                "premium_label": "IMAX",
+                "min_price": 508.34,
+                "max_price": 508.34,
+                "available_seats": 104
+              },
+              {
+                "id": "42725",
+                "start_time": "2026-12-23T19:45:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "IMAX 2D",
+                "screen": "AUDI 5",
+                "premium_label": "IMAX",
+                "min_price": 508.34,
+                "max_price": 508.34,
+                "available_seats": 97
+              },
+              {
+                "id": "42726",
+                "start_time": "2026-12-23T23:00:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "IMAX 2D",
+                "screen": "AUDI 5",
+                "premium_label": "IMAX",
+                "min_price": 508.34,
+                "max_price": 508.34,
+                "available_seats": 126
+              }
+            ]
+          },
+          {
+            "id": "1022304",
+            "name": "PVR VR Mall, Anna Nagar, Chennai",
+            "address": "3rd Floor, VR Mall, MetroZone No 44, Pillaiyar Koil Street, Jawaharlal Nehru Road, Anna Nagar, Chennai, Tamil Nadu 600040, India",
+            "city": "Chennai",
+            "distance_km": 15.5,
+            "sessions": [
+              {
+                "id": "50073",
+                "start_time": "2026-12-23T12:55:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 04",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 242
+              },
+              {
+                "id": "50074",
+                "start_time": "2026-12-23T16:15:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 04",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 260
+              },
+              {
+                "id": "50075",
+                "start_time": "2026-12-23T19:35:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 04",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 228
+              },
+              {
+                "id": "50076",
+                "start_time": "2026-12-23T22:55:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 04",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 336
+              }
+            ]
+          },
+          {
+            "id": "1022258",
+            "name": "PVR Ampa Skywalk Mall, Aminjikarai, Chennai",
+            "address": "4th Floor, Ampa Skywalk Mall, Nelson Manickam Road, Aminjikarai, Chennai, Tamil Nadu 600029, India",
+            "city": "Chennai",
+            "distance_km": 16.3,
+            "sessions": [
+              {
+                "id": "35601",
+                "start_time": "2026-12-23T15:55:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 05",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 225
+              },
+              {
+                "id": "35574",
+                "start_time": "2026-12-23T18:45:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 02",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 151
+              },
+              {
+                "id": "35603",
+                "start_time": "2026-12-23T22:20:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 05",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 227
+              }
+            ]
+          },
+          {
+            "id": "1022292",
+            "name": "PVR Heritage RSL, ECR, Chennai",
+            "address": "1st Floor, Near Uthandi Toll Gate, Survey No: 3/488B1A And 3/700 No.17. Uthandi Village, Sholinganallur Taluk, East Coast Road, Chennai, Tamil Nadu 600119, India",
+            "city": "Chennai",
+            "distance_km": 16.6,
+            "sessions": [
+              {
+                "id": "48057",
+                "start_time": "2026-12-23T12:10:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 02",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 137
+              },
+              {
+                "id": "48058",
+                "start_time": "2026-12-23T15:30:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 02",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 139
+              },
+              {
+                "id": "48059",
+                "start_time": "2026-12-23T18:50:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 02",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 130
+              },
+              {
+                "id": "48060",
+                "start_time": "2026-12-23T22:10:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 02",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 139
+              }
+            ]
+          },
+          {
+            "id": "1022244",
+            "name": "PVR Sathyam, Royapettah, Chennai",
+            "address": "8, Thiru Vi Ka Road, Royapettah, Chennai, Tamil Nadu 600014, India",
+            "city": "Chennai",
+            "distance_km": 17.8,
+            "sessions": [
+              {
+                "id": "30843",
+                "start_time": "2026-12-23T12:50:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SEASONS",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 224
+              },
+              {
+                "id": "30854",
+                "start_time": "2026-12-23T16:25:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SERENE",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 240
+              },
+              {
+                "id": "30845",
+                "start_time": "2026-12-23T19:20:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SEASONS",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 219
+              },
+              {
+                "id": "30856",
+                "start_time": "2026-12-23T22:50:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SERENE",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 255
+              }
+            ]
+          },
+          {
+            "id": "1022257",
+            "name": "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+            "address": "3rd Floor, Express Avenue, Whites Road, Royapettah, Chennai, Tamil Nadu 600014, India",
+            "city": "Chennai",
+            "distance_km": 18.5,
+            "sessions": [
+              {
+                "id": "37888",
+                "start_time": "2026-12-23T12:35:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 4 STREAK",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 214
+              },
+              {
+                "id": "37865",
+                "start_time": "2026-12-23T15:30:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 7 CARVE",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 52
+              },
+              {
+                "id": "37890",
+                "start_time": "2026-12-23T18:50:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 4 STREAK",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 193
+              },
+              {
+                "id": "37918",
+                "start_time": "2026-12-23T22:40:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 2 WEAVE",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 66
+              }
+            ]
+          },
+          {
+            "id": "1022266",
+            "name": "PVR Perambur Spectrum Mall, Perambur, Chennai",
+            "address": "2nd Floor, Spectrum Mall, Paper Mills Road, Perambur, Chennai, Tamil Nadu 600011, India",
+            "city": "Chennai",
+            "distance_km": 20.7,
+            "sessions": [
+              {
+                "id": "27542",
+                "start_time": "2026-12-23T12:35:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 4",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 244
+              },
+              {
+                "id": "27543",
+                "start_time": "2026-12-23T15:55:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 4",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 239
+              },
+              {
+                "id": "27544",
+                "start_time": "2026-12-23T19:20:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 4",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 238
+              },
+              {
+                "id": "27545",
+                "start_time": "2026-12-23T22:40:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 4",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 248
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cinema_name": "INOX",
+      "payload": {
+        "movie": {
+          "id": "207332",
+          "name": "Dune: Part Three",
+          "languages": [
+            "English",
+            "Hindi"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "certification": "UA16+",
+          "duration": "2h 30m"
+        },
+        "status": "now_showing",
+        "date": "2026-12-23",
+        "available_dates": [
+          "2026-12-23"
+        ],
+        "languages": [
+          {
+            "id": "6QGsW71C3S",
+            "name": "English",
+            "selected": true
+          }
+        ],
+        "filter_groups": [
+          {
+            "name": "Quick Filters",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE3LCJlbmRfaG91ciI6MjQsInZhcmlhbnQiOiJhZnRlciJ9fQ",
+                "name": "After 5 PM",
+                "subtitle": "5 PM To 12 AM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          },
+          {
+            "name": "Format",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiIyZCJ9fQ",
+                "name": "2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              }
+            ]
+          },
+          {
+            "name": "Show Time",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjgsImVuZF9ob3VyIjoxMn19",
+                "name": "Morning",
+                "subtitle": "8 AM To 12 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjEyLCJlbmRfaG91ciI6MTZ9fQ",
+                "name": "Afternoon",
+                "subtitle": "12 PM To 4 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE2LCJlbmRfaG91ciI6MTl9fQ",
+                "name": "Evening",
+                "subtitle": "4 PM To 7 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE5LCJlbmRfaG91ciI6MjR9fQ",
+                "name": "Night",
+                "subtitle": "7 PM To 12 AM"
+              }
+            ]
+          },
+          {
+            "name": "Price",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjowLCJtYXhfcHJpY2UiOjEwMH19",
+                "name": "₹ 0 - ₹ 100"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoxMDAsIm1heF9wcmljZSI6MjAwfX0",
+                "name": "₹ 100 - ₹ 200"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoyMDAsIm1heF9wcmljZSI6MzAwfX0",
+                "name": "₹ 200 - ₹ 300"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjozMDAsIm1heF9wcmljZSI6NjAwfX0",
+                "name": "₹ 300 - ₹ 600"
+              }
+            ]
+          },
+          {
+            "name": "Accessibility",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          }
+        ],
+        "cinemas": [
+          {
+            "id": "1020779",
+            "name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+            "address": "2nd Floor, Phoenix Market City,  Velachery Main Road, Velachery, Chennai, Tamil Nadu 600042, India",
+            "city": "Chennai",
+            "distance_km": 10.4,
+            "sessions": [
+              {
+                "id": "71218",
+                "start_time": "2026-12-23T09:30:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "IMAX 2D",
+                "screen": "SCREEN 1",
+                "premium_label": "IMAX",
+                "min_price": 508,
+                "max_price": 508,
+                "available_seats": 177
+              },
+              {
+                "id": "71205",
+                "start_time": "2026-12-23T12:45:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "IMAX 2D",
+                "screen": "SCREEN 1",
+                "premium_label": "IMAX",
+                "min_price": 508,
+                "max_price": 508,
+                "available_seats": 134
+              },
+              {
+                "id": "71206",
+                "start_time": "2026-12-23T16:05:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "IMAX 2D",
+                "screen": "SCREEN 1",
+                "premium_label": "IMAX",
+                "min_price": 508,
+                "max_price": 508,
+                "available_seats": 105
+              },
+              {
+                "id": "71207",
+                "start_time": "2026-12-23T19:25:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "IMAX 2D",
+                "screen": "SCREEN 1",
+                "premium_label": "IMAX",
+                "min_price": 508.34,
+                "max_price": 508.34,
+                "available_seats": 117
+              },
+              {
+                "id": "71208",
+                "start_time": "2026-12-23T22:45:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "IMAX 2D",
+                "screen": "SCREEN 1",
+                "premium_label": "IMAX",
+                "min_price": 508.34,
+                "max_price": 508.34,
+                "available_seats": 121
+              }
+            ]
+          },
+          {
+            "id": "1020773",
+            "name": "INOX National, Virugambakkam, Chennai",
+            "address": "Metro Stationery, 3rd Floor, Chandra Metro Mall, Arcot Road, Virugambakkam, Chennai, Tamil Nadu 600092, India",
+            "city": "Chennai",
+            "distance_km": 11.9,
+            "sessions": [
+              {
+                "id": "107445",
+                "start_time": "2026-12-23T12:20:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 5",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 171
+              },
+              {
+                "id": "107446",
+                "start_time": "2026-12-23T15:50:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 5",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 172
+              },
+              {
+                "id": "107447",
+                "start_time": "2026-12-23T19:15:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 5",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 170
+              },
+              {
+                "id": "107448",
+                "start_time": "2026-12-23T22:35:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 5",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 168
+              }
+            ]
+          },
+          {
+            "id": "1020778",
+            "name": "INOX The Marina Mall OMR, Egatoor, Chennai",
+            "address": "3rd Floor, The Marina Mall, Old Mahabalipuram Road, Egatoor, Chennai, Tami Nadu 603103, India",
+            "city": "Chennai",
+            "distance_km": 17.8,
+            "sessions": [
+              {
+                "id": "94592",
+                "start_time": "2026-12-23T12:15:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 8",
+                "min_price": 66.74,
+                "max_price": 210.98,
+                "available_seats": 100
+              },
+              {
+                "id": "94555",
+                "start_time": "2026-12-23T16:50:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 5",
+                "min_price": 66.74,
+                "max_price": 210.98,
+                "available_seats": 92
+              },
+              {
+                "id": "94556",
+                "start_time": "2026-12-23T20:15:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 5",
+                "min_price": 66.74,
+                "max_price": 210.98,
+                "available_seats": 115
+              }
+            ]
+          },
+          {
+            "id": "1020774",
+            "name": "INOX Chennai Citi Centre, Mylapore, Chennai",
+            "address": "3rd Floor, Chennai Citi Center, Doctor Radha Krishnan Salai, Mylapore, Chennai, Tamil Nadu 600004, India",
+            "city": "Chennai",
+            "distance_km": 18.5,
+            "sessions": [
+              {
+                "id": "82598",
+                "start_time": "2026-12-23T19:15:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 2",
+                "min_price": 66.74,
+                "max_price": 210.98,
+                "available_seats": 148
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cinema_name": "AGS",
+      "payload": {
+        "movie": {
+          "id": "207332",
+          "name": "Dune: Part Three",
+          "languages": [
+            "English",
+            "Hindi"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "certification": "UA16+",
+          "duration": "2h 30m"
+        },
+        "status": "now_showing",
+        "date": "2026-12-23",
+        "available_dates": [
+          "2026-12-23"
+        ],
+        "languages": [
+          {
+            "id": "6QGsW71C3S",
+            "name": "English",
+            "selected": true
+          }
+        ],
+        "filter_groups": [
+          {
+            "name": "Quick Filters",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE3LCJlbmRfaG91ciI6MjQsInZhcmlhbnQiOiJhZnRlciJ9fQ",
+                "name": "After 5 PM",
+                "subtitle": "5 PM To 12 AM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          },
+          {
+            "name": "Format",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiIyZCJ9fQ",
+                "name": "2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              }
+            ]
+          },
+          {
+            "name": "Show Time",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjgsImVuZF9ob3VyIjoxMn19",
+                "name": "Morning",
+                "subtitle": "8 AM To 12 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjEyLCJlbmRfaG91ciI6MTZ9fQ",
+                "name": "Afternoon",
+                "subtitle": "12 PM To 4 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE2LCJlbmRfaG91ciI6MTl9fQ",
+                "name": "Evening",
+                "subtitle": "4 PM To 7 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE5LCJlbmRfaG91ciI6MjR9fQ",
+                "name": "Night",
+                "subtitle": "7 PM To 12 AM"
+              }
+            ]
+          },
+          {
+            "name": "Price",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjowLCJtYXhfcHJpY2UiOjEwMH19",
+                "name": "₹ 0 - ₹ 100"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoxMDAsIm1heF9wcmljZSI6MjAwfX0",
+                "name": "₹ 100 - ₹ 200"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoyMDAsIm1heF9wcmljZSI6MzAwfX0",
+                "name": "₹ 200 - ₹ 300"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjozMDAsIm1heF9wcmljZSI6NjAwfX0",
+                "name": "₹ 300 - ₹ 600"
+              }
+            ]
+          },
+          {
+            "name": "Accessibility",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          }
+        ],
+        "cinemas": [
+          {
+            "id": "10184",
+            "name": "AGS Cinemas, Villivakkam, Chennai",
+            "address": "No. 1/1, Mettu Street Villivakkam, Behind, Villivakkam Bus Depot, Chennai, Tamil Nadu 600049, India",
+            "city": "Chennai",
+            "distance_km": 18.4,
+            "sessions": [
+              {
+                "id": "59118",
+                "start_time": "2026-12-23T13:35:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 3",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 183
+              },
+              {
+                "id": "59119",
+                "start_time": "2026-12-23T16:45:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 3",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 162
+              },
+              {
+                "id": "59120",
+                "start_time": "2026-12-23T19:50:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 3",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 166
+              },
+              {
+                "id": "59121",
+                "start_time": "2026-12-23T22:55:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 3",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 167
+              }
+            ]
+          },
+          {
+            "id": "10186",
+            "name": "AGS Cinemas, Maduravoyal, Chennai",
+            "address": "No 3/47, Alapakkam Main Road, Subramaniapuram, Pallavan Nagar, Chennai, Tamil Nadu 600095, India",
+            "city": "Chennai",
+            "distance_km": 11.9,
+            "sessions": [
+              {
+                "id": "59328",
+                "start_time": "2026-12-23T13:55:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 2",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 198
+              },
+              {
+                "id": "59329",
+                "start_time": "2026-12-23T16:55:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 2",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 194
+              },
+              {
+                "id": "59331",
+                "start_time": "2026-12-23T23:05:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 2",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 205
+              }
+            ]
+          },
+          {
+            "id": "10185",
+            "name": "AGS Cinemas OMR, Navlur, Chennai",
+            "address": "Coromandel Plaza 87/1A, 5th Floor, Navalur, Old Mahabalipuram Road, Near ETA Techno Park Entrance, Chennai, Tamil Nadu 603103, India",
+            "city": "Chennai",
+            "distance_km": 16.3,
+            "sessions": [
+              {
+                "id": "49459",
+                "start_time": "2026-12-23T13:20:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 1",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 338
+              },
+              {
+                "id": "49465",
+                "start_time": "2026-12-23T16:25:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 2",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 260
+              },
+              {
+                "id": "49461",
+                "start_time": "2026-12-23T19:35:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 1",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 313
+              },
+              {
+                "id": "49467",
+                "start_time": "2026-12-23T22:35:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 2",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 265
+              }
+            ]
+          },
+          {
+            "id": "10183",
+            "name": "AGS Cinemas, T. Nagar, Chennai",
+            "address": "No: 24/1, GN Chetty Road, T. Nagar, Opposite Dr. M.G.R. Educational and Research Institute, Chennai, Tamil Nadu 600017, India",
+            "city": "Chennai",
+            "distance_km": 16.1,
+            "sessions": [
+              {
+                "id": "48415",
+                "start_time": "2026-12-23T13:45:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 3",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 164
+              },
+              {
+                "id": "48416",
+                "start_time": "2026-12-23T16:45:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 3",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 166
+              },
+              {
+                "id": "48418",
+                "start_time": "2026-12-23T22:45:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 3",
+                "premium_label": "4K DOLBY 7.1",
+                "min_price": 60,
+                "max_price": 210,
+                "available_seats": 175
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cinema_name": "Cinepolis",
+      "payload": {
+        "movie": {
+          "id": "207332",
+          "name": "Dune: Part Three",
+          "languages": [
+            "English",
+            "Hindi"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "certification": "UA16+",
+          "duration": "2h 30m"
+        },
+        "status": "now_showing",
+        "date": "2026-12-23",
+        "available_dates": [
+          "2026-12-23",
+          "2026-12-24"
+        ],
+        "languages": [
+          {
+            "id": "6QGsW71C3S",
+            "name": "English",
+            "selected": true
+          }
+        ],
+        "filter_groups": [
+          {
+            "name": "Quick Filters",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE3LCJlbmRfaG91ciI6MjQsInZhcmlhbnQiOiJhZnRlciJ9fQ",
+                "name": "After 5 PM",
+                "subtitle": "5 PM To 12 AM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          },
+          {
+            "name": "Format",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiIyZCJ9fQ",
+                "name": "2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              }
+            ]
+          },
+          {
+            "name": "Show Time",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjgsImVuZF9ob3VyIjoxMn19",
+                "name": "Morning",
+                "subtitle": "8 AM To 12 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjEyLCJlbmRfaG91ciI6MTZ9fQ",
+                "name": "Afternoon",
+                "subtitle": "12 PM To 4 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE2LCJlbmRfaG91ciI6MTl9fQ",
+                "name": "Evening",
+                "subtitle": "4 PM To 7 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE5LCJlbmRfaG91ciI6MjR9fQ",
+                "name": "Night",
+                "subtitle": "7 PM To 12 AM"
+              }
+            ]
+          },
+          {
+            "name": "Price",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjowLCJtYXhfcHJpY2UiOjEwMH19",
+                "name": "₹ 0 - ₹ 100"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoxMDAsIm1heF9wcmljZSI6MjAwfX0",
+                "name": "₹ 100 - ₹ 200"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoyMDAsIm1heF9wcmljZSI6MzAwfX0",
+                "name": "₹ 200 - ₹ 300"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjozMDAsIm1heF9wcmljZSI6NjAwfX0",
+                "name": "₹ 300 - ₹ 600"
+              }
+            ]
+          },
+          {
+            "name": "Accessibility",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          }
+        ],
+        "cinemas": [
+          {
+            "id": "9505",
+            "name": "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
+            "address": "BSR Mall, Thoraipakkam, Chennai, Tamil Nadu 600097, India",
+            "city": "Chennai",
+            "distance_km": 12.4,
+            "sessions": [
+              {
+                "id": "18100",
+                "start_time": "2026-12-23T13:00:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI05",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 138
+              },
+              {
+                "id": "18101",
+                "start_time": "2026-12-23T16:15:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI05",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 143
+              },
+              {
+                "id": "18102",
+                "start_time": "2026-12-23T19:30:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI05",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 133
+              },
+              {
+                "id": "18103",
+                "start_time": "2026-12-23T22:45:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI05",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 142
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cinema_name": "Murugan",
+      "payload": {
+        "movie": {
+          "id": "207332",
+          "name": "Dune: Part Three",
+          "languages": [
+            "English",
+            "Hindi"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "certification": "UA16+",
+          "duration": "2h 30m"
+        },
+        "status": "now_showing",
+        "date": "2026-12-23",
+        "available_dates": [
+          "2026-12-23"
+        ],
+        "languages": [
+          {
+            "id": "6QGsW71C3S",
+            "name": "English",
+            "selected": true
+          }
+        ],
+        "filter_groups": [
+          {
+            "name": "Quick Filters",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE3LCJlbmRfaG91ciI6MjQsInZhcmlhbnQiOiJhZnRlciJ9fQ",
+                "name": "After 5 PM",
+                "subtitle": "5 PM To 12 AM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          },
+          {
+            "name": "Format",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiIyZCJ9fQ",
+                "name": "2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              }
+            ]
+          },
+          {
+            "name": "Show Time",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjgsImVuZF9ob3VyIjoxMn19",
+                "name": "Morning",
+                "subtitle": "8 AM To 12 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjEyLCJlbmRfaG91ciI6MTZ9fQ",
+                "name": "Afternoon",
+                "subtitle": "12 PM To 4 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE2LCJlbmRfaG91ciI6MTl9fQ",
+                "name": "Evening",
+                "subtitle": "4 PM To 7 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE5LCJlbmRfaG91ciI6MjR9fQ",
+                "name": "Night",
+                "subtitle": "7 PM To 12 AM"
+              }
+            ]
+          },
+          {
+            "name": "Price",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjowLCJtYXhfcHJpY2UiOjEwMH19",
+                "name": "₹ 0 - ₹ 100"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoxMDAsIm1heF9wcmljZSI6MjAwfX0",
+                "name": "₹ 100 - ₹ 200"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoyMDAsIm1heF9wcmljZSI6MzAwfX0",
+                "name": "₹ 200 - ₹ 300"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjozMDAsIm1heF9wcmljZSI6NjAwfX0",
+                "name": "₹ 300 - ₹ 600"
+              }
+            ]
+          },
+          {
+            "name": "Accessibility",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          }
+        ],
+        "cinemas": [
+          {
+            "id": "1042465",
+            "name": "Murugan Cinemas PLF 4K, Ambattur, Chennai",
+            "address": "No. 10, O.V. Alagesan Nagar, Near Ambattur Railway Station, Chennai, Tamil Nadu 600053, India",
+            "city": "Chennai",
+            "distance_km": 17.4,
+            "sessions": [
+              {
+                "id": "35667__1798006200__1663__135486",
+                "start_time": "2026-12-23T11:40:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SAKTHI MURUGAN A/C 4K DOLBY ATMOS",
+                "premium_label": "SAKTHI MURUGAN",
+                "min_price": 130,
+                "max_price": 130,
+                "available_seats": 62
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cinema_name": "Seven Screen",
+      "payload": {
+        "movie": {
+          "id": "207332",
+          "name": "Dune: Part Three",
+          "languages": [
+            "English",
+            "Hindi"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "certification": "UA16+",
+          "duration": "2h 30m"
+        },
+        "status": "now_showing",
+        "date": "2026-12-23",
+        "available_dates": [
+          "2026-12-23",
+          "2026-12-24"
+        ],
+        "languages": [
+          {
+            "id": "6QGsW71C3S",
+            "name": "English",
+            "selected": true
+          }
+        ],
+        "filter_groups": [
+          {
+            "name": "Quick Filters",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE3LCJlbmRfaG91ciI6MjQsInZhcmlhbnQiOiJhZnRlciJ9fQ",
+                "name": "After 5 PM",
+                "subtitle": "5 PM To 12 AM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          },
+          {
+            "name": "Format",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiIyZCJ9fQ",
+                "name": "2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              }
+            ]
+          },
+          {
+            "name": "Show Time",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjgsImVuZF9ob3VyIjoxMn19",
+                "name": "Morning",
+                "subtitle": "8 AM To 12 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjEyLCJlbmRfaG91ciI6MTZ9fQ",
+                "name": "Afternoon",
+                "subtitle": "12 PM To 4 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE2LCJlbmRfaG91ciI6MTl9fQ",
+                "name": "Evening",
+                "subtitle": "4 PM To 7 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE5LCJlbmRfaG91ciI6MjR9fQ",
+                "name": "Night",
+                "subtitle": "7 PM To 12 AM"
+              }
+            ]
+          },
+          {
+            "name": "Price",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjowLCJtYXhfcHJpY2UiOjEwMH19",
+                "name": "₹ 0 - ₹ 100"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoxMDAsIm1heF9wcmljZSI6MjAwfX0",
+                "name": "₹ 100 - ₹ 200"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoyMDAsIm1heF9wcmljZSI6MzAwfX0",
+                "name": "₹ 200 - ₹ 300"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjozMDAsIm1heF9wcmljZSI6NjAwfX0",
+                "name": "₹ 300 - ₹ 600"
+              }
+            ]
+          },
+          {
+            "name": "Accessibility",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          }
+        ],
+        "cinemas": [
+          {
+            "id": "1102122",
+            "name": "Seven Screen's Cinemas, Kilambakkam, Chennai",
+            "address": "Old SF No 155/A1A, New SF No 155/1AA, G S T Road, Kilambakkam, Chennai, Chengalpattu, Tamil Nadu 603210, India",
+            "city": "Chennai",
+            "distance_km": 10.9,
+            "sessions": [
+              {
+                "id": "35483__1798032600__4__12681",
+                "start_time": "2026-12-23T19:00:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "SCREEN 4",
+                "premium_label": "ATMOS",
+                "min_price": 210.98,
+                "max_price": 210.98,
+                "available_seats": 157
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cinema_name": "Miraj",
+      "payload": {
+        "movie": {
+          "id": "207332",
+          "name": "Dune: Part Three",
+          "languages": [
+            "English",
+            "Hindi"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "certification": "UA16+",
+          "duration": "2h 30m"
+        },
+        "status": "now_showing",
+        "date": "2026-12-23",
+        "available_dates": [
+          "2026-12-23"
+        ],
+        "languages": [
+          {
+            "id": "6QGsW71C3S",
+            "name": "English",
+            "selected": true
+          }
+        ],
+        "filter_groups": [
+          {
+            "name": "Quick Filters",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE3LCJlbmRfaG91ciI6MjQsInZhcmlhbnQiOiJhZnRlciJ9fQ",
+                "name": "After 5 PM",
+                "subtitle": "5 PM To 12 AM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          },
+          {
+            "name": "Format",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiIyZCJ9fQ",
+                "name": "2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              }
+            ]
+          },
+          {
+            "name": "Show Time",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjgsImVuZF9ob3VyIjoxMn19",
+                "name": "Morning",
+                "subtitle": "8 AM To 12 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjEyLCJlbmRfaG91ciI6MTZ9fQ",
+                "name": "Afternoon",
+                "subtitle": "12 PM To 4 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE2LCJlbmRfaG91ciI6MTl9fQ",
+                "name": "Evening",
+                "subtitle": "4 PM To 7 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE5LCJlbmRfaG91ciI6MjR9fQ",
+                "name": "Night",
+                "subtitle": "7 PM To 12 AM"
+              }
+            ]
+          },
+          {
+            "name": "Price",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjowLCJtYXhfcHJpY2UiOjEwMH19",
+                "name": "₹ 0 - ₹ 100"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoxMDAsIm1heF9wcmljZSI6MjAwfX0",
+                "name": "₹ 100 - ₹ 200"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoyMDAsIm1heF9wcmljZSI6MzAwfX0",
+                "name": "₹ 200 - ₹ 300"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjozMDAsIm1heF9wcmljZSI6NjAwfX0",
+                "name": "₹ 300 - ₹ 600"
+              }
+            ]
+          },
+          {
+            "name": "Accessibility",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          }
+        ],
+        "cinemas": [
+          {
+            "id": "1030432",
+            "name": "Miraj Cinemas : Sekaran Mall, Perrumbakkam",
+            "address": "Sekaran Mall, 4th & 5th Floor, Survey No.452(3), Village Perumbakkam, Taluk Sholinganallur, Kancheepuram, Tamil Nadu 600100, India",
+            "city": "Chennai",
+            "distance_km": 10.6,
+            "sessions": [
+              {
+                "id": "17848",
+                "start_time": "2026-12-23T15:55:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 4",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 100
+              },
+              {
+                "id": "17849",
+                "start_time": "2026-12-23T19:10:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 4",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 100
+              },
+              {
+                "id": "17850",
+                "start_time": "2026-12-23T22:30:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 4",
+                "min_price": 61.74,
+                "max_price": 210.98,
+                "available_seats": 100
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cinema_name": "Varadaraja",
+      "payload": {
+        "movie": {
+          "id": "207332",
+          "name": "Dune: Part Three",
+          "languages": [
+            "English",
+            "Hindi"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "certification": "UA16+",
+          "duration": "2h 30m"
+        },
+        "status": "now_showing",
+        "date": "2026-12-23",
+        "available_dates": [
+          "2026-12-23"
+        ],
+        "languages": [
+          {
+            "id": "6QGsW71C3S",
+            "name": "English",
+            "selected": true
+          }
+        ],
+        "filter_groups": [
+          {
+            "name": "Quick Filters",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE3LCJlbmRfaG91ciI6MjQsInZhcmlhbnQiOiJhZnRlciJ9fQ",
+                "name": "After 5 PM",
+                "subtitle": "5 PM To 12 AM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          },
+          {
+            "name": "Format",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiIyZCJ9fQ",
+                "name": "2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              }
+            ]
+          },
+          {
+            "name": "Show Time",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjgsImVuZF9ob3VyIjoxMn19",
+                "name": "Morning",
+                "subtitle": "8 AM To 12 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjEyLCJlbmRfaG91ciI6MTZ9fQ",
+                "name": "Afternoon",
+                "subtitle": "12 PM To 4 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE2LCJlbmRfaG91ciI6MTl9fQ",
+                "name": "Evening",
+                "subtitle": "4 PM To 7 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE5LCJlbmRfaG91ciI6MjR9fQ",
+                "name": "Night",
+                "subtitle": "7 PM To 12 AM"
+              }
+            ]
+          },
+          {
+            "name": "Price",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjowLCJtYXhfcHJpY2UiOjEwMH19",
+                "name": "₹ 0 - ₹ 100"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoxMDAsIm1heF9wcmljZSI6MjAwfX0",
+                "name": "₹ 100 - ₹ 200"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoyMDAsIm1heF9wcmljZSI6MzAwfX0",
+                "name": "₹ 200 - ₹ 300"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjozMDAsIm1heF9wcmljZSI6NjAwfX0",
+                "name": "₹ 300 - ₹ 600"
+              }
+            ]
+          },
+          {
+            "name": "Accessibility",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          }
+        ],
+        "cinemas": [
+          {
+            "id": "1037507",
+            "name": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
+            "address": "190/2B, 1st Main Rd, Jothi Nagar, Chitlapakkam, Chennai, Tamil Nadu 600064, India",
+            "city": "Chennai",
+            "distance_km": 2.8,
+            "sessions": [
+              {
+                "id": "35483__1798033200__14__13046",
+                "start_time": "2026-12-23T19:10:00+05:30",
+                "language": "English",
+                "subtitles": "English",
+                "format": "2D",
+                "screen": "AUDI 3",
+                "premium_label": "AUDI 3",
+                "min_price": 130,
+                "max_price": 130,
+                "available_seats": 98
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "cinema_name": "MK Cinemas",
+      "payload": {
+        "movie": {
+          "id": "207332",
+          "name": "Dune: Part Three",
+          "languages": [
+            "English",
+            "Hindi"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "certification": "UA16+",
+          "duration": "2h 30m"
+        },
+        "status": "now_showing",
+        "date": "2026-12-23",
+        "available_dates": [
+          "2026-12-23"
+        ],
+        "languages": [
+          {
+            "id": "6QGsW71C3S",
+            "name": "English",
+            "selected": true
+          }
+        ],
+        "filter_groups": [
+          {
+            "name": "Quick Filters",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE3LCJlbmRfaG91ciI6MjQsInZhcmlhbnQiOiJhZnRlciJ9fQ",
+                "name": "After 5 PM",
+                "subtitle": "5 PM To 12 AM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          },
+          {
+            "name": "Format",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiIyZCJ9fQ",
+                "name": "2D"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0NSRUVOX0ZPUk1BVCIsInBhcmFtcyI6eyJmb3JtYXQiOiJpbWF4IDJkIn19",
+                "name": "IMAX 2D"
+              }
+            ]
+          },
+          {
+            "name": "Show Time",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjgsImVuZF9ob3VyIjoxMn19",
+                "name": "Morning",
+                "subtitle": "8 AM To 12 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjEyLCJlbmRfaG91ciI6MTZ9fQ",
+                "name": "Afternoon",
+                "subtitle": "12 PM To 4 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE2LCJlbmRfaG91ciI6MTl9fQ",
+                "name": "Evening",
+                "subtitle": "4 PM To 7 PM"
+              },
+              {
+                "id": "eyJ0eXBlIjoiU0hPV19USU1FIiwicGFyYW1zIjp7InN0YXJ0X2hvdXIiOjE5LCJlbmRfaG91ciI6MjR9fQ",
+                "name": "Night",
+                "subtitle": "7 PM To 12 AM"
+              }
+            ]
+          },
+          {
+            "name": "Price",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjowLCJtYXhfcHJpY2UiOjEwMH19",
+                "name": "₹ 0 - ₹ 100"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoxMDAsIm1heF9wcmljZSI6MjAwfX0",
+                "name": "₹ 100 - ₹ 200"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjoyMDAsIm1heF9wcmljZSI6MzAwfX0",
+                "name": "₹ 200 - ₹ 300"
+              },
+              {
+                "id": "eyJ0eXBlIjoiUFJJQ0UiLCJwYXJhbXMiOnsibWluX3ByaWNlIjozMDAsIm1heF9wcmljZSI6NjAwfX0",
+                "name": "₹ 300 - ₹ 600"
+              }
+            ]
+          },
+          {
+            "name": "Accessibility",
+            "filters": [
+              {
+                "id": "eyJ0eXBlIjoiQUNDRVNTSUJJTElUWSIsInBhcmFtcyI6eyJmZWF0dXJlIjoid2hlZWxjaGFpcl9mcmllbmRseSJ9fQ",
+                "name": "Wheelchair Friendly"
+              }
+            ]
+          }
+        ],
+        "cinemas": [
+          {
+            "id": "1102406",
+            "name": "MK Cinemas Multiplex, Sriperumbudur (Digital Laser | Dolby Atmos | Barco Projectors)",
+            "address": "Survey No. 176/8E, Mambakkam Main road, Mambakkam, SIPCOT Industrial Park Sriperumbudur, Kancheepuram, Tamil Nadu 602106, India",
+            "city": "Chennai",
+            "distance_km": 24,
+            "sessions": [
+              {
+                "id": "35667__1798010100__1503__2454008",
+                "start_time": "2026-12-23T12:45:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 3",
+                "min_price": 210.98,
+                "max_price": 210.98,
+                "available_seats": 289
+              },
+              {
+                "id": "35667__1798020900__1503__2454009",
+                "start_time": "2026-12-23T15:45:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 3",
+                "min_price": 210.98,
+                "max_price": 210.98,
+                "available_seats": 289
+              },
+              {
+                "id": "35667__1798034400__1502__2443400",
+                "start_time": "2026-12-23T19:30:00+05:30",
+                "language": "English",
+                "format": "2D",
+                "screen": "SCREEN 2",
+                "min_price": 210.98,
+                "max_price": 210.98,
+                "available_seats": 128
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

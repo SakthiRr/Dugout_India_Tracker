@@ -1,0 +1,1540 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-23T00:44:26.791797+00:00",
+  "movie": {
+    "id": "207332",
+    "title": "Dune: Part Three"
+  },
+  "city": "Chennai",
+  "date": "2026-12-23",
+  "discovery_summary": {
+    "unique_cinemas": 25,
+    "unique_sessions": 84,
+    "duplicate_session_rows": 0
+  },
+  "queue_summary": {
+    "unique_sessions": 84,
+    "captured": 38,
+    "incoming": 0,
+    "pending_seat_map": 46
+  },
+  "limitations": [
+    "This queue is derived from the supplied discovery response only; it does not prove complete city coverage.",
+    "GitHub Actions does not inherit the authenticated District MCP session and cannot fetch seat maps from it.",
+    "Provider available_seats is a listing-time observation, not a seat-level count or paid-sales figure."
+  ],
+  "sessions": [
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10185",
+      "cinema_name": "AGS Cinemas OMR, Navlur, Chennai",
+      "cinema_address": "",
+      "session_id": "49459",
+      "starts_at": "2026-12-23T13:20:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 1",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 338,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10185",
+      "cinema_name": "AGS Cinemas OMR, Navlur, Chennai",
+      "cinema_address": "",
+      "session_id": "49465",
+      "starts_at": "2026-12-23T16:25:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 2",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 260,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10185",
+      "cinema_name": "AGS Cinemas OMR, Navlur, Chennai",
+      "cinema_address": "",
+      "session_id": "49461",
+      "starts_at": "2026-12-23T19:35:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 1",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 313,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10185",
+      "cinema_name": "AGS Cinemas OMR, Navlur, Chennai",
+      "cinema_address": "",
+      "session_id": "49467",
+      "starts_at": "2026-12-23T22:35:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 2",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 265,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10186",
+      "cinema_name": "AGS Cinemas, Maduravoyal, Chennai",
+      "cinema_address": "",
+      "session_id": "59328",
+      "starts_at": "2026-12-23T13:55:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 2",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 198,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10186",
+      "cinema_name": "AGS Cinemas, Maduravoyal, Chennai",
+      "cinema_address": "",
+      "session_id": "59329",
+      "starts_at": "2026-12-23T16:55:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 2",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 194,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10186",
+      "cinema_name": "AGS Cinemas, Maduravoyal, Chennai",
+      "cinema_address": "",
+      "session_id": "59331",
+      "starts_at": "2026-12-23T23:05:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 2",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 205,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10183",
+      "cinema_name": "AGS Cinemas, T. Nagar, Chennai",
+      "cinema_address": "",
+      "session_id": "48415",
+      "starts_at": "2026-12-23T13:45:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 3",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 164,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10183",
+      "cinema_name": "AGS Cinemas, T. Nagar, Chennai",
+      "cinema_address": "",
+      "session_id": "48416",
+      "starts_at": "2026-12-23T16:45:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 3",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 166,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10183",
+      "cinema_name": "AGS Cinemas, T. Nagar, Chennai",
+      "cinema_address": "",
+      "session_id": "48418",
+      "starts_at": "2026-12-23T22:45:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 3",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 175,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10184",
+      "cinema_name": "AGS Cinemas, Villivakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "59118",
+      "starts_at": "2026-12-23T13:35:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 3",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 183,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10184",
+      "cinema_name": "AGS Cinemas, Villivakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "59119",
+      "starts_at": "2026-12-23T16:45:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 3",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 162,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10184",
+      "cinema_name": "AGS Cinemas, Villivakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "59120",
+      "starts_at": "2026-12-23T19:50:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 3",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 166,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "10184",
+      "cinema_name": "AGS Cinemas, Villivakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "59121",
+      "starts_at": "2026-12-23T22:55:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 3",
+      "min_price": 60,
+      "max_price": 210,
+      "available_seats_reported": 167,
+      "discovered_by": [
+        "AGS"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "9505",
+      "cinema_name": "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "18100",
+      "starts_at": "2026-12-23T13:00:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI05",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 138,
+      "discovered_by": [
+        "Cinepolis"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "9505",
+      "cinema_name": "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "18101",
+      "starts_at": "2026-12-23T16:15:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI05",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 143,
+      "discovered_by": [
+        "Cinepolis"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "9505",
+      "cinema_name": "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "18102",
+      "starts_at": "2026-12-23T19:30:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI05",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 133,
+      "discovered_by": [
+        "Cinepolis"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "9505",
+      "cinema_name": "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "18103",
+      "starts_at": "2026-12-23T22:45:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI05",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 142,
+      "discovered_by": [
+        "Cinepolis"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022257",
+      "cinema_name": "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+      "cinema_address": "",
+      "session_id": "37888",
+      "starts_at": "2026-12-23T12:35:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 4 STREAK",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 214,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022257",
+      "cinema_name": "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+      "cinema_address": "",
+      "session_id": "37865",
+      "starts_at": "2026-12-23T15:30:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 7 CARVE",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 52,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022257",
+      "cinema_name": "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+      "cinema_address": "",
+      "session_id": "37890",
+      "starts_at": "2026-12-23T18:50:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 4 STREAK",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 193,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022257",
+      "cinema_name": "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+      "cinema_address": "",
+      "session_id": "37918",
+      "starts_at": "2026-12-23T22:40:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 2 WEAVE",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 66,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020774",
+      "cinema_name": "INOX Chennai Citi Centre, Mylapore, Chennai",
+      "cinema_address": "",
+      "session_id": "82598",
+      "starts_at": "2026-12-23T19:15:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 2",
+      "min_price": 66.74,
+      "max_price": 210.98,
+      "available_seats_reported": 148,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020773",
+      "cinema_name": "INOX National, Virugambakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "107445",
+      "starts_at": "2026-12-23T12:20:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 5",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 171,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020773",
+      "cinema_name": "INOX National, Virugambakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "107446",
+      "starts_at": "2026-12-23T15:50:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 5",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 172,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020773",
+      "cinema_name": "INOX National, Virugambakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "107447",
+      "starts_at": "2026-12-23T19:15:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 5",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 170,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020773",
+      "cinema_name": "INOX National, Virugambakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "107448",
+      "starts_at": "2026-12-23T22:35:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 5",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 168,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020779",
+      "cinema_name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "cinema_address": "",
+      "session_id": "71218",
+      "starts_at": "2026-12-23T09:30:00+05:30",
+      "language": "English",
+      "format": "IMAX 2D",
+      "screen": "SCREEN 1",
+      "min_price": 508,
+      "max_price": 508,
+      "available_seats_reported": 177,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020779",
+      "cinema_name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "cinema_address": "",
+      "session_id": "71205",
+      "starts_at": "2026-12-23T12:45:00+05:30",
+      "language": "English",
+      "format": "IMAX 2D",
+      "screen": "SCREEN 1",
+      "min_price": 508,
+      "max_price": 508,
+      "available_seats_reported": 134,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020779",
+      "cinema_name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "cinema_address": "",
+      "session_id": "71206",
+      "starts_at": "2026-12-23T16:05:00+05:30",
+      "language": "English",
+      "format": "IMAX 2D",
+      "screen": "SCREEN 1",
+      "min_price": 508,
+      "max_price": 508,
+      "available_seats_reported": 105,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020779",
+      "cinema_name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "cinema_address": "",
+      "session_id": "71207",
+      "starts_at": "2026-12-23T19:25:00+05:30",
+      "language": "English",
+      "format": "IMAX 2D",
+      "screen": "SCREEN 1",
+      "min_price": 508.34,
+      "max_price": 508.34,
+      "available_seats_reported": 117,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020779",
+      "cinema_name": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+      "cinema_address": "",
+      "session_id": "71208",
+      "starts_at": "2026-12-23T22:45:00+05:30",
+      "language": "English",
+      "format": "IMAX 2D",
+      "screen": "SCREEN 1",
+      "min_price": 508.34,
+      "max_price": 508.34,
+      "available_seats_reported": 121,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020778",
+      "cinema_name": "INOX The Marina Mall OMR, Egatoor, Chennai",
+      "cinema_address": "",
+      "session_id": "94592",
+      "starts_at": "2026-12-23T12:15:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 8",
+      "min_price": 66.74,
+      "max_price": 210.98,
+      "available_seats_reported": 100,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020778",
+      "cinema_name": "INOX The Marina Mall OMR, Egatoor, Chennai",
+      "cinema_address": "",
+      "session_id": "94555",
+      "starts_at": "2026-12-23T16:50:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 5",
+      "min_price": 66.74,
+      "max_price": 210.98,
+      "available_seats_reported": 92,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1020778",
+      "cinema_name": "INOX The Marina Mall OMR, Egatoor, Chennai",
+      "cinema_address": "",
+      "session_id": "94556",
+      "starts_at": "2026-12-23T20:15:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 5",
+      "min_price": 66.74,
+      "max_price": 210.98,
+      "available_seats_reported": 115,
+      "discovered_by": [
+        "INOX"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1102406",
+      "cinema_name": "MK Cinemas Multiplex, Sriperumbudur (Digital Laser | Dolby Atmos | Barco Projectors)",
+      "cinema_address": "",
+      "session_id": "35667__1798010100__1503__2454008",
+      "starts_at": "2026-12-23T12:45:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 3",
+      "min_price": 210.98,
+      "max_price": 210.98,
+      "available_seats_reported": 289,
+      "discovered_by": [
+        "MK Cinemas"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1102406",
+      "cinema_name": "MK Cinemas Multiplex, Sriperumbudur (Digital Laser | Dolby Atmos | Barco Projectors)",
+      "cinema_address": "",
+      "session_id": "35667__1798020900__1503__2454009",
+      "starts_at": "2026-12-23T15:45:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 3",
+      "min_price": 210.98,
+      "max_price": 210.98,
+      "available_seats_reported": 289,
+      "discovered_by": [
+        "MK Cinemas"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1102406",
+      "cinema_name": "MK Cinemas Multiplex, Sriperumbudur (Digital Laser | Dolby Atmos | Barco Projectors)",
+      "cinema_address": "",
+      "session_id": "35667__1798034400__1502__2443400",
+      "starts_at": "2026-12-23T19:30:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 2",
+      "min_price": 210.98,
+      "max_price": 210.98,
+      "available_seats_reported": 128,
+      "discovered_by": [
+        "MK Cinemas"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1030432",
+      "cinema_name": "Miraj Cinemas : Sekaran Mall, Perrumbakkam",
+      "cinema_address": "",
+      "session_id": "17848",
+      "starts_at": "2026-12-23T15:55:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 4",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 100,
+      "discovered_by": [
+        "Miraj"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1030432",
+      "cinema_name": "Miraj Cinemas : Sekaran Mall, Perrumbakkam",
+      "cinema_address": "",
+      "session_id": "17849",
+      "starts_at": "2026-12-23T19:10:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 4",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 100,
+      "discovered_by": [
+        "Miraj"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1030432",
+      "cinema_name": "Miraj Cinemas : Sekaran Mall, Perrumbakkam",
+      "cinema_address": "",
+      "session_id": "17850",
+      "starts_at": "2026-12-23T22:30:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 4",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 100,
+      "discovered_by": [
+        "Miraj"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1042465",
+      "cinema_name": "Murugan Cinemas PLF 4K, Ambattur, Chennai",
+      "cinema_address": "",
+      "session_id": "35667__1798006200__1663__135486",
+      "starts_at": "2026-12-23T11:40:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SAKTHI MURUGAN A/C 4K DOLBY ATMOS",
+      "min_price": 130,
+      "max_price": 130,
+      "available_seats_reported": 62,
+      "discovered_by": [
+        "Murugan"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022289",
+      "cinema_name": "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+      "cinema_address": "",
+      "session_id": "24201",
+      "starts_at": "2026-12-23T12:00:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 05",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 132,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022289",
+      "cinema_name": "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+      "cinema_address": "",
+      "session_id": "24202",
+      "starts_at": "2026-12-23T15:25:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 05",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 139,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022289",
+      "cinema_name": "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+      "cinema_address": "",
+      "session_id": "24203",
+      "starts_at": "2026-12-23T18:50:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 05",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 146,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022289",
+      "cinema_name": "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+      "cinema_address": "",
+      "session_id": "24204",
+      "starts_at": "2026-12-23T22:15:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 05",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 152,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022258",
+      "cinema_name": "PVR Ampa Skywalk Mall, Aminjikarai, Chennai",
+      "cinema_address": "",
+      "session_id": "35601",
+      "starts_at": "2026-12-23T15:55:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 05",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 225,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022258",
+      "cinema_name": "PVR Ampa Skywalk Mall, Aminjikarai, Chennai",
+      "cinema_address": "",
+      "session_id": "35574",
+      "starts_at": "2026-12-23T18:45:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 02",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 151,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022258",
+      "cinema_name": "PVR Ampa Skywalk Mall, Aminjikarai, Chennai",
+      "cinema_address": "",
+      "session_id": "35603",
+      "starts_at": "2026-12-23T22:20:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 05",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 227,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022276",
+      "cinema_name": "PVR Grand Galada Mall, Pallavaram, Chennai",
+      "cinema_address": "",
+      "session_id": "25092",
+      "starts_at": "2026-12-23T12:30:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 03",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 170,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022276",
+      "cinema_name": "PVR Grand Galada Mall, Pallavaram, Chennai",
+      "cinema_address": "",
+      "session_id": "25093",
+      "starts_at": "2026-12-23T15:55:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 03",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 159,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022276",
+      "cinema_name": "PVR Grand Galada Mall, Pallavaram, Chennai",
+      "cinema_address": "",
+      "session_id": "25094",
+      "starts_at": "2026-12-23T19:25:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 03",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 170,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022276",
+      "cinema_name": "PVR Grand Galada Mall, Pallavaram, Chennai",
+      "cinema_address": "",
+      "session_id": "25095",
+      "starts_at": "2026-12-23T22:50:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 03",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 164,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022271",
+      "cinema_name": "PVR Grand Mall, Velachery, Chennai",
+      "cinema_address": "",
+      "session_id": "24820",
+      "starts_at": "2026-12-23T12:00:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 01",
+      "min_price": 66.74,
+      "max_price": 210.98,
+      "available_seats_reported": 169,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022271",
+      "cinema_name": "PVR Grand Mall, Velachery, Chennai",
+      "cinema_address": "",
+      "session_id": "24821",
+      "starts_at": "2026-12-23T15:20:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 01",
+      "min_price": 66.74,
+      "max_price": 210.98,
+      "available_seats_reported": 170,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022271",
+      "cinema_name": "PVR Grand Mall, Velachery, Chennai",
+      "cinema_address": "",
+      "session_id": "24822",
+      "starts_at": "2026-12-23T18:40:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 01",
+      "min_price": 66.74,
+      "max_price": 210.98,
+      "available_seats_reported": 185,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022271",
+      "cinema_name": "PVR Grand Mall, Velachery, Chennai",
+      "cinema_address": "",
+      "session_id": "24823",
+      "starts_at": "2026-12-23T22:00:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 01",
+      "min_price": 66.74,
+      "max_price": 210.98,
+      "available_seats_reported": 183,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022292",
+      "cinema_name": "PVR Heritage RSL, ECR, Chennai",
+      "cinema_address": "",
+      "session_id": "48057",
+      "starts_at": "2026-12-23T12:10:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 02",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 137,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022292",
+      "cinema_name": "PVR Heritage RSL, ECR, Chennai",
+      "cinema_address": "",
+      "session_id": "48058",
+      "starts_at": "2026-12-23T15:30:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 02",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 139,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022292",
+      "cinema_name": "PVR Heritage RSL, ECR, Chennai",
+      "cinema_address": "",
+      "session_id": "48059",
+      "starts_at": "2026-12-23T18:50:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 02",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 130,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022292",
+      "cinema_name": "PVR Heritage RSL, ECR, Chennai",
+      "cinema_address": "",
+      "session_id": "48060",
+      "starts_at": "2026-12-23T22:10:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 02",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 139,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022274",
+      "cinema_name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "cinema_address": "",
+      "session_id": "42722",
+      "starts_at": "2026-12-23T09:40:00+05:30",
+      "language": "English",
+      "format": "IMAX 2D",
+      "screen": "AUDI 5",
+      "min_price": 508.34,
+      "max_price": 508.34,
+      "available_seats_reported": 147,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022274",
+      "cinema_name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "cinema_address": "",
+      "session_id": "42723",
+      "starts_at": "2026-12-23T13:05:00+05:30",
+      "language": "English",
+      "format": "IMAX 2D",
+      "screen": "AUDI 5",
+      "min_price": 508.34,
+      "max_price": 508.34,
+      "available_seats_reported": 117,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022274",
+      "cinema_name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "cinema_address": "",
+      "session_id": "42724",
+      "starts_at": "2026-12-23T16:30:00+05:30",
+      "language": "English",
+      "format": "IMAX 2D",
+      "screen": "AUDI 5",
+      "min_price": 508.34,
+      "max_price": 508.34,
+      "available_seats_reported": 104,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022274",
+      "cinema_name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "cinema_address": "",
+      "session_id": "42725",
+      "starts_at": "2026-12-23T19:45:00+05:30",
+      "language": "English",
+      "format": "IMAX 2D",
+      "screen": "AUDI 5",
+      "min_price": 508.34,
+      "max_price": 508.34,
+      "available_seats_reported": 97,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022274",
+      "cinema_name": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+      "cinema_address": "",
+      "session_id": "42726",
+      "starts_at": "2026-12-23T23:00:00+05:30",
+      "language": "English",
+      "format": "IMAX 2D",
+      "screen": "AUDI 5",
+      "min_price": 508.34,
+      "max_price": 508.34,
+      "available_seats_reported": 126,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022266",
+      "cinema_name": "PVR Perambur Spectrum Mall, Perambur, Chennai",
+      "cinema_address": "",
+      "session_id": "27542",
+      "starts_at": "2026-12-23T12:35:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 4",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 244,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022266",
+      "cinema_name": "PVR Perambur Spectrum Mall, Perambur, Chennai",
+      "cinema_address": "",
+      "session_id": "27543",
+      "starts_at": "2026-12-23T15:55:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 4",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 239,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022266",
+      "cinema_name": "PVR Perambur Spectrum Mall, Perambur, Chennai",
+      "cinema_address": "",
+      "session_id": "27544",
+      "starts_at": "2026-12-23T19:20:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 4",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 238,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022266",
+      "cinema_name": "PVR Perambur Spectrum Mall, Perambur, Chennai",
+      "cinema_address": "",
+      "session_id": "27545",
+      "starts_at": "2026-12-23T22:40:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 4",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 248,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022244",
+      "cinema_name": "PVR Sathyam, Royapettah, Chennai",
+      "cinema_address": "",
+      "session_id": "30843",
+      "starts_at": "2026-12-23T12:50:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SEASONS",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 224,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022244",
+      "cinema_name": "PVR Sathyam, Royapettah, Chennai",
+      "cinema_address": "",
+      "session_id": "30854",
+      "starts_at": "2026-12-23T16:25:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SERENE",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 240,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022244",
+      "cinema_name": "PVR Sathyam, Royapettah, Chennai",
+      "cinema_address": "",
+      "session_id": "30845",
+      "starts_at": "2026-12-23T19:20:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SEASONS",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 219,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022244",
+      "cinema_name": "PVR Sathyam, Royapettah, Chennai",
+      "cinema_address": "",
+      "session_id": "30856",
+      "starts_at": "2026-12-23T22:50:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SERENE",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 255,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022304",
+      "cinema_name": "PVR VR Mall, Anna Nagar, Chennai",
+      "cinema_address": "",
+      "session_id": "50073",
+      "starts_at": "2026-12-23T12:55:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 04",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 242,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022304",
+      "cinema_name": "PVR VR Mall, Anna Nagar, Chennai",
+      "cinema_address": "",
+      "session_id": "50074",
+      "starts_at": "2026-12-23T16:15:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 04",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 260,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022304",
+      "cinema_name": "PVR VR Mall, Anna Nagar, Chennai",
+      "cinema_address": "",
+      "session_id": "50075",
+      "starts_at": "2026-12-23T19:35:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 04",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 228,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1022304",
+      "cinema_name": "PVR VR Mall, Anna Nagar, Chennai",
+      "cinema_address": "",
+      "session_id": "50076",
+      "starts_at": "2026-12-23T22:55:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 04",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 336,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1102631",
+      "cinema_name": "PVR XB Mall, Velachery",
+      "cinema_address": "",
+      "session_id": "103",
+      "starts_at": "2026-12-23T12:55:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 2",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 117,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1102631",
+      "cinema_name": "PVR XB Mall, Velachery",
+      "cinema_address": "",
+      "session_id": "104",
+      "starts_at": "2026-12-23T16:05:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 2",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 119,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "pending_seat_map"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1102631",
+      "cinema_name": "PVR XB Mall, Velachery",
+      "cinema_address": "",
+      "session_id": "105",
+      "starts_at": "2026-12-23T19:15:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 2",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 120,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1102631",
+      "cinema_name": "PVR XB Mall, Velachery",
+      "cinema_address": "",
+      "session_id": "106",
+      "starts_at": "2026-12-23T22:25:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 2",
+      "min_price": 61.74,
+      "max_price": 210.98,
+      "available_seats_reported": 122,
+      "discovered_by": [
+        "PVR"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1102122",
+      "cinema_name": "Seven Screen's Cinemas, Kilambakkam, Chennai",
+      "cinema_address": "",
+      "session_id": "35483__1798032600__4__12681",
+      "starts_at": "2026-12-23T19:00:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "SCREEN 4",
+      "min_price": 210.98,
+      "max_price": 210.98,
+      "available_seats_reported": 157,
+      "discovered_by": [
+        "Seven Screen"
+      ],
+      "collection_status": "captured"
+    },
+    {
+      "date": "2026-12-23",
+      "cinema_id": "1037507",
+      "cinema_name": "Varadaraja Cinemas 4K RGB Laser Dolby Atmos, Chennai",
+      "cinema_address": "",
+      "session_id": "35483__1798033200__14__13046",
+      "starts_at": "2026-12-23T19:10:00+05:30",
+      "language": "English",
+      "format": "2D",
+      "screen": "AUDI 3",
+      "min_price": 130,
+      "max_price": 130,
+      "available_seats_reported": 98,
+      "discovered_by": [
+        "Varadaraja"
+      ],
+      "collection_status": "captured"
+    }
+  ]
+}

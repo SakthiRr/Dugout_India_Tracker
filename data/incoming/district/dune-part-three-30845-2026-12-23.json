@@ -1,0 +1,2192 @@
+{
+  "show": {
+    "movie": "Dune: Part Three",
+    "city": "Chennai",
+    "venue": "PVR Sathyam, Royapettah, Chennai",
+    "starts_at": "2026-12-23T19:20:00+05:30",
+    "screen": "SEASONS",
+    "format": "2D",
+    "language": "English",
+    "platform": "district"
+  },
+  "seat_map": {
+    "platform": "district",
+    "show_id": "30845",
+    "fetched_at": "2026-12-23T00:20:53.320Z",
+    "areas": [
+      {
+        "area_code": "EL",
+        "area_num": "1",
+        "name": "ELITE",
+        "price": 210.98,
+        "ticket_type": "30845_EL",
+        "available_count": 191,
+        "total_count": 234
+      },
+      {
+        "area_code": "BU",
+        "area_num": "2",
+        "name": "BUDGET",
+        "price": 61.74,
+        "ticket_type": "30845_BU",
+        "available_count": 21,
+        "total_count": 26
+      }
+    ],
+    "rows": [
+      {
+        "label": "A",
+        "seats": [
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "20",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "19",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "seats": [
+          {
+            "number": "19",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "20",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "seats": [
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "20",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "19",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "seats": [
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "20",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "19",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "seats": [
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "20",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "19",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "seats": [
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "wheelchair_companion",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "wheelchair",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "wheelchair_companion",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "wheelchair",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "G",
+        "seats": [
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "wheelchair",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "wheelchair_companion",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "wheelchair",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "H",
+        "seats": [
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "20",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "19",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "I",
+        "seats": [
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "20",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "19",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "J",
+        "seats": [
+          {
+            "number": "20",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "19",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "K",
+        "seats": [
+          {
+            "number": "20",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "19",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "L",
+        "seats": [
+          {
+            "number": "18",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "EL",
+            "area_name": "ELITE",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "M",
+        "seats": [
+          {
+            "number": "14",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "sold",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "sold",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "sold",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "sold",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "sold",
+            "price": 61.74,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "N",
+        "seats": [
+          {
+            "number": "12",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "BU",
+            "area_name": "BUDGET",
+            "status": "available",
+            "price": 61.74,
+            "seat_type": ""
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "Captured through read-only District MCP. Provider 'sold' means booked or held; payment is not independently verified."
+    ]
+  }
+}

@@ -69,5 +69,26 @@ class SessionRegistryTests(unittest.TestCase):
             self.assertTrue((root / "data/registry/district/summary.json").exists())
 
 
+    def test_past_show_is_marked_expired_not_pending(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "discovery.json"
+            path.write_text(json.dumps({"movie":{"id":"m"},"date":"2020-01-01",
+                "sessions":[{"cinema_id":"c1","session":{"id":"s1",
+                  "start_time":"2020-01-01T10:00:00+05:30"}}]}))
+            records, summary = build_registry([path], repo_root=root)
+            self.assertEqual(records[0]["collection_status"], "expired")
+            self.assertEqual(summary["expired"], 1)
+
+    def test_cinema_address_is_enriched_from_cinema_directory(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "discovery.json"
+            path.write_text(json.dumps({"movie":{"id":"m"},"date":"2026-12-24",
+                "sessions":[{"cinema_id":"c1","cinema_name":"Cinema","session":{"id":"s1"}}],
+                "cinemas":[{"id":"c1","name":"Cinema","address":"Main Road"}]}))
+            records, _ = build_registry([path], repo_root=root)
+            self.assertEqual(records[0]["cinema_address"], "Main Road")
+
 if __name__ == "__main__":
     unittest.main()

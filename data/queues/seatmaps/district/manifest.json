@@ -1,0 +1,8 @@
+{
+  "generated_at": "2026-12-23T17:52:32.885044+00:00",
+  "eligible_sessions": 0,
+  "batch_size": 50,
+  "batch_count": 0,
+  "batches": [],
+  "note": "Planning output only; seat maps are not fetched by this workflow."
+}

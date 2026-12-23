@@ -1,0 +1,4280 @@
+{
+  "areas": [
+    {
+      "area_code": "SL",
+      "area_num": "1",
+      "available_count": 171,
+      "name": "SILVER",
+      "price": 210.98,
+      "ticket_type": "107445_SL",
+      "total_count": 177
+    },
+    {
+      "area_code": "PR",
+      "area_num": "2",
+      "available_count": 0,
+      "name": "PREMIERE",
+      "price": 61.74,
+      "ticket_type": "107445_PR",
+      "total_count": 20
+    }
+  ],
+  "captured_at": "2026-12-23T00:48:37.810Z",
+  "platform": "district",
+  "provenance": {
+    "authorisation_verified_by_importer": false,
+    "import_mode": "offline_json",
+    "source_note": "Read-only District MCP capture"
+  },
+  "raw_source_payload": {
+    "areas": [
+      {
+        "area_code": "SL",
+        "area_num": "1",
+        "available_count": 171,
+        "name": "SILVER",
+        "price": 210.98,
+        "ticket_type": "107445_SL",
+        "total_count": 177
+      },
+      {
+        "area_code": "PR",
+        "area_num": "2",
+        "available_count": 0,
+        "name": "PREMIERE",
+        "price": 61.74,
+        "ticket_type": "107445_PR",
+        "total_count": 20
+      }
+    ],
+    "fetched_at": "2026-12-23T00:48:37.810Z",
+    "platform": "district",
+    "rows": [
+      {
+        "label": "L",
+        "seats": [
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "12",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "11",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "21",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "K",
+        "seats": [
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "21",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          }
+        ]
+      },
+      {
+        "label": "J",
+        "seats": [
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "21",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "I",
+        "seats": [
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "21",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "H",
+        "seats": [
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "21",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "sold"
+          }
+        ]
+      },
+      {
+        "label": "G",
+        "seats": [
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "21",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "seats": [
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "21",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "5",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "4",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "3",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "2",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "1",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "seats": [
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "21",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "seats": [
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "21",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "seats": [
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "21",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "20",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "19",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "18",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "17",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "16",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "15",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "14",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "13",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "10",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "9",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "8",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "7",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          },
+          {
+            "area_code": "SL",
+            "area_name": "SILVER",
+            "area_num": "1",
+            "number": "6",
+            "price": 210.98,
+            "seat_type": "",
+            "status": "available"
+          }
+        ]
+      },
+      {
+        "label": "A",
+        "seats": [
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "20",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "19",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "18",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "17",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "16",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "15",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "14",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "13",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "12",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "11",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "10",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "9",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "8",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "7",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "6",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "5",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "4",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "3",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "2",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          },
+          {
+            "area_code": "PR",
+            "area_name": "PREMIERE",
+            "area_num": "2",
+            "number": "1",
+            "price": 61.74,
+            "seat_type": "",
+            "status": "sold"
+          }
+        ]
+      }
+    ],
+    "show_id": "107445",
+    "warnings": [
+      "Captured through read-only District MCP. Provider status 'sold' means booked or held; payment is not independently verified."
+    ]
+  },
+  "schema_version": 2,
+  "seats": {
+    "PR|A|1": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "1",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|10": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "10",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|11": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "11",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|12": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "12",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|13": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "13",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|14": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "14",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|15": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "15",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|16": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "16",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|17": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "17",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|18": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "18",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|19": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "19",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|2": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "2",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|20": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "20",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|3": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "3",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|4": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "4",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|5": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "5",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|6": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "6",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|7": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "7",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|8": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "8",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "PR|A|9": {
+      "area_code": "PR",
+      "area_name": "PREMIERE",
+      "availability": "unavailable",
+      "number": "9",
+      "price": 61.74,
+      "row": "A",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|10": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|13": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|14": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|15": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|16": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|17": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|18": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|19": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|20": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|21": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "21",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|6": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|7": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|8": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|C|9": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "C",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|10": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|13": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|14": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|15": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|16": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|17": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|18": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|19": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|20": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|21": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "21",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|6": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|7": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|8": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|D|9": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "D",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|10": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|13": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|14": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|15": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|16": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|17": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|18": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|19": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|20": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|21": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "21",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|6": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|7": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|8": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|E|9": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "E",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|1": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|10": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|13": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|14": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|15": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|16": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|17": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|18": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|19": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|2": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|20": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|21": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "21",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|3": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|4": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|5": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|6": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|7": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|8": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|F|9": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "F",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|1": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|10": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|13": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|14": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|15": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|16": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|17": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|18": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|19": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|2": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|20": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|21": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "21",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|3": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|4": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|5": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|6": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|7": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|8": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|G|9": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "G",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|1": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|10": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "unavailable",
+      "number": "10",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|13": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|14": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|15": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|16": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|17": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|18": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|19": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|2": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|20": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|21": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "21",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|3": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|4": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|5": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|6": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|7": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|8": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|H|9": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "H",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|1": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|10": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|13": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|14": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|15": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|16": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|17": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|18": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|19": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|2": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|20": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|21": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "21",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|3": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|4": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|5": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|6": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|7": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|8": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|I|9": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "I",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|1": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|10": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|13": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|14": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|15": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|16": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|17": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|18": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|19": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|2": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|20": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|21": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "21",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|3": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|4": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|5": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|6": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|7": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|8": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|J|9": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "J",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|1": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|10": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|13": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|14": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|15": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|16": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|17": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "unavailable",
+      "number": "17",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|18": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "unavailable",
+      "number": "18",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|19": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "unavailable",
+      "number": "19",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|2": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|20": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "unavailable",
+      "number": "20",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|21": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "unavailable",
+      "number": "21",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "sold",
+      "status": "booked",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|3": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|4": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|5": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|6": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|7": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|8": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|K|9": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "K",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|1": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "1",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|10": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "10",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|11": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "11",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|12": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "12",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|13": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "13",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|14": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "14",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|15": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "15",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|16": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "16",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|17": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "17",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|18": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "18",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|19": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "19",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|2": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "2",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|20": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "20",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|21": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "21",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|3": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "3",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|4": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "4",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|5": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "5",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|6": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "6",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|7": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "7",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|8": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "8",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    },
+    "SL|L|9": {
+      "area_code": "SL",
+      "area_name": "SILVER",
+      "availability": "available",
+      "number": "9",
+      "price": 210.98,
+      "row": "L",
+      "seat_type": "",
+      "source_status": "available",
+      "status": "available",
+      "status_evidence": "explicit_source_label"
+    }
+  },
+  "show": {
+    "city": "Chennai",
+    "format": "2D",
+    "movie": "Dune: Part Three",
+    "screen": "SCREEN 5",
+    "starts_at": "2026-12-23T06:50:00.000Z",
+    "venue": "INOX National, Virugambakkam, Chennai"
+  },
+  "show_id": "107445",
+  "source": "seatfinder-adapted",
+  "summary": {
+    "available": 171,
+    "counts_reconcile_to_total": true,
+    "currency": "INR",
+    "paid_sales_verified": false,
+    "source_status_counts": {
+      "available": 171,
+      "booked": 26
+    },
+    "total_seats": 197,
+    "unavailable": 26,
+    "unavailable_pct": 13.2
+  },
+  "warnings": [
+    "Captured through read-only District MCP. Provider status 'sold' means booked or held; payment is not independently verified."
+  ]
+}

@@ -1,13 +1,14 @@
 {
   "captured": 49,
-  "generated_at": "2026-12-23T17:50:28.648628+00:00",
+  "expired": 35,
+  "generated_at": "2026-12-23T17:51:52.326090+00:00",
   "incoming": 0,
   "limitations": [
     "Coverage is limited to supplied discovery exports.",
     "A discovered session does not guarantee a seat map is available.",
     "Provider booked/sold states are not verified paid transactions."
   ],
-  "pending_seat_map": 35,
+  "pending_seat_map": 0,
   "source_files": 1,
   "unique_cinemas": 25,
   "unique_movies": 1,

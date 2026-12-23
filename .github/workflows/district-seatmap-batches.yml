@@ -1,4 +1,5 @@
 name: Plan Seat-map Collection Batches
+# Triggered by registry updates; this workflow plans work only and never calls providers.
 
 on:
   push:

@@ -22,6 +22,7 @@ def build_registry(files, repo_root="."):
     root = Path(repo_root)
     unique = {}
     source_count = 0
+    cinema_details = {}
     for raw in sorted((Path(x) for x in files), key=str):
         path = raw if raw.is_absolute() else root / raw
         if not path.is_file():
@@ -37,6 +38,10 @@ def build_registry(files, repo_root="."):
         if not movie_id or not show_date:
             raise ValueError(f"Discovery file requires movie.id and date: {path}")
         platform = str(payload.get("platform") or payload.get("source") or "district").lower()
+        for cinema in payload.get("cinemas", []):
+            cid = str(cinema.get("id") or "")
+            if cid:
+                cinema_details[(platform, cid)] = cinema
         for row in _rows(payload):
             session = row.get("session") if isinstance(row.get("session"), dict) else row
             cinema_id = str(row.get("cinema_id") or (row.get("cinema") or {}).get("id") or "").strip()
@@ -44,6 +49,7 @@ def build_registry(files, repo_root="."):
             if not cinema_id or not session_id:
                 continue
             key = (platform, movie_id, show_date, cinema_id, session_id)
+            details = cinema_details.get((platform, cinema_id), {})
             if key not in unique:
                 unique[key] = {
                     "platform": platform, "movie_id": movie_id,
@@ -51,7 +57,7 @@ def build_registry(files, repo_root="."):
                     "show_date": show_date, "city": str(payload.get("city") or ""),
                     "cinema_id": cinema_id,
                     "cinema_name": str(row.get("cinema_name") or row.get("venue") or ""),
-                    "cinema_address": str(row.get("cinema_address") or row.get("address") or ""),
+                    "cinema_address": str(row.get("cinema_address") or row.get("address") or details.get("address") or ""),
                     "session_id": session_id,
                     "starts_at": str(session.get("start_time") or session.get("starts_at") or ""),
                     "language": str(session.get("language") or ""),
@@ -70,7 +76,7 @@ def build_registry(files, repo_root="."):
                 item["source_files"].append(source_name)
             for field, value in (
                 ("cinema_name", row.get("cinema_name") or row.get("venue")),
-                ("cinema_address", row.get("cinema_address") or row.get("address")),
+                ("cinema_address", row.get("cinema_address") or row.get("address") or details.get("address")),
                 ("starts_at", session.get("start_time") or session.get("starts_at")),
                 ("language", session.get("language")), ("format", session.get("format")),
                 ("screen", session.get("screen")), ("min_price", session.get("min_price")),
@@ -93,13 +99,22 @@ def build_registry(files, repo_root="."):
             if sid:
                 incoming[sid].add(str((capture.get("show") or {}).get("venue") or ""))
 
+    now = datetime.now(timezone.utc)
     records = list(unique.values())
     for item in records:
         sid = item["session_id"]
         snapshot_dir = root / "data/snapshots/district" / sid
         has_snapshot = snapshot_dir.exists() and any(snapshot_dir.glob("*.json"))
+        try:
+            starts = datetime.fromisoformat(item["starts_at"].replace("Z", "+00:00"))
+            expired = starts.tzinfo is not None and starts <= now
+        except (TypeError, ValueError):
+            expired = False
         item["collection_status"] = (
-            "captured" if has_snapshot else "incoming" if incoming.get(sid) else "pending_seat_map"
+            "captured" if has_snapshot else
+            "incoming" if incoming.get(sid) else
+            "expired" if expired else
+            "pending_seat_map"
         )
     records.sort(key=lambda x: (x["platform"], x["movie_id"], x["show_date"],
                                 x["city"], x["cinema_name"], x["starts_at"], x["session_id"]))
@@ -111,6 +126,7 @@ def build_registry(files, repo_root="."):
         "captured": sum(x["collection_status"] == "captured" for x in records),
         "incoming": sum(x["collection_status"] == "incoming" for x in records),
         "pending_seat_map": sum(x["collection_status"] == "pending_seat_map" for x in records),
+        "expired": sum(x["collection_status"] == "expired" for x in records),
         "limitations": ["Coverage is limited to supplied discovery exports.",
                         "A discovered session does not guarantee a seat map is available.",
                         "Provider booked/sold states are not verified paid transactions."]

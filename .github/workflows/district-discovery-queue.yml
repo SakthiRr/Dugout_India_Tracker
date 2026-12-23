@@ -1,4 +1,5 @@
 name: District Discovery to Seat-map Queue
+run-name: Build District queue on ${{ github.ref_name }}
 
 on:
   push:

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T16:28:05.062185+00:00",
+  "generated_at": "2026-12-23T17:53:38.226354+00:00",
   "movie": {
     "id": "207332",
     "title": "Dune: Part Three"
@@ -14,8 +14,8 @@
   },
   "queue_summary": {
     "unique_sessions": 84,
-    "captured": 44,
-    "incoming": 5,
+    "captured": 49,
+    "incoming": 0,
     "pending_seat_map": 35
   },
   "limitations": [
@@ -526,7 +526,7 @@
       "discovered_by": [
         "INOX"
       ],
-      "collection_status": "incoming"
+      "collection_status": "captured"
     },
     {
       "date": "2026-12-23",
@@ -796,7 +796,7 @@
       "discovered_by": [
         "PVR"
       ],
-      "collection_status": "incoming"
+      "collection_status": "captured"
     },
     {
       "date": "2026-12-23",
@@ -994,7 +994,7 @@
       "discovered_by": [
         "PVR"
       ],
-      "collection_status": "incoming"
+      "collection_status": "captured"
     },
     {
       "date": "2026-12-23",
@@ -1066,7 +1066,7 @@
       "discovered_by": [
         "PVR"
       ],
-      "collection_status": "incoming"
+      "collection_status": "captured"
     },
     {
       "date": "2026-12-23",
@@ -1138,7 +1138,7 @@
       "discovered_by": [
         "PVR"
       ],
-      "collection_status": "incoming"
+      "collection_status": "captured"
     },
     {
       "date": "2026-12-23",

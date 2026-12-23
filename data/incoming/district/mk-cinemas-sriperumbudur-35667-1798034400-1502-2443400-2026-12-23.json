@@ -1,0 +1,1261 @@
+{
+  "show": {
+    "movie": "Dune: Part Three",
+    "city": "Chennai",
+    "venue": "MK Cinemas Multiplex, Sriperumbudur (Digital Laser | Dolby Atmos | Barco Projectors)",
+    "starts_at": "2026-12-23T19:30:00+05:30",
+    "screen": "SCREEN 2",
+    "format": "2D",
+    "language": "English",
+    "platform": "district"
+  },
+  "seat_map": {
+    "platform": "district",
+    "show_id": "35667__1798034400__1502__2443400",
+    "fetched_at": "2026-12-23T00:32:23.709Z",
+    "areas": [
+      {
+        "area_code": "2794",
+        "area_num": "1",
+        "name": "PLATNIUM",
+        "price": 210.98,
+        "ticket_type": "35667__1798034400__1502__2443400_PLATNIUM",
+        "available_count": 128,
+        "total_count": 132
+      }
+    ],
+    "rows": [
+      {
+        "label": "A",
+        "seats": [
+          {
+            "number": "3",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "seats": [
+          {
+            "number": "3",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "17",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "18",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "19",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "seats": [
+          {
+            "number": "5",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "seats": [
+          {
+            "number": "9",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "G",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "H",
+        "seats": [
+          {
+            "number": "3",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "9",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "10",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "11",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "12",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "13",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "14",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "available",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "15",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          },
+          {
+            "number": "16",
+            "area_code": "2794",
+            "area_num": "1",
+            "area_name": "PLATNIUM",
+            "status": "sold",
+            "price": 210.98,
+            "seat_type": ""
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "Captured through read-only District MCP. Provider 'sold' means booked or held; payment is not independently verified."
+    ]
+  }
+}

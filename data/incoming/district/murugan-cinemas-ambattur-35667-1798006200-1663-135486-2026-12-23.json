@@ -1,0 +1,803 @@
+{
+  "show": {
+    "movie": "Dune: Part Three",
+    "city": "Chennai",
+    "venue": "Murugan Cinemas PLF 4K, Ambattur, Chennai",
+    "starts_at": "2026-12-23T11:40:00+05:30",
+    "screen": "SAKTHI MURUGAN A/C 4K DOLBY ATMOS",
+    "format": "2D",
+    "language": "English",
+    "platform": "district"
+  },
+  "seat_map": {
+    "platform": "district",
+    "show_id": "35667__1798006200__1663__135486",
+    "fetched_at": "2026-12-23T00:32:54.085Z",
+    "areas": [
+      {
+        "area_code": "5",
+        "area_num": "1",
+        "name": "DIAMOND",
+        "price": 130,
+        "ticket_type": "35667__1798006200__1663__135486_DIAMOND",
+        "available_count": 62,
+        "total_count": 80
+      }
+    ],
+    "rows": [
+      {
+        "label": "A",
+        "seats": [
+          {
+            "number": "3",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "B",
+        "seats": [
+          {
+            "number": "2",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "C",
+        "seats": [
+          {
+            "number": "2",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "D",
+        "seats": [
+          {
+            "number": "2",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "E",
+        "seats": [
+          {
+            "number": "3",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "F",
+        "seats": [
+          {
+            "number": "3",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "G",
+        "seats": [
+          {
+            "number": "4",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "1",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "H",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "I",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "available",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      },
+      {
+        "label": "J",
+        "seats": [
+          {
+            "number": "1",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "2",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "3",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "4",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "5",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "6",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "7",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          },
+          {
+            "number": "8",
+            "area_code": "5",
+            "area_num": "1",
+            "area_name": "DIAMOND",
+            "status": "sold",
+            "price": 130,
+            "seat_type": ""
+          }
+        ]
+      }
+    ],
+    "warnings": [
+      "Captured through read-only District MCP. Provider 'sold' means booked or held; payment is not independently verified."
+    ]
+  }
+}

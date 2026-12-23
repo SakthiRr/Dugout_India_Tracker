@@ -144,3 +144,19 @@ Occupancy should use a verified capacity denominator and explicitly document exc
 - District MCP authentication available in ChatGPT is not available to GitHub Actions.
 - The current Chennai discovery manifest contains 84 unique sessions from selected filters; it is a pilot dataset, not a nationwide discovery benchmark.
 - No all-India collector or 30,000-session throughput has been verified yet.
+
+## Implemented pilot components (23 Dec 2026)
+
+- `session_registry.py` normalizes discovery exports into a deduplicated JSONL registry keyed by platform, movie, show date, cinema ID, and session ID. It merges discovery provenance, enriches cinema addresses from the cinema directory, and marks sessions as captured, incoming, pending, or expired.
+- `district-session-registry.yml` rebuilds the registry whenever discovery exports or registry code change.
+- `session_batch_planner.py` turns only pending sessions into bounded work batches (default 50; configurable from 1 to 500). It is a planning tool, not a seat-map fetcher.
+- `district-seatmap-batches.yml` validates the planner and writes batch manifests.
+- GitHub write workflows now refresh their local base from the latest `main` before committing generated data, so identical concurrent outputs can be recognized as already persisted rather than causing add/add rebase conflicts.
+
+Verified Chennai pilot registry:
+- 84 unique sessions across 25 cinemas from one District discovery export.
+- 49 sessions have persisted seat-map snapshots.
+- 35 remaining sessions are expired because their show date/time has passed.
+- 0 currently eligible pending seat-map sessions; therefore the batch planner correctly generated 0 batches.
+
+These counts describe the Chennai pilot only. The next scale milestone is to obtain/assemble an authoritative nationwide cinema directory and run documented provider discovery partitions across state, city, and date. A partition planner can track what was queried, but cannot manufacture provider pagination or nationwide coverage where the provider does not expose it.

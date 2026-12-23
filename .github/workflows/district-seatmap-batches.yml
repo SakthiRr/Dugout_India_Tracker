@@ -50,24 +50,20 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/queues/seatmaps/district
-          if git diff --cached --quiet; then
-            echo "Batch plan is already current."
-            exit 0
-          fi
-          git commit -m "Refresh District seat-map work batches"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
-            if ! git rebase origin/main; then
-              git rebase --abort || true
-              echo "Rebase conflict; refusing to overwrite concurrent repository changes."
-              exit 1
+            git reset --mixed origin/main
+            git add data/queues/seatmaps/district
+            if git diff --cached --quiet; then
+              echo "Batch plan already current; no commit needed."
+              exit 0
             fi
+            git commit -m "Refresh District seat-map work batches"
             if git push origin HEAD:main; then
               echo "Batch plan pushed successfully on attempt $attempt."
               exit 0
             fi
-            echo "Push attempt $attempt failed; retrying after refresh."
+            echo "Push attempt $attempt failed; refreshing and rebuilding commit."
             sleep $((attempt * 2))
           done
           echo "Unable to push batch plan after 5 attempts."

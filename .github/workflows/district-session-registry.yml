@@ -1,0 +1,69 @@
+name: Build Nationwide Session Registry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/discovery/**/*.json"
+      - "src/dugout_india/collectors/session_registry.py"
+      - "tests/test_session_registry.py"
+      - ".github/workflows/district-session-registry.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: district-session-registry
+  cancel-in-progress: false
+
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run offline tests
+        env:
+          PYTHONPATH: src
+        run: python -m unittest tests.test_session_registry -v
+
+      - name: Build registry from all discovery exports
+        env:
+          PYTHONPATH: src
+        run: python -m dugout_india.collectors.session_registry
+
+      - name: Commit registry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/registry/district/sessions.jsonl data/registry/district/summary.json
+          if git diff --cached --quiet; then
+            echo "Registry is already current."
+            exit 0
+          fi
+          git commit -m "Refresh normalized District session registry"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "Rebase conflict; refusing to overwrite concurrent repository changes."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Registry pushed successfully on attempt $attempt."
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying after refresh."
+            sleep $((attempt * 2))
+          done
+          echo "Unable to push registry after 5 attempts."
+          exit 1

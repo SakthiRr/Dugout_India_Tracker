@@ -1,0 +1,66 @@
+name: District Discovery to Seat-map Queue
+
+on:
+  push:
+    paths:
+      - "data/discovery/district/*.json"
+      - "src/dugout_india/collectors/district_discovery_queue.py"
+      - ".github/workflows/district-discovery-queue.yml"
+  workflow_dispatch:
+    inputs:
+      discovery_file:
+        description: "Repository path to a District discovery JSON file"
+        required: true
+        default: "data/discovery/district/dune-part-three-chennai-2026-12-23.json"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: district-discovery-queue
+  cancel-in-progress: false
+
+jobs:
+  build-queue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build normalized seat-map queue
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            INPUT="${{ inputs.discovery_file }}"
+            test -f "$INPUT" || { echo "Discovery file not found: $INPUT"; exit 1; }
+            FILES=("$INPUT")
+          else
+            mapfile -t FILES < <(git diff-tree --no-commit-id --name-only -r "${{ github.event.before }}" "${{ github.sha }}" | grep '^data/discovery/district/.*\.json$' || true)
+            if [ "${#FILES[@]}" -eq 0 ]; then
+              FILES=(data/discovery/district/*.json)
+            fi
+          fi
+          for INPUT in "${FILES[@]}"; do
+            [ -f "$INPUT" ] || continue
+            BASE="$(basename "$INPUT" .json)"
+            python src/dugout_india/collectors/district_discovery_queue.py --input "$INPUT" --output "data/queues/district/${BASE}.json"
+          done
+
+      - name: Commit generated queues
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/queues/district
+          if git diff --cached --quiet; then
+            echo "No queue changes to commit."
+          else
+            git commit -m "Build District seat-map collection queue"
+            git push
+          fi

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:45:03.195172+00:00",
+  "generated_at": "2026-12-23T01:11:27.400Z",
   "movie": {
     "id": "207332",
     "title": "Dune: Part Three"
@@ -14,9 +14,9 @@
   },
   "queue_summary": {
     "unique_sessions": 84,
-    "captured": 38,
+    "captured": 44,
     "incoming": 0,
-    "pending_seat_map": 46
+    "pending_seat_map": 40
   },
   "limitations": [
     "This queue is derived from the supplied discovery response only; it does not prove complete city coverage.",
@@ -40,7 +40,7 @@
       "discovered_by": [
         "AGS"
       ],
-      "collection_status": "pending_seat_map"
+      "collection_status": "captured"
     },
     {
       "date": "2026-12-23",
@@ -112,7 +112,7 @@
       "discovered_by": [
         "AGS"
       ],
-      "collection_status": "pending_seat_map"
+      "collection_status": "captured"
     },
     {
       "date": "2026-12-23",
@@ -292,7 +292,7 @@
       "discovered_by": [
         "Cinepolis"
       ],
-      "collection_status": "pending_seat_map"
+      "collection_status": "captured"
     },
     {
       "date": "2026-12-23",
@@ -364,7 +364,7 @@
       "discovered_by": [
         "PVR"
       ],
-      "collection_status": "pending_seat_map"
+      "collection_status": "captured"
     },
     {
       "date": "2026-12-23",
@@ -454,7 +454,7 @@
       "discovered_by": [
         "INOX"
       ],
-      "collection_status": "pending_seat_map"
+      "collection_status": "captured"
     },
     {
       "date": "2026-12-23",
@@ -868,7 +868,7 @@
       "discovered_by": [
         "PVR"
       ],
-      "collection_status": "pending_seat_map"
+      "collection_status": "captured"
     },
     {
       "date": "2026-12-23",
